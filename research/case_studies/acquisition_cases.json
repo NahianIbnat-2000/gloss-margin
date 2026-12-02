@@ -1,0 +1,402 @@
+{
+ "T_COTY_KYLIE": {
+  "summary": {
+   "acquirer": "Coty Inc.",
+   "target": "King Kylie LLC (Kylie Cosmetics)",
+   "announcement_date": "2019-11-18",
+   "completion_date": "2020-01-06",
+   "interest_acquired": "51%",
+   "consideration_usd_m": 600.0,
+   "nci_usd_m": 212.9,
+   "consideration_form": "cash",
+   "measurement_basis": "ASC 805 acquisition method; NCI at fair value using an income approach (Level 3)",
+   "accounting_status": "final (measurement-period adjustments recorded Q4 FY2020)",
+   "filing": "Coty 10-K FY2020 (acc. 0001024305-20-000084), business combinations note",
+   "denominator": "100% acquisition-date value in PPA table",
+   "denominator_usd_m": 812.9,
+   "goodwill_usd_m": 128.6,
+   "identifiable_intangibles_usd_m": 676.0,
+   "contract_related_usd_m": 649.0,
+   "trademarks_trade_names_usd_m": 0.0,
+   "customer_relationships_usd_m": 27.0,
+   "goodwill_share": 0.1582,
+   "identifiable_intangibles_share": 0.8316,
+   "contract_related_share": 0.7984,
+   "trademark_share": 0.0,
+   "customer_share": 0.0332,
+   "useful_lives": "Collaboration agreement: 20 yrs; License agreement: 20 yrs; Customer relationships: 1.5 yrs"
+  },
+  "lines": [
+   {
+    "line_item": "Cash and cash equivalents",
+    "disclosed_amount_usd_m": 7.8,
+    "row_role": "component",
+    "asset_class": "working capital",
+    "useful_life_years": NaN,
+    "valuation_method": NaN
+   },
+   {
+    "line_item": "Receivables",
+    "disclosed_amount_usd_m": 1.0,
+    "row_role": "component",
+    "asset_class": "working capital",
+    "useful_life_years": NaN,
+    "valuation_method": NaN
+   },
+   {
+    "line_item": "Inventories",
+    "disclosed_amount_usd_m": 2.5,
+    "row_role": "component",
+    "asset_class": "working capital",
+    "useful_life_years": NaN,
+    "valuation_method": NaN
+   },
+   {
+    "line_item": "Property, plant and equipment",
+    "disclosed_amount_usd_m": 3.6,
+    "row_role": "component",
+    "asset_class": "tangible",
+    "useful_life_years": NaN,
+    "valuation_method": NaN
+   },
+   {
+    "line_item": "Collaboration agreement",
+    "disclosed_amount_usd_m": 369.0,
+    "row_role": "component",
+    "asset_class": "identifiable intangible - contract",
+    "useful_life_years": 20.0,
+    "valuation_method": NaN
+   },
+   {
+    "line_item": "License agreement",
+    "disclosed_amount_usd_m": 280.0,
+    "row_role": "component",
+    "asset_class": "identifiable intangible - contract",
+    "useful_life_years": 20.0,
+    "valuation_method": NaN
+   },
+   {
+    "line_item": "Customer relationships",
+    "disclosed_amount_usd_m": 27.0,
+    "row_role": "component",
+    "asset_class": "identifiable intangible - customer",
+    "useful_life_years": 1.5,
+    "valuation_method": NaN
+   },
+   {
+    "line_item": "Goodwill",
+    "disclosed_amount_usd_m": 128.6,
+    "row_role": "component",
+    "asset_class": "goodwill",
+    "useful_life_years": NaN,
+    "valuation_method": NaN
+   },
+   {
+    "line_item": "Net other liabilities",
+    "disclosed_amount_usd_m": -6.6,
+    "row_role": "component",
+    "asset_class": "working capital",
+    "useful_life_years": NaN,
+    "valuation_method": NaN
+   },
+   {
+    "line_item": "Total value",
+    "disclosed_amount_usd_m": 812.9,
+    "row_role": "total_value",
+    "asset_class": NaN,
+    "useful_life_years": NaN,
+    "valuation_method": NaN
+   },
+   {
+    "line_item": "Noncontrolling interest",
+    "disclosed_amount_usd_m": 212.9,
+    "row_role": "nci",
+    "asset_class": NaN,
+    "useful_life_years": NaN,
+    "valuation_method": NaN
+   },
+   {
+    "line_item": "Total purchase price",
+    "disclosed_amount_usd_m": 600.0,
+    "row_role": "consideration",
+    "asset_class": NaN,
+    "useful_life_years": NaN,
+    "valuation_method": NaN
+   }
+  ],
+  "post_deal_sales": {
+   "usd_m": null,
+   "note": "Kylie business sales not separately disclosed in the Coty filings reviewed"
+  }
+ },
+ "T_ELF_NATURIUM": {
+  "summary": {
+   "acquirer": "e.l.f. Beauty, Inc.",
+   "target": "Naturium LLC and TCB-N Prelude Blocker Corp.",
+   "announcement_date": "not verified in filings reviewed",
+   "completion_date": "2023-10-04",
+   "interest_acquired": "100%",
+   "consideration_usd_m": 333.038,
+   "nci_usd_m": 0.0,
+   "consideration_form": "cash 275.266 + stock 57.772",
+   "measurement_basis": "ASC 805 acquisition method; stock at opening price on acquisition date; intangibles Level 3",
+   "accounting_status": "final (finalised quarter ended 2024-09-30)",
+   "filing": "e.l.f. 10-K FY2024 (preliminary, acc. 0001600033-24-000020); 10-K FY2026 (final, acc. 0001600033-26-000020)",
+   "denominator": "100% acquisition-date value in PPA table",
+   "denominator_usd_m": 333.038,
+   "goodwill_usd_m": 168.962,
+   "identifiable_intangibles_usd_m": 162.1,
+   "contract_related_usd_m": 0.0,
+   "trademarks_trade_names_usd_m": 124.5,
+   "customer_relationships_usd_m": 37.6,
+   "goodwill_share": 0.5073,
+   "identifiable_intangibles_share": 0.4867,
+   "contract_related_share": 0.0,
+   "trademark_share": 0.3738,
+   "customer_share": 0.1129,
+   "useful_lives": "Customer relationships - retailers: 10 yrs; Customer relationships - e-commerce: 3 yrs; Trademarks: 15 yrs"
+  },
+  "lines": [
+   {
+    "line_item": "Cash",
+    "disclosed_amount_usd_m": 0.293,
+    "row_role": "component",
+    "asset_class": "working capital",
+    "useful_life_years": NaN,
+    "valuation_method": NaN
+   },
+   {
+    "line_item": "Accounts receivable",
+    "disclosed_amount_usd_m": 7.388,
+    "row_role": "component",
+    "asset_class": "working capital",
+    "useful_life_years": NaN,
+    "valuation_method": NaN
+   },
+   {
+    "line_item": "Inventory",
+    "disclosed_amount_usd_m": 16.236,
+    "row_role": "component",
+    "asset_class": "working capital",
+    "useful_life_years": NaN,
+    "valuation_method": NaN
+   },
+   {
+    "line_item": "Prepaid expenses and other current assets",
+    "disclosed_amount_usd_m": 1.899,
+    "row_role": "component",
+    "asset_class": "working capital",
+    "useful_life_years": NaN,
+    "valuation_method": NaN
+   },
+   {
+    "line_item": "Goodwill",
+    "disclosed_amount_usd_m": 168.962,
+    "row_role": "component",
+    "asset_class": "goodwill",
+    "useful_life_years": NaN,
+    "valuation_method": NaN
+   },
+   {
+    "line_item": "Customer relationships - retailers",
+    "disclosed_amount_usd_m": 20.0,
+    "row_role": "component",
+    "asset_class": "identifiable intangible - customer",
+    "useful_life_years": 10.0,
+    "valuation_method": "Excess earnings"
+   },
+   {
+    "line_item": "Customer relationships - e-commerce",
+    "disclosed_amount_usd_m": 17.6,
+    "row_role": "component",
+    "asset_class": "identifiable intangible - customer",
+    "useful_life_years": 3.0,
+    "valuation_method": "Excess earnings; with-and-without"
+   },
+   {
+    "line_item": "Trademarks",
+    "disclosed_amount_usd_m": 124.5,
+    "row_role": "component",
+    "asset_class": "identifiable intangible - trademark",
+    "useful_life_years": 15.0,
+    "valuation_method": "Relief from royalty"
+   },
+   {
+    "line_item": "Accounts payable",
+    "disclosed_amount_usd_m": -15.897,
+    "row_role": "component",
+    "asset_class": "working capital",
+    "useful_life_years": NaN,
+    "valuation_method": NaN
+   },
+   {
+    "line_item": "Accrued expenses and other current liabilities",
+    "disclosed_amount_usd_m": -6.025,
+    "row_role": "component",
+    "asset_class": "working capital",
+    "useful_life_years": NaN,
+    "valuation_method": NaN
+   },
+   {
+    "line_item": "Net deferred tax liability",
+    "disclosed_amount_usd_m": -1.918,
+    "row_role": "component",
+    "asset_class": "tax",
+    "useful_life_years": NaN,
+    "valuation_method": NaN
+   },
+   {
+    "line_item": "Total purchase price",
+    "disclosed_amount_usd_m": 333.038,
+    "row_role": "total_value",
+    "asset_class": NaN,
+    "useful_life_years": NaN,
+    "valuation_method": NaN
+   }
+  ],
+  "post_deal_sales": {
+   "usd_m": 53.421,
+   "period": "2023-10-04 to 2024-03-31",
+   "days": 179,
+   "source": "e.l.f. 10-K FY2024, business combinations note"
+  }
+ },
+ "T_ELF_RHODE": {
+  "summary": {
+   "acquirer": "e.l.f. Beauty, Inc.",
+   "target": "HRBeauty LLC (rhode)",
+   "announcement_date": "2025-05-28 (merger agreement date)",
+   "completion_date": "2025-08-05",
+   "interest_acquired": "100%",
+   "consideration_usd_m": 897.527,
+   "nci_usd_m": 0.0,
+   "consideration_form": "cash 590.149 + stock 300.278 + earnout fair value 7.1 (max 200 cash; remeasured 64.7 at 2026-03-31)",
+   "measurement_basis": "ASC 805 acquisition method; earnout at fair value via Monte Carlo simulation; intangibles Level 3",
+   "accounting_status": "preliminary as of 10-K FY2026 (filed 2026-05-21); later update NOT YET CHECKED (10-Q for quarter ended 2026-09-30 pending SEC configuration)",
+   "filing": "e.l.f. 10-K FY2026 (acc. 0001600033-26-000020)",
+   "denominator": "100% acquisition-date value in PPA table",
+   "denominator_usd_m": 897.527,
+   "goodwill_usd_m": 512.893,
+   "identifiable_intangibles_usd_m": 380.9,
+   "contract_related_usd_m": 0.0,
+   "trademarks_trade_names_usd_m": 276.3,
+   "customer_relationships_usd_m": 104.6,
+   "goodwill_share": 0.5715,
+   "identifiable_intangibles_share": 0.4244,
+   "contract_related_share": 0.0,
+   "trademark_share": 0.3078,
+   "customer_share": 0.1165,
+   "useful_lives": "Customer relationships - retailers: 12 yrs; Trademarks: 15 yrs"
+  },
+  "lines": [
+   {
+    "line_item": "Cash",
+    "disclosed_amount_usd_m": 8.467,
+    "row_role": "component",
+    "asset_class": "working capital",
+    "useful_life_years": NaN,
+    "valuation_method": NaN
+   },
+   {
+    "line_item": "Accounts receivable",
+    "disclosed_amount_usd_m": 30.036,
+    "row_role": "component",
+    "asset_class": "working capital",
+    "useful_life_years": NaN,
+    "valuation_method": NaN
+   },
+   {
+    "line_item": "Inventory",
+    "disclosed_amount_usd_m": 39.568,
+    "row_role": "component",
+    "asset_class": "working capital",
+    "useful_life_years": NaN,
+    "valuation_method": NaN
+   },
+   {
+    "line_item": "Prepaid expenses and other current assets",
+    "disclosed_amount_usd_m": 2.392,
+    "row_role": "component",
+    "asset_class": "working capital",
+    "useful_life_years": NaN,
+    "valuation_method": NaN
+   },
+   {
+    "line_item": "Property and equipment",
+    "disclosed_amount_usd_m": 2.098,
+    "row_role": "component",
+    "asset_class": "tangible",
+    "useful_life_years": NaN,
+    "valuation_method": NaN
+   },
+   {
+    "line_item": "Customer relationships - retailers",
+    "disclosed_amount_usd_m": 104.6,
+    "row_role": "component",
+    "asset_class": "identifiable intangible - customer",
+    "useful_life_years": 12.0,
+    "valuation_method": "Excess earnings"
+   },
+   {
+    "line_item": "Trademarks",
+    "disclosed_amount_usd_m": 276.3,
+    "row_role": "component",
+    "asset_class": "identifiable intangible - trademark",
+    "useful_life_years": 15.0,
+    "valuation_method": "Relief from royalty"
+   },
+   {
+    "line_item": "Goodwill",
+    "disclosed_amount_usd_m": 512.893,
+    "row_role": "component",
+    "asset_class": "goodwill",
+    "useful_life_years": NaN,
+    "valuation_method": NaN
+   },
+   {
+    "line_item": "Accounts payable",
+    "disclosed_amount_usd_m": -17.898,
+    "row_role": "component",
+    "asset_class": "working capital",
+    "useful_life_years": NaN,
+    "valuation_method": NaN
+   },
+   {
+    "line_item": "Accrued expenses and other current liabilities",
+    "disclosed_amount_usd_m": -60.861,
+    "row_role": "component",
+    "asset_class": "working capital",
+    "useful_life_years": NaN,
+    "valuation_method": NaN
+   },
+   {
+    "line_item": "Other obligations",
+    "disclosed_amount_usd_m": -0.068,
+    "row_role": "component",
+    "asset_class": "working capital",
+    "useful_life_years": NaN,
+    "valuation_method": NaN
+   },
+   {
+    "line_item": "Total purchase price",
+    "disclosed_amount_usd_m": 897.527,
+    "row_role": "total_value",
+    "asset_class": NaN,
+    "useful_life_years": NaN,
+    "valuation_method": NaN
+   }
+  ],
+  "post_deal_sales": {
+   "usd_m": 293.5,
+   "period": "2025-08-05 to 2026-03-31",
+   "days": 238,
+   "source": "e.l.f. 10-K FY2026, MD&A net sales"
+  }
+ },
+ "_notes": [
+  "All amounts USD millions as disclosed.",
+  "Shares use the 100% acquisition-date value as denominator.",
+  "Annualised post-deal sales are a crude run-rate (sales x 365/days); they include seasonality and post-deal distribution changes and are not the sales known at signing.",
+  "Three cases are case evidence, not a sample; no general celebrity premium is estimated."
+ ]
+}

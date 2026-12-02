@@ -1,0 +1,15 @@
+P5 review instructions (engine 1.2, frozen)
+
+Fill one row at a time. Judge the mapping, not the product.
+human_verdict: correct | incorrect | unverifiable
+  - correct: the string is one real ingredient (or a pigment list correctly expanded) AND engine_prediction is its right identity.
+  - incorrect: anything else. Then fill error_type.
+  - unverifiable: you cannot tell from the string and references. Unverifiable counts as NOT correct in the accuracy rate.
+error_type (if incorrect): false_merge | false_split | wrong_parse | should_drop | wrongly_dropped | other
+  - false_merge: engine_prediction joins this string to a DIFFERENT ingredient (check other_strings_with_same_canonical).
+  - false_split: engine_prediction is a separate name for an ingredient that already has another canonical (check similar_canonical_names_possible_split).
+  - wrong_parse: the string itself is two ingredients joined, or a cut fragment.
+  - should_drop: not an ingredient (marketing text, shade) but kept.
+  - wrongly_dropped: a real ingredient that the engine dropped.
+human_correct_canonical: the right name, if you know it.
+unresolved_case: yes if you want it discussed.

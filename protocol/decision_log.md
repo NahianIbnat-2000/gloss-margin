@@ -1,0 +1,66 @@
+# Gloss Margin: Research Decision Log
+
+Each entry: date, decision, who decided, reason, what it changes, where it is implemented. Entries are append-only; a reversal is a new entry.
+
+| # | Date | Decision | Decided by | Status |
+|---|------|----------|------------|--------|
+| D01 | 2026-12-02 | Feasibility thresholds P1 to P8 frozen before any result | Claude (proposed), Nahian (approved) | Frozen. `protocol/00_feasibility_thresholds.md` |
+| D02 | 2026-12-02 | Kardashian-Jenner brands are a corporate case study only (P1 NO-GO: 0 products in the Sephora file) | Evidence | Applied |
+| D03 | 2026-12-02 | Visual identity Option A: Gloss Pink #C91845, Editorial Ivory #FFF8EF, Ink Black #171717, Lip Tint #F5B8CB, Chrome #C7CBD1, Capital Green #28543C. Chrome used only for cosmetic-inspired graphics, editorial details and product visuals | Nahian | Approved. To apply in `frontend/` (Phase 6) |
+| D04 | 2026-12-02 | Fragrance excluded from ingredient similarity, nearest-neighbour matching, The Dupe Economy, primary similarity networks and similarity-dependent hedonic specifications | Nahian | Approved. Implemented as flag `in_similarity_sample` |
+| D05 | 2026-12-02 | Fragrance retained in raw data and eligible for ownership, acquisition, intangible-asset and case-study work, and separately labelled descriptive statistics | Nahian | Approved |
+| D06 | 2026-12-02 | Fragrance exclusion is not applied to unrelated modules (ownership, HHI by owner, finance) | Nahian | Approved. Only similarity-dependent flags exclude it |
+| D07 | 2026-12-02 | Primary similarity sample uses products with one ingredient list of at least 5 tokens; multi-list (shade or kit) products are excluded from the primary sample and kept for a robustness check | Claude (default) | **Applied pending Nahian's objection** |
+| D08 | 2026-12-02 | Fenty Beauty and Fenty Skin form one founder cluster for inference | Claude (default) | **Applied pending Nahian's objection** |
+| D09 | 2026-12-02 | Snapshot date recorded as 2023-03 (month only). Exact day unknown; prices are a single cross-section, not a panel | Evidence (dataset description) | Applied |
+| D10 | 2026-12-02 | Ingredient mapping is deterministic per string. No cross-string chaining (union-find removed after it merged water, titanium dioxide and glycerin into one 792-member cluster) | Claude | Applied. `research/ingredients/engine.py` |
+| D11 | 2026-12-02 | "aroma" mapped to flavour, not fragrance (INCI usage) | Claude | Applied |
+| D12 | 2026-12-02 | Strings naming several CI pigments (e.g. "iron oxides (ci 77491, ci 77492, ci 77499)") expand to one row per pigment | Claude | Applied |
+| D13 | 2026-12-02 | Ownership from Wikipedia is a candidate only. It is not used in any table until checked against a primary or dated secondary source as of March 2023 | Claude | Applied (`verification_status`) |
+| D14 | 2026-12-02 | Acquisition sample for the intangibles module: Coty/King Kylie (2020), e.l.f./Naturium (2023), e.l.f./rhode (2025). W3LL People (2017) not included: no PPA table in filings reviewed | Evidence | Applied |
+| D15 | 2026-12-02 | The 300-string ingredient check in this phase is a Claude review, not a human check. P5 is not passed until Nahian reviews the sample | Claude | Open |
+
+## Fragrance exclusion counts (D04)
+See `outputs/audit/sample_construction.json`. Numbers are copied into the data catalogue and the working paper from that file only.
+
+## Phase 2 additions
+| # | Date | Decision | Decided by | Status |
+|---|------|----------|------------|--------|
+| D16 | 2026-12-02 | Ownership is verified only from primary filings dated around the snapshot (EL and Coty 10-Ks FY2022 and FY2023). TOM FORD coded as EL licence until 2023-04-27 and EL-owned from 2023-04-28, so it is a licence at the March 2023 snapshot | Evidence | Applied |
+| D17 | 2026-12-02 | Unit-price sample also drops sets, minis and same-name duplicates (4,221 products) | Claude (default) | **Applied pending Nahian's objection** |
+| D18 | 2026-12-02 | Ingredient engine 1.1 frozen and scored on a held-out sample; engine 1.2 fixes (bare CI numbers, CI name dictionary, period splitting, non-ingredient text) are scored on the same sample and labelled non-independent | Claude | Applied |
+| D19 | 2026-12-02 | "Lip Balm & Treatment" (Makeup) and "Lip Balms & Treatments" (Skincare) kept as separate Sephora categories for now | Claude | **Needs Nahian's decision** |
+
+## Phase 2 review and Phase 3 start (2026-12-02, Nahian's conditional approval)
+| # | Date | Decision | Decided by | Status |
+|---|------|----------|------------|--------|
+| D07 | 2026-12-02 | Single-list rule for the primary similarity sample | Nahian | **Approved** (717 multi-list products retained in database) |
+| D08 | 2026-12-02 | Fenty Beauty and Fenty Skin share founder group FG_RIHANNA; separate brand ids, products and corporate relationships kept | Nahian | **Approved**, implemented as `brands.founder_group_id` |
+| D17 | 2026-12-02 | Primary unit-price sample excludes sets, minis and duplicate observations; records kept | Nahian | **Approved** |
+| D19 | 2026-12-02 | Lip categories | Nahian | Conditionally approved; implemented as D19b |
+| D19b | 2026-12-02 | Harmonised "Lip Balms & Treatments" = Makeup 'Lip Balm & Treatment' (76) + Skincare 'Lip Balms & Treatments' (57) = 133 products after inspecting all 147; exceptions: 10 scrubs/exfoliants kept as "Lip Scrubs & Exfoliants", 4 kits kept apart; 22 tinted balms stay in and are flagged `lip_tinted` for robustness. Lipsticks, glosses, plumpers, liners not merged. Original fields preserved | Claude under D19 | Applied |
+| D20 | 2026-12-02 | Official ownership sources: L'Oréal, LVMH, Shiseido, Puig, Amorepacific, Kao, Unilever; Wikipedia not used as evidence; relationships dated to 2023-03 | Nahian | Applied |
+| D21 | 2026-12-02 | Ownership taxonomy (8 types), evidence levels V1/V2, separate `operating_group` field (owner or licensee) so a group can be known while the relationship type is unresolved | Claude | Applied |
+| D22 | 2026-12-02 | Duplicate observation = same brand, normalised name, parsed size and price; first record kept. Same name with different size or price = variant, kept | Claude | Applied (13 duplicates, 25 variants) |
+| D23 | 2026-12-02 | Duplicate observations also removed from the similarity sample (5,052 to 5,044) | Claude | **Applied pending Nahian's objection** |
+| D24 | 2026-12-02 | Unit-price sensitivity sample adds minis with one reliable metric size (4,841) | Claude under D17 | Applied |
+| D25 | 2026-12-02 | SEC client reads SEC_USER_AGENT and SEC_RATE_LIMIT (default 5/s, hard cap 9/s) from a local .env; cache, exponential backoff with jitter; .env gitignored and excluded from deliverables; .env.example has placeholders only | Nahian / Claude | Applied. **No SEC requests made since: .env not yet set** |
+| D26 | 2026-12-02 | Engine 1.2 frozen (SHA-256 in protocol and test). P5 results so far are development-sample results. Fresh-sample seed 20270115 pre-registered, not drawn | Nahian | Applied |
+| D27 | 2026-12-02 | Acquisition shares use the 100% acquisition-date value as denominator; Coty founder contracts reported as contract-related assets, never as trademarks; preliminary Naturium lines kept as version history | Nahian | Applied |
+| D28 | 2026-12-02 | Phase 3 outputs are exploratory and stored in outputs/internal with a banner | Nahian | Applied |
+| D29 | 2026-12-02 | P6 not passed (39.1%). Scope-reduction proposal written (`protocol/p6_scope_reduction_proposal.md`) | Evidence | **Needs Nahian's decision** |
+
+## Approvals of 2026-12-02 (Nahian: "go with your recommendations")
+| # | Date | Decision | Decided by | Status |
+|---|------|----------|------------|--------|
+| D23 | 2026-12-02 | Duplicate observations removed from the similarity sample (5,044) | Nahian | **Approved** |
+| D29 | 2026-12-02 | P6 scope reduction, option 1: ownership module narrowed to a verified portfolio map and the three acquisition cases; brands compared as "verified group-affiliated" vs "not verified as group-affiliated", never "independent"; assortment HHI reported only as lower/upper bounds and only in categories with operating-group coverage of at least 75% (none today, so none reported); no market-concentration or market-power claims from ownership. P6's 90% threshold is not lowered: P6 is recorded as NOT PASSED and the analyses that depended on it are dropped | Nahian | **Approved** |
+| D30 | 2026-12-02 | Extra corporate websites (KOSÉ, L'Occitane, Clarins, Chanel) and CosIng deferred | Nahian | Approved (deferred) |
+| D31 | 2026-12-02 | Formula families: products of the same brand with an identical canonical ingredient set (list 0) form one family; retrieval and graphs use one representative per family (lowest product_id). 5,044 products form 4,685 families; 697 products sit in multi-product families. Variants stay in the database | Nahian | **Approved**; implemented (`formula_family_id`, `is_family_representative`, `load_matrix(collapse_families=True)`) |
+| D32 | 2026-12-02 | Returned P5 sheet is an AI-assisted review (every row says so). Scored for information only: 85.0% overall (Wilson 80.5-88.6), 98.2% frequency-weighted, rare strings 59.7%. Not a human check; P5 not passed. It would fail the 95% rule even if accepted | Evidence | Recorded |
+| D33 | 2026-12-02 | Engine 1.2 bug: commas inside chemical locants split names ('1,2-hexanediol' -> '1' + '2-hexanediol'). Fix goes into engine 1.3, which must be scored on the untouched pre-registered sample (seed 20270115) | Claude | Pending Nahian's go-ahead |
+| D33 | 2026-12-02 | Engine 1.3 approved and frozen (see p5_validation_protocol.md for hash and changes). Similarity sample 5,045 (one product now has 5+ mapped ingredients); canonical ingredients 9,234 | Nahian | **Approved**, applied |
+| D34 | 2026-12-02 | Colour identity at Colour Index number level: lakes and salts sharing a CI number are one ingredient (EU convention), e.g. Red 6 and Red 7 lakes both CI 15850 | Nahian | **Approved** |
+| D35 | 2026-12-02 | P5 path: (a) Nahian confirms the AI-assisted verdicts on the 1.2 sheet (all 45 non-correct rows + 30 random correct rows) as the human record for engine 1.2; (b) the formal P5 test is the fresh 1.3 sample (seed 20270115), human-labelled | Nahian | **Approved** |
+| D36 | 2026-12-02 | Claude AI review of the fresh 1.3 sample (Nahian's request; her spreadsheet software unavailable). Labelled AI review everywhere; not a human check. Results: 85.0% overall (Wilson 80.5-88.6), 99.8% frequency-weighted, 0 false merges (upper bound 1.3%), frequent strings 100% (129/129), rare strings 58.0%; 82.8% on the 256 rows not seen before. P5 NOT passed: no human confirmation, and the 95% rule fails even on the AI estimate | Nahian (request) / Claude | Recorded |
+| D37 | 2026-12-02 | "Buying the Brand" case studies built: three deals at 100% value basis; Coty founder contracts shown separately from trademarks; Valuation Studio (relief-from-royalty, hypothetical, labelled) with implied-royalty solver and sensitivity grid; e.l.f. presets anchored on annualised first-period sales under e.l.f. (rough anchor, caveated); no Kylie sales preset (not disclosed). rhode PPA still preliminary; later update unchecked until SEC .env is set | Claude | Built; preview published |

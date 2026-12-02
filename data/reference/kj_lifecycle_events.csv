@@ -1,0 +1,22 @@
+lifecycle_id,brand,date,date_precision,event,classification,source_tier,source_id
+L01,Kylie Cosmetics,2015-11-30,day,First Lip Kit release,launch,secondary,S20
+L02,KKW Beauty,2017-06-21,day,Brand launch (creme contour kits),launch,secondary,S16
+L03,SKIMS,2019-06-25,day,Shapewear line revealed under the name Kimono,announcement,official social (reported),S13
+L04,SKIMS,2019-07-01,day,Name change announced after public criticism of the Kimono name,rebranding,official statement (reported),S14
+L05,SKIMS,2019-08-26,day,Renamed SKIMS; launch date set,rebranding,official social (reported),S12
+L06,SKIMS,2019-09-10,day,Launch,launch,secondary,S15
+L07,Kylie Cosmetics,2019-11-18,day,Coty agrees to buy 51% of Kylie beauty business for USD 600m,corporate investment,primary,S30
+L08,Kylie Cosmetics,2020-01-06,day,Coty discloses closing of Kylie transaction,corporate investment,primary,S31
+L09,KKW Beauty,2020-06-29,day,Coty agrees to buy 20% of Kim Kardashian West's beauty business for USD 200m,corporate investment,primary,S32
+L10,KKW Beauty,2021-01-05,day,Coty completes 20% purchase; skincare line planned for fiscal 2022,corporate investment,primary,S33
+L11,SKKN by Kim,2021-03,month,SKKN by Kim trademark filed,rebranding,secondary,S17
+L12,Kylie Cosmetics,2021-07-01,day,Relaunch announced (reformulated range),relaunch,primary,S34
+L13,KKW Beauty,2021-07,month,Temporary closure for rebrand announced on Instagram Story,standalone discontinuation,secondary,S18
+L14,Kylie Cosmetics,2021-07-15,day,Relaunch live,relaunch,secondary,S21
+L15,SKKN by Kim,2022-06-01,day,Brand announced,announcement,official social (reported),S22
+L16,SKKN by Kim,2022-06-21,day,Launch,launch,secondary,S23
+L17,SKKN by Kim,2024-01-26,day,Makeup line launched,launch,secondary,S24
+L18,SKIMS,2025-02-18,day,NikeSKIMS partnership announced,partnership,primary,S40
+L19,SKKN by Kim,2025-03-21,day,Coty sells its 20% stake to SKIMS; SKIMS to unite beauty and lifestyle under one brand,strategic consolidation,primary,S35
+L20,SKKN by Kim,2025-06-29,day,SKKN by Kim winds down; products to relaunch under SKIMS,strategic consolidation,secondary,S25
+L21,SKIMS,2025-09-26,day,First NikeSKIMS collection released,partnership,primary,S41

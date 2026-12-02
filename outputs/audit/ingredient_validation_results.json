@@ -1,0 +1,21 @@
+{
+  "note": "Claude review. Engine 1.1 score is held-out (sample drawn after 1.1 rules were frozen). Engine 1.2 score is NOT independent: 1.2 fixes were written after seeing this sample.",
+  "engine_1_1": {
+    "overall": 0.9067,
+    "distinct_uniform": 0.84,
+    "occurrence_weighted": 0.9733
+  },
+  "engine_1_2_non_independent": {
+    "overall": 0.9533,
+    "distinct_uniform": 0.9133,
+    "occurrence_weighted": 0.9933
+  },
+  "residual_error_types_1_2": {
+    "missing comma in source (two ingredients in one string)": 4,
+    "truncated or comma-split chemical name": 5,
+    "non-ingredient product text kept": 2,
+    "typo not repaired": 1,
+    "junk merged around a CI number": 1,
+    "fragment": 1
+  }
+}

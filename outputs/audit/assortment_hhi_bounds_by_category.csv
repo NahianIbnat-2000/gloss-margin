@@ -1,0 +1,53 @@
+comparison_category,products,brands,operating_group_coverage,assortment_hhi_lower,assortment_hhi_upper,brand_level_hhi,largest_identified_group
+Cologne,135,22,0.748,1686,3828,546,L'Oréal S.A.
+Lipstick,161,51,0.689,917,3145,347,LVMH Moët Hennessy Louis Vuitton SE
+Makeup,137,38,0.679,1052,3353,410,LVMH Moët Hennessy Louis Vuitton SE
+Face Primer,118,59,0.678,961,3141,273,LVMH Moët Hennessy Louis Vuitton SE
+Foundation,157,59,0.656,1131,3800,262,LVMH Moët Hennessy Louis Vuitton SE
+Eye Brushes,54,16,0.611,2414,7078,1324,LVMH Moët Hennessy Louis Vuitton SE
+Setting Spray & Powder,125,50,0.608,748,3532,331,LVMH Moët Hennessy Louis Vuitton SE
+Concealer,84,49,0.607,901,3761,283,The Estée Lauder Companies Inc.
+Eyeliner,119,47,0.597,1006,4560,348,LVMH Moët Hennessy Louis Vuitton SE
+Skincare,66,36,0.591,849,3742,381,LVMH Moët Hennessy Louis Vuitton SE
+Face Brushes,121,28,0.587,1710,6328,822,LVMH Moët Hennessy Louis Vuitton SE
+Mascara,166,63,0.584,999,4271,332,LVMH Moët Hennessy Louis Vuitton SE
+Face Masks,134,55,0.575,862,4171,334,LVMH Moët Hennessy Louis Vuitton SE
+Toners,80,47,0.537,713,4134,303,The Estée Lauder Companies Inc.
+Lip Gloss,69,42,0.536,725,4514,363,LVMH Moët Hennessy Louis Vuitton SE
+Mini Size,187,73,0.524,504,3636,235,LVMH Moët Hennessy Louis Vuitton SE
+Perfume Gift Sets,136,44,0.507,880,5258,336,L'Oréal S.A.
+Eye Creams & Treatments,172,81,0.506,559,4369,186,The Estée Lauder Companies Inc.
+Moisturizers,387,92,0.499,551,4528,186,The Estée Lauder Companies Inc.
+Mists & Essences,67,38,0.493,662,4043,425,LVMH Moët Hennessy Louis Vuitton SE
+Face Wash & Cleansers,217,85,0.484,521,4448,176,Unilever PLC
+Perfume,568,65,0.474,709,5252,254,The Estée Lauder Companies Inc.
+Face Serums,379,92,0.467,563,4926,218,The Estée Lauder Companies Inc.
+Bronzer,58,38,0.448,577,4964,380,LVMH Moët Hennessy Louis Vuitton SE
+Hair,56,15,0.446,1365,6103,1295,The Estée Lauder Companies Inc.
+Lip Balm & Treatment,86,47,0.442,733,5909,287,LVMH Moët Hennessy Louis Vuitton SE
+Eyebrow,132,46,0.439,874,6203,482,LVMH Moët Hennessy Louis Vuitton SE
+Eyeshadow,66,37,0.424,588,5289,344,L'Oréal S.A.
+Shampoo,238,48,0.412,791,6810,423,L'Oréal S.A.
+Lip Balms & Treatments,61,38,0.41,750,6549,443,LVMH Moët Hennessy Louis Vuitton SE
+Blush,92,51,0.402,447,5440,281,LVMH Moët Hennessy Louis Vuitton SE
+Hair Masks,120,36,0.4,862,7149,568,L'Oréal S.A.
+Conditioner,193,44,0.389,714,6802,394,L'Oréal S.A.
+Face Sunscreen,95,41,0.389,952,5823,732,"Shiseido Company, Limited"
+Hair Styling Products,255,36,0.388,607,5713,528,The Estée Lauder Companies Inc.
+Highlighter,96,48,0.385,658,6719,297,LVMH Moët Hennessy Louis Vuitton SE
+Value & Gift Sets,346,138,0.384,306,5030,113,LVMH Moët Hennessy Louis Vuitton SE
+Rollerballs & Travel Size,287,47,0.38,586,5879,314,The Estée Lauder Companies Inc.
+Facial Peels,50,31,0.38,744,6040,480,LVMH Moët Hennessy Louis Vuitton SE
+Scalp Treatments,120,43,0.375,807,7421,411,L'Oréal S.A.
+Body Wash & Shower Gel,51,27,0.333,681,6855,511,LVMH Moët Hennessy Louis Vuitton SE
+Eye Palettes,135,34,0.326,754,6522,591,The Estée Lauder Companies Inc.
+Body Lotions & Body Oils,197,75,0.325,440,6564,279,The Estée Lauder Companies Inc.
+Hair Oil,65,35,0.292,599,7993,386,L'Oréal S.A.
+Face Oils,66,40,0.288,478,6529,399,The Estée Lauder Companies Inc.
+Leave-In Conditioner,59,28,0.271,560,6984,485,L'Oréal S.A.
+False Eyelashes,52,10,0.212,1583,10000,1583,LVMH Moët Hennessy Louis Vuitton SE
+Brushes & Combs,52,17,0.212,1109,8913,1109,LVMH Moët Hennessy Louis Vuitton SE
+Diffusers,65,9,0.185,3501,8282,3501,The Estée Lauder Companies Inc.
+Candles,193,20,0.171,1362,8721,1331,The Estée Lauder Companies Inc.
+Nail,52,9,0.096,3247,9260,3232,LVMH Moët Hennessy Louis Vuitton SE
+Anti-Aging,50,15,0.04,1296,10000,1288,LVMH Moët Hennessy Louis Vuitton SE

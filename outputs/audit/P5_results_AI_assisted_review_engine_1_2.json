@@ -1,0 +1,93 @@
+{
+  "overall_accuracy": {
+    "k": 255,
+    "n": 300,
+    "rate": 0.85,
+    "wilson95": [
+      0.8052,
+      0.886
+    ]
+  },
+  "frequency_weighted_accuracy": {
+    "rate": 0.9817,
+    "bootstrap95": [
+      0.955,
+      0.9978
+    ]
+  },
+  "false_merge_rate": {
+    "k": 5,
+    "n": 300,
+    "rate": 0.0167,
+    "wilson95": [
+      0.0071,
+      0.0384
+    ]
+  },
+  "false_split_rate": {
+    "k": 5,
+    "n": 300,
+    "rate": 0.0167,
+    "wilson95": [
+      0.0071,
+      0.0384
+    ]
+  },
+  "unresolved_or_unverifiable_rate": {
+    "k": 26,
+    "n": 300,
+    "rate": 0.0867,
+    "wilson95": [
+      0.0598,
+      0.124
+    ]
+  },
+  "by_stratum": {
+    "rare (appears once)": {
+      "k": 43,
+      "n": 72,
+      "rate": 0.5972,
+      "wilson95": [
+        0.4818,
+        0.7028
+      ]
+    },
+    "middle": {
+      "k": 73,
+      "n": 84,
+      "rate": 0.869,
+      "wilson95": [
+        0.7805,
+        0.9253
+      ]
+    },
+    "frequent (top decile)": {
+      "k": 139,
+      "n": 144,
+      "rate": 0.9653,
+      "wilson95": [
+        0.9213,
+        0.9851
+      ]
+    }
+  },
+  "malformed_or_dropped_strings": {
+    "k": 2,
+    "n": 8,
+    "rate": 0.25,
+    "wilson95": [
+      0.0715,
+      0.5907
+    ]
+  },
+  "error_types": {
+    "": 26,
+    "false_merge": 5,
+    "false_split": 5,
+    "ingredient_loss": 4,
+    "unsplit_ingredients": 4,
+    "parsing_error": 1
+  },
+  "status": "AI-assisted review supplied by Nahian (all 300 comments say 'AI-assisted'); NOT the human check P5 requires; P5 not passed",
+  "engine_bug_found_by_claude": "'1,2-hexanediol' and other chemical names with locant commas are split at the comma (e.g. P5-266 '2-hexanediol', 676 occurrences; P5-005, P5-135, P5-002). Reviewer marked these unverifiable, but they are engine parse errors. 1,032 raw lists contain a digit,digit pattern."
+}

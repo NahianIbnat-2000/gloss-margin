@@ -1,0 +1,100 @@
+{
+  "overall_accuracy": {
+    "k": 255,
+    "n": 300,
+    "rate": 0.85,
+    "wilson95": [
+      0.8052,
+      0.886
+    ]
+  },
+  "frequency_weighted_accuracy": {
+    "rate": 0.9983,
+    "bootstrap95": [
+      0.9972,
+      0.9991
+    ]
+  },
+  "false_merge_rate": {
+    "k": 0,
+    "n": 300,
+    "rate": 0.0,
+    "wilson95": [
+      0.0,
+      0.0126
+    ]
+  },
+  "false_split_rate": {
+    "k": 19,
+    "n": 300,
+    "rate": 0.0633,
+    "wilson95": [
+      0.0409,
+      0.0968
+    ]
+  },
+  "unresolved_or_unverifiable_rate": {
+    "k": 8,
+    "n": 300,
+    "rate": 0.0267,
+    "wilson95": [
+      0.0136,
+      0.0517
+    ]
+  },
+  "by_stratum": {
+    "frequent (top decile)": {
+      "k": 129,
+      "n": 129,
+      "rate": 1.0,
+      "wilson95": [
+        0.9711,
+        1.0
+      ]
+    },
+    "rare (appears once)": {
+      "k": 40,
+      "n": 69,
+      "rate": 0.5797,
+      "wilson95": [
+        0.4621,
+        0.6889
+      ]
+    },
+    "middle": {
+      "k": 86,
+      "n": 102,
+      "rate": 0.8431,
+      "wilson95": [
+        0.7603,
+        0.9011
+      ]
+    }
+  },
+  "malformed_or_dropped_strings": {
+    "k": 2,
+    "n": 2,
+    "rate": 1.0,
+    "wilson95": [
+      0.3424,
+      1.0
+    ]
+  },
+  "error_types": {
+    "false_split": 19,
+    "wrong_parse": 13,
+    "": 8,
+    "should_drop": 5
+  },
+  "sensitivity_256_unseen_rows": {
+    "k": 212,
+    "n": 256,
+    "rate": 0.8281,
+    "wilson95": [
+      0.7771,
+      0.8694
+    ]
+  },
+  "false_merges_found": 0,
+  "status": "AI review by Claude of the pre-registered fresh sample (seed 20270115, engine 1.3). Not a human check. P5 NOT passed: pending human confirmation, and the AI-estimated accuracy is below the 95% rule."
+}

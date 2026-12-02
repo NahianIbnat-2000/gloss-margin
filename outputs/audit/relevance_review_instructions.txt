@@ -1,0 +1,5 @@
+Product-pair relevance review (blind)
+For each pair, judge whether a shopper could reasonably compare the two products as alternatives, using ONLY what you can observe:
+product type, format (cream, oil, stick, spray...), intended use and area, and size class. Do not judge formulation or efficacy.
+relevance: 2 = comparable (same type, format and use) | 1 = partly comparable (same use, different format or a clearly different sub-type) | 0 = not comparable
+Ingredients, prices and similarity scores are deliberately hidden. Do not open the KEY file until all rows are labelled.

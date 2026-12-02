@@ -1,0 +1,306 @@
+brand_id,brand_name,ultimate_parent,operating_group,intermediate_entity,relationship_type,ownership_percentage_where_disclosed,effective_start_date,effective_end_date,evidence_level,source_id,evidence_quote,notes,valid_at_snapshot,verification_status
+6089,Estée Lauder,The Estée Lauder Companies Inc.,The Estée Lauder Companies Inc.,,controlling ownership,,,,V1,SRC_EL_10K_FY2022;SRC_EL_10K_FY2023,"Named as a company brand in Item 1 (Business), FY2022 and FY2023",stake not disclosed per brand,True,verified: official document near snapshot
+1254,CLINIQUE,The Estée Lauder Companies Inc.,The Estée Lauder Companies Inc.,,controlling ownership,,,,V1,SRC_EL_10K_FY2022;SRC_EL_10K_FY2023,"Named as a company brand in Item 1 (Business), FY2022 and FY2023",stake not disclosed per brand,True,verified: official document near snapshot
+3733,Origins,The Estée Lauder Companies Inc.,The Estée Lauder Companies Inc.,,controlling ownership,,,,V1,SRC_EL_10K_FY2022;SRC_EL_10K_FY2023,"Named as a company brand in Item 1 (Business), FY2022 and FY2023",stake not disclosed per brand,True,verified: official document near snapshot
+5644,Bobbi Brown,The Estée Lauder Companies Inc.,The Estée Lauder Companies Inc.,,controlling ownership,,,,V1,SRC_EL_10K_FY2022;SRC_EL_10K_FY2023,"Named as a company brand in Item 1 (Business), FY2022 and FY2023",stake not disclosed per brand,True,verified: official document near snapshot
+6201,La Mer,The Estée Lauder Companies Inc.,The Estée Lauder Companies Inc.,,controlling ownership,,,,V1,SRC_EL_10K_FY2022;SRC_EL_10K_FY2023,"Named as a company brand in Item 1 (Business), FY2022 and FY2023",stake not disclosed per brand,True,verified: official document near snapshot
+6202,Jo Malone London,The Estée Lauder Companies Inc.,The Estée Lauder Companies Inc.,,controlling ownership,,,,V1,SRC_EL_10K_FY2022;SRC_EL_10K_FY2023,"Named as a company brand in Item 1 (Business), FY2022 and FY2023",stake not disclosed per brand,True,verified: official document near snapshot
+5995,Bumble and bumble,The Estée Lauder Companies Inc.,The Estée Lauder Companies Inc.,,controlling ownership,,,,V1,SRC_EL_10K_FY2022;SRC_EL_10K_FY2023,"Named as a company brand in Item 1 (Business), FY2022 and FY2023",stake not disclosed per brand,True,verified: official document near snapshot
+3990,Smashbox,The Estée Lauder Companies Inc.,The Estée Lauder Companies Inc.,,controlling ownership,,,,V1,SRC_EL_10K_FY2022;SRC_EL_10K_FY2023,"Named as a company brand in Item 1 (Business), FY2022 and FY2023",stake not disclosed per brand,True,verified: official document near snapshot
+4225,Too Faced,The Estée Lauder Companies Inc.,The Estée Lauder Companies Inc.,,controlling ownership,,,,V1,SRC_EL_10K_FY2022;SRC_EL_10K_FY2023,"Named as a company brand in Item 1 (Business), FY2022 and FY2023",stake not disclosed per brand,True,verified: official document near snapshot
+6240,KILIAN Paris,The Estée Lauder Companies Inc.,The Estée Lauder Companies Inc.,,controlling ownership,,,,V1,SRC_EL_10K_FY2022;SRC_EL_10K_FY2023,"Named as a company brand in Item 1 (Business), FY2022 and FY2023",stake not disclosed per brand,True,verified: official document near snapshot
+6014,Dr. Jart+,The Estée Lauder Companies Inc.,The Estée Lauder Companies Inc.,Have & Be Co. Ltd.,full ownership,100.0,,,V1,SRC_EL_10K_FY2022;SRC_EL_10K_FY2023,acquired the remaining interest ... Have & Be Co. Ltd. (i.e. Dr.Jart+),,True,verified: official document near snapshot
+6234,The Ordinary,The Estée Lauder Companies Inc.,The Estée Lauder Companies Inc.,DECIEM Beauty Group Inc.,controlling ownership,76.0,,,V1,SRC_EL_10K_FY2022;SRC_EL_10K_FY2023,increased investment in DECIEM to approximately 76%,,True,verified: official document near snapshot
+7054,AERIN,,The Estée Lauder Companies Inc.,,licensing arrangement,,,,V1,SRC_EL_10K_FY2022;SRC_EL_10K_FY2023,we are also the global licensee of brand names ... including tom ford and aerin,licensee; brand owner not EL,True,verified: official document near snapshot
+5869,TOM FORD,,The Estée Lauder Companies Inc.,,licensing arrangement,,2005,2023-04-27,V1,SRC_EL_10K_FY2022;SRC_EL_10K_FY2023,"in 2005, we entered into a license agreement ... tom ford brand",,True,verified: official document near snapshot
+5869,TOM FORD,The Estée Lauder Companies Inc.,The Estée Lauder Companies Inc.,,full ownership,100.0,2023-04-28,,V1,SRC_EL_10K_FY2023,"on April 28, 2023, the Company acquired 100% of the equity interests in 001 Del LLC",after snapshot; not used at 2023-03,False,verified: official document near snapshot
+3866,philosophy,Coty Inc.,Coty Inc.,,controlling ownership,,,,V1,SRC_COTY_10K_FY2022;SRC_COTY_10K_FY2023,brand chart: '* indicates an owned beauty brand' (philosophy*),,True,verified: official document near snapshot
+1063,Gucci,,Coty Inc.,,licensing arrangement,,,,V1,SRC_COTY_10K_FY2022;SRC_COTY_10K_FY2023,listed in brand chart without * (not an owned brand),,True,verified: official document near snapshot
+1179,BURBERRY,,Coty Inc.,,licensing arrangement,,,,V1,SRC_COTY_10K_FY2022;SRC_COTY_10K_FY2023,listed in brand chart without * (not an owned brand),,True,verified: official document near snapshot
+5980,Chloé,,Coty Inc.,,licensing arrangement,,,,V1,SRC_COTY_10K_FY2022;SRC_COTY_10K_FY2023,listed in brand chart without * (not an owned brand),,True,verified: official document near snapshot
+1138,Calvin Klein,,Coty Inc.,,licensing arrangement,,,,V1,SRC_COTY_10K_FY2022;SRC_COTY_10K_FY2023,listed in brand chart without * (not an owned brand),,True,verified: official document near snapshot
+3680,Marc Jacobs Fragrances,,Coty Inc.,,licensing arrangement,,,,V1,SRC_COTY_10K_FY2022;SRC_COTY_10K_FY2023,listed in brand chart without * (not an owned brand),,True,verified: official document near snapshot
+1073,Dior,LVMH Moët Hennessy Louis Vuitton SE,LVMH Moët Hennessy Louis Vuitton SE,,controlling ownership,,,,V1,SRC_LVMH_AR2022,"portfolio of world-famous French brands: Christian Dior, Guerlain, Givenchy and Kenzo",perfumes and cosmetics businesses,True,verified: official document near snapshot
+1132,GUERLAIN,LVMH Moët Hennessy Louis Vuitton SE,LVMH Moët Hennessy Louis Vuitton SE,,controlling ownership,,,,V1,SRC_LVMH_AR2022,"portfolio of world-famous French brands: Christian Dior, Guerlain, Givenchy and Kenzo",perfumes and cosmetics businesses,True,verified: official document near snapshot
+1133,Givenchy,LVMH Moët Hennessy Louis Vuitton SE,LVMH Moët Hennessy Louis Vuitton SE,,controlling ownership,,,,V1,SRC_LVMH_AR2022,"portfolio of world-famous French brands: Christian Dior, Guerlain, Givenchy and Kenzo",perfumes and cosmetics businesses,True,verified: official document near snapshot
+5333,Benefit Cosmetics,LVMH Moët Hennessy Louis Vuitton SE,LVMH Moët Hennessy Louis Vuitton SE,,controlling ownership,,,,V1,SRC_LVMH_AR2022,"The Group also owns other beauty brands: Benefit, Fresh, Acqua di Parma, ... Make Up For Ever, ... KVD Vegan Beauty",,True,verified: official document near snapshot
+4348,fresh,LVMH Moët Hennessy Louis Vuitton SE,LVMH Moët Hennessy Louis Vuitton SE,,controlling ownership,,,,V1,SRC_LVMH_AR2022,"The Group also owns other beauty brands: Benefit, Fresh, Acqua di Parma, ... Make Up For Ever, ... KVD Vegan Beauty",,True,verified: official document near snapshot
+4028,MAKE UP FOR EVER,LVMH Moët Hennessy Louis Vuitton SE,LVMH Moët Hennessy Louis Vuitton SE,,controlling ownership,,,,V1,SRC_LVMH_AR2022,"The Group also owns other beauty brands: Benefit, Fresh, Acqua di Parma, ... Make Up For Ever, ... KVD Vegan Beauty",,True,verified: official document near snapshot
+5847,Acqua di Parma,LVMH Moët Hennessy Louis Vuitton SE,LVMH Moët Hennessy Louis Vuitton SE,,controlling ownership,,,,V1,SRC_LVMH_AR2022,"The Group also owns other beauty brands: Benefit, Fresh, Acqua di Parma, ... Make Up For Ever, ... KVD Vegan Beauty",,True,verified: official document near snapshot
+5905,KVD Beauty,LVMH Moët Hennessy Louis Vuitton SE,LVMH Moët Hennessy Louis Vuitton SE,,controlling ownership,,,,V1,SRC_LVMH_AR2022,"The Group also owns other beauty brands: Benefit, Fresh, Acqua di Parma, ... Make Up For Ever, ... KVD Vegan Beauty",,True,verified: official document near snapshot
+5674,OLEHENRIKSEN,LVMH Moët Hennessy Louis Vuitton SE,LVMH Moët Hennessy Louis Vuitton SE,,controlling ownership,,,,V2,SRC_LVMH_AR2022,listed in the Maisons' history timeline (1975 Ole Henriksen),not in the 'also owns' sentence; weaker evidence,True,verified with caveat: official announcement or undated official listing
+6200,Fenty Beauty by Rihanna,,LVMH Moët Hennessy Louis Vuitton SE,,unresolved ownership,,,,V1,SRC_LVMH_AR2022,The Group also owns other beauty brands: ... Fenty Beauty by Rihanna,"LVMH reports the brand as owned but discloses no stake; joint-venture terms with the founder are not disclosed in official sources reviewed. Group affiliation verified, relationship type not.",True,verified: official document near snapshot
+3902,SEPHORA COLLECTION,LVMH Moët Hennessy Louis Vuitton SE,LVMH Moët Hennessy Louis Vuitton SE,Sephora (retailer private label),controlling ownership,,,,V1,SRC_LVMH_AR2022,Selective Retailing ... comprises Sephora,,True,verified: official document near snapshot
+5823,Sephora Favorites,,LVMH Moët Hennessy Louis Vuitton SE,,distribution relationship,,,,V1,SRC_LVMH_AR2022,retailer-assembled sets of third-party brands sold by Sephora,multi-brand kits; not a brand owner,True,verified: official document near snapshot
+1741,Lancôme,L'Oréal S.A.,L'Oréal S.A.,,controlling ownership,,,,V1,SRC_LOREAL_URD2022,"L'Oréal Luxe portfolio: Lancôme, Kiehl's, ..., Shu Uemura, IT Cosmetics, Urban Decay, ..., Mugler, ..., Azzaro",,True,verified: official document near snapshot
+6218,Kiehl's Since 1851,L'Oréal S.A.,L'Oréal S.A.,,controlling ownership,,,,V1,SRC_LOREAL_URD2022,"L'Oréal Luxe portfolio: Lancôme, Kiehl's, ..., Shu Uemura, IT Cosmetics, Urban Decay, ..., Mugler, ..., Azzaro",,True,verified: official document near snapshot
+5338,shu uemura,L'Oréal S.A.,L'Oréal S.A.,,controlling ownership,,,,V1,SRC_LOREAL_URD2022,"L'Oréal Luxe portfolio: Lancôme, Kiehl's, ..., Shu Uemura, IT Cosmetics, Urban Decay, ..., Mugler, ..., Azzaro",,True,verified: official document near snapshot
+6175,IT Cosmetics,L'Oréal S.A.,L'Oréal S.A.,,controlling ownership,,,,V1,SRC_LOREAL_URD2022,"L'Oréal Luxe portfolio: Lancôme, Kiehl's, ..., Shu Uemura, IT Cosmetics, Urban Decay, ..., Mugler, ..., Azzaro",,True,verified: official document near snapshot
+3806,Urban Decay,L'Oréal S.A.,L'Oréal S.A.,,controlling ownership,,,,V1,SRC_LOREAL_URD2022,"L'Oréal Luxe portfolio: Lancôme, Kiehl's, ..., Shu Uemura, IT Cosmetics, Urban Decay, ..., Mugler, ..., Azzaro",,True,verified: official document near snapshot
+3729,Mugler,L'Oréal S.A.,L'Oréal S.A.,,controlling ownership,,,,V1,SRC_LOREAL_URD2022,"L'Oréal Luxe portfolio: Lancôme, Kiehl's, ..., Shu Uemura, IT Cosmetics, Urban Decay, ..., Mugler, ..., Azzaro",,True,verified: official document near snapshot
+2041,Azzaro,L'Oréal S.A.,L'Oréal S.A.,,controlling ownership,,,,V1,SRC_LOREAL_URD2022,"L'Oréal Luxe portfolio: Lancôme, Kiehl's, ..., Shu Uemura, IT Cosmetics, Urban Decay, ..., Mugler, ..., Azzaro",,True,verified: official document near snapshot
+6259,Kérastase,L'Oréal S.A.,L'Oréal S.A.,,controlling ownership,,,,V1,SRC_LOREAL_URD2022,"Professional Products portfolio: L'Oréal Professionnel, Kérastase, Redken, Matrix and PureOlogy",,True,verified: official document near snapshot
+6330,Pureology,L'Oréal S.A.,L'Oréal S.A.,,controlling ownership,,,,V1,SRC_LOREAL_URD2022,"Professional Products portfolio: L'Oréal Professionnel, Kérastase, Redken, Matrix and PureOlogy",,True,verified: official document near snapshot
+3581,L'Oreal Professionnel,L'Oréal S.A.,L'Oréal S.A.,,controlling ownership,,,,V1,SRC_LOREAL_URD2022,"Professional Products portfolio: L'Oréal Professionnel, Kérastase, Redken, Matrix and PureOlogy",,True,verified: official document near snapshot
+6315,Mizani,L'Oréal S.A.,L'Oréal S.A.,,controlling ownership,,,,V1,SRC_LOREAL_AR2022_PPD,"From Kerastase and L'Oréal Professionnel to ... Mizani and Pulp Riot, we have the strongest portfolio",,True,verified: official document near snapshot
+6169,Youth To The People,L'Oréal S.A.,L'Oréal S.A.,,controlling ownership,,2021,,V1,SRC_LOREAL_AR2022_STRATEGY,acquisitions timeline: 2021 Takami • Youth To The People,,True,verified: official document near snapshot
+6083,Atelier Cologne,L'Oréal S.A.,L'Oréal S.A.,,controlling ownership,,2016,,V1,SRC_LOREAL_AR2022_STRATEGY,acquisitions timeline: 2016 ... Atelier Cologne,,True,verified: official document near snapshot
+1517,Armani Beauty,,L'Oréal S.A.,,licensing arrangement,,,,V1,SRC_LOREAL_AR2022_STRATEGY,2018: Giorgio Armani licence renewal,,True,verified: official document near snapshot
+5764,Prada,,L'Oréal S.A.,,licensing arrangement,,,,V1,SRC_LOREAL_AR2022_STRATEGY,2020: Prada licence agreement,,True,verified: official document near snapshot
+1070,Yves Saint Laurent,,L'Oréal S.A.,,unresolved ownership,,,,V1,SRC_LOREAL_URD2022,named in the L'Oréal Luxe portfolio; ownership vs licence not stated in sources reviewed,operating group verified; relationship type unresolved,True,verified: official document near snapshot
+1169,Valentino,,L'Oréal S.A.,,unresolved ownership,,,,V1,SRC_LOREAL_URD2022,named in the L'Oréal Luxe portfolio; ownership vs licence not stated in sources reviewed,operating group verified; relationship type unresolved,True,verified: official document near snapshot
+1164,Ralph Lauren,,L'Oréal S.A.,,unresolved ownership,,,,V1,SRC_LOREAL_URD2022,named in the L'Oréal Luxe portfolio; ownership vs licence not stated in sources reviewed,operating group verified; relationship type unresolved,True,verified: official document near snapshot
+5979,Viktor&Rolf,,L'Oréal S.A.,,unresolved ownership,,,,V1,SRC_LOREAL_URD2022,named in the L'Oréal Luxe portfolio; ownership vs licence not stated in sources reviewed,operating group verified; relationship type unresolved,True,verified: official document near snapshot
+7038,Maison Margiela,,L'Oréal S.A.,,unresolved ownership,,,,V1,SRC_LOREAL_URD2022,named in the L'Oréal Luxe portfolio; ownership vs licence not stated in sources reviewed,operating group verified; relationship type unresolved,True,verified: official document near snapshot
+5337,Shiseido,"Shiseido Company, Limited","Shiseido Company, Limited",,controlling ownership,,,,V1,SRC_SHISEIDO_IR2022,"core brands SHISEIDO, Clé de Peau Beauté, NARS, and Drunk Elephant",,True,verified: official document near snapshot
+3976,NARS,"Shiseido Company, Limited","Shiseido Company, Limited",,controlling ownership,,,,V1,SRC_SHISEIDO_IR2022,"core brands SHISEIDO, Clé de Peau Beauté, NARS, and Drunk Elephant",,True,verified: official document near snapshot
+7083,Drunk Elephant,"Shiseido Company, Limited","Shiseido Company, Limited",,controlling ownership,,,,V1,SRC_SHISEIDO_IR2022,"core brands SHISEIDO, Clé de Peau Beauté, NARS, and Drunk Elephant",,True,verified: official document near snapshot
+5805,Narciso Rodriguez,,"Shiseido Company, Limited",,unresolved ownership,,,,V1,SRC_SHISEIDO_IR2022,NARS and narciso rodriguez sustained robust global growth,fragrance brand; licence status not stated,True,verified: official document near snapshot
+5809,Laura Mercier,Advent International (Orveon),Advent International (Orveon),Orveon,controlling ownership,,2021-12-06,,V1,SRC_ADVENT_ORVEON_2021,"Orveon has acquired ... bareMinerals, BUXOM and Laura Mercier ... closed on December 6, 2021",,True,verified: official document near snapshot
+5737,bareMinerals,Advent International (Orveon),Advent International (Orveon),Orveon,controlling ownership,,2021-12-06,,V1,SRC_ADVENT_ORVEON_2021,"Orveon has acquired ... bareMinerals, BUXOM and Laura Mercier ... closed on December 6, 2021",,True,verified: official document near snapshot
+5984,Buxom,Advent International (Orveon),Advent International (Orveon),Orveon,controlling ownership,,2021-12-06,,V1,SRC_ADVENT_ORVEON_2021,"Orveon has acquired ... bareMinerals, BUXOM and Laura Mercier ... closed on December 6, 2021",,True,verified: official document near snapshot
+5668,Dr. Dennis Gross Skincare,,,,unresolved ownership,,,,none,SRC_SHISEIDO_DDG_2023,"Shiseido acquisition announced 2023-12-23, after the snapshot; owner at 2023-03 not verified",must not be coded as Shiseido at the snapshot,True,not verified
+6236,Charlotte Tilbury,"Puig Brands, S.A.","Puig Brands, S.A.",,controlling ownership,,,,V1,SRC_PUIG_AR2022,Puig acquires a majority stake in Charlotte Tilbury,majority; exact % not stated,True,verified: official document near snapshot
+3155,Carolina Herrera,"Puig Brands, S.A.","Puig Brands, S.A.",,controlling ownership,,,,V1,SRC_PUIG_FR2022,"the strength of its own brands, with two of them, Paco Rabanne and Carolina Herrera, in the global top 10",,True,verified: official document near snapshot
+1071,Paco Rabanne,"Puig Brands, S.A.","Puig Brands, S.A.",,controlling ownership,,,,V1,SRC_PUIG_FR2022,"the strength of its own brands, with two of them, Paco Rabanne and Carolina Herrera, in the global top 10",,True,verified: official document near snapshot
+7062,Christian Louboutin,,"Puig Brands, S.A.",,unresolved ownership,,,,V1,SRC_PUIG_AR2022,listed in Puig 'Niche' portfolio; colour key separating owned brands from licences not legible,,True,verified: official document near snapshot
+6302,Dr. Barbara Sturm,,,,unresolved ownership,,,,none,SRC_PUIG_AR2022,not in Puig's 2022 portfolio table; owner at 2023-03 not verified,,True,not verified
+6219,Dermalogica,Unilever PLC,Unilever PLC,,controlling ownership,,,,V1,SRC_UNILEVER_PRESTIGE_2022,one of nine brands that make up Unilever's Prestige Beauty business,stake not disclosed per brand,True,verified: official document near snapshot
+4164,Murad,Unilever PLC,Unilever PLC,,controlling ownership,,,,V1,SRC_UNILEVER_PRESTIGE_2022,one of nine brands that make up Unilever's Prestige Beauty business,stake not disclosed per brand,True,verified: official document near snapshot
+5946,Kate Somerville,Unilever PLC,Unilever PLC,,controlling ownership,,,,V1,SRC_UNILEVER_PRESTIGE_2022,one of nine brands that make up Unilever's Prestige Beauty business,stake not disclosed per brand,True,verified: official document near snapshot
+6341,Paula's Choice,Unilever PLC,Unilever PLC,,controlling ownership,,,,V1,SRC_UNILEVER_PRESTIGE_2022,one of nine brands that make up Unilever's Prestige Beauty business,stake not disclosed per brand,True,verified: official document near snapshot
+5857,REN Clean Skincare,Unilever PLC,Unilever PLC,,controlling ownership,,,,V1,SRC_UNILEVER_PRESTIGE_2022,one of nine brands that make up Unilever's Prestige Beauty business,stake not disclosed per brand,True,verified: official document near snapshot
+5879,Hourglass,Unilever PLC,Unilever PLC,,controlling ownership,,,,V1,SRC_UNILEVER_PRESTIGE_2022,one of nine brands that make up Unilever's Prestige Beauty business,stake not disclosed per brand,True,verified: official document near snapshot
+6041,Tatcha,Unilever PLC,Unilever PLC,,controlling ownership,,,,V1,SRC_UNILEVER_PRESTIGE_2022,one of nine brands that make up Unilever's Prestige Beauty business,stake not disclosed per brand,True,verified: official document near snapshot
+5936,Living Proof,Unilever PLC,Unilever PLC,,controlling ownership,,,,V1,SRC_UNILEVER_PRESTIGE_2022,one of nine brands that make up Unilever's Prestige Beauty business,stake not disclosed per brand,True,verified: official document near snapshot
+6757,Nutrafol,Unilever PLC,Unilever PLC,"Nutraceutical Wellness, Inc.",controlling ownership,80.0,2022-07-07,,V1,SRC_UNILEVER_20F_FY2022,"Acquired a further 67% of Nutraceutical Wellness, Inc. (Nutrafol) bringing total investment to 80%",,True,verified: official document near snapshot
+6125,LANEIGE,Amorepacific Corporation,Amorepacific Corporation,,controlling ownership,,,,V2,SRC_AP_BRANDS,"listed on Amorepacific brands page (current, undated); group house brand, no disposal found",no dated official document reviewed,True,verified with caveat: official announcement or undated official listing
+6307,Sulwhasoo,Amorepacific Corporation,Amorepacific Corporation,,controlling ownership,,,,V2,SRC_AP_BRANDS,"listed on Amorepacific brands page (current, undated); group house brand, no disposal found",no dated official document reviewed,True,verified with caveat: official announcement or undated official listing
+6295,innisfree,Amorepacific Corporation,Amorepacific Corporation,,controlling ownership,,,,V2,SRC_AP_BRANDS,"listed on Amorepacific brands page (current, undated); group house brand, no disposal found",no dated official document reviewed,True,verified with caveat: official announcement or undated official listing
+7020,Tata Harper,Amorepacific Corporation,Amorepacific Corporation,"Tata's Natural Alchemy, LLC",full ownership,100.0,2022-Q4,,V2,SRC_AP_TATAHARPER_2022,definitive agreement to acquire Tata's Natural Alchemy ... closing expected early 4Q 2022,closing date not confirmed in an official source reviewed,True,verified with caveat: official announcement or undated official listing
+6346,Oribe,Kao Corporation,Kao Corporation,Kao USA Inc.,full ownership,,2018,,V2,SRC_KAO_ORIBE_2018,"Kao USA ... signed an agreement to acquire Oribe Hair Care, LLC",stake implied by acquisition of the LLC; continuity to 2023 from no disposal found,True,verified with caveat: official announcement or undated official listing
+6342,19-69,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6471,54 Thrones,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6485,ABBOTT,,,,unresolved ownership,,,,none,,,,True,not yet researched
+5998,ALTERNA Haircare,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6018,Algenist,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6283,Alpha-H,,,,unresolved ownership,,,,none,,,,True,not yet researched
+7103,Ami Colé,,,,unresolved ownership,,,,none,,,,True,not yet researched
+5746,Anastasia Beverly Hills,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6173,Aquis,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6242,Artist Couture,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6356,Augustinus Bader,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6025,BERDOUES,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6327,BREAD BEAUTY SUPPLY,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6272,BeautyBio,,,,unresolved ownership,,,,none,,,,True,not yet researched
+7086,Bio Ionic,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6195,Biossance,,,,unresolved ownership,,,,none,,,,True,not yet researched
+5687,Blinc,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6487,Bon Parfumeur,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6372,BondiBoost,,,,unresolved ownership,,,,none,,,,True,not yet researched
+7101,Boy Smells,,,,unresolved ownership,,,,none,,,,True,not yet researched
+7057,Briogeo,,,,unresolved ownership,,,,none,,,,True,not yet researched
+8007,By Rosie Jane,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6482,CANOPY,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6742,CAY SKIN,,,,unresolved ownership,,,,none,,,,True,not yet researched
+1065,CHANEL,,,,unresolved ownership,,,,none,,,,True,not yet researched
+5673,CLEAN RESERVE,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6351,COLOR WOW,,,,unresolved ownership,,,,none,,,,True,not yet researched
+7091,COOLA,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6253,Capri Blue,,,,unresolved ownership,,,,none,,,,True,not yet researched
+4171,Caudalie,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6502,Ceremonia,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6121,Christophe Robin,,,,unresolved ownership,,,,none,,,,True,not yet researched
+7065,Cinema Secrets,,,,unresolved ownership,,,,none,,,,True,not yet researched
+2082,Clarins,,,,unresolved ownership,,,,none,,,,True,not yet researched
+7095,Commodity,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6743,Community Sixty-Six,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6473,Crown Affair,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6503,Curlsmith,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6349,DAMDAM,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6131,DEREK LAM 10 CROSBY,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6136,DERMAFLASH,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6260,DOMINIQUE COSMETICS,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6000,DUO,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6484,Dame,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6353,Danessa Myricks Beauty,,,,unresolved ownership,,,,none,,,,True,not yet researched
+7006,Deborah Lippmann,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6486,DedCool,,,,unresolved ownership,,,,none,,,,True,not yet researched
+3673,Dolce&Gabbana,,,,unresolved ownership,,,,none,,,,True,not yet researched
+3491,Donna Karan,,,,unresolved ownership,,,,none,,,,True,not yet researched
+4372,Dr. Brandt Skincare,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6318,Dr. Lara Devgan Scientific Beauty,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6334,Dr. Zenovia Skincare,,,,unresolved ownership,,,,none,,,,True,not yet researched
+7004,Drybar,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6377,EADEM,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6193,Eight & Bob,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6183,Ellis Brooklyn,,,,unresolved ownership,,,,none,,,,True,not yet researched
+7081,Erno Laszlo,,,,unresolved ownership,,,,none,,,,True,not yet researched
+3526,Evian,,,,unresolved ownership,,,,none,,,,True,not yet researched
+7037,FOREO,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6468,FORVR Mood,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6320,Fable & Mane,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6329,FaceGym,,,,unresolved ownership,,,,none,,,,True,not yet researched
+8001,Farmacy,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6362,Fashion Fair,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6352,Fenty Skin,,,,unresolved ownership,,,,none,,,,True,not yet researched
+5972,First Aid Beauty,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6274,Flora + Bast,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6300,Floral Street,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6347,Freck Beauty,,,,unresolved ownership,,,,none,,,,True,not yet researched
+5996,GLO Science,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6491,GXVE BY GWEN STEFANI,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6328,Gisou,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6369,Glamnetic,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6751,Glossier,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6189,Glow Recipe,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6264,Good Dye Young,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6275,Google,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6361,Grace Eleyae,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6151,Grande Cosmetics,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6500,HABIT,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6490,HAUS LABS BY LADY GAGA,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6325,HERETIC,,,,unresolved ownership,,,,none,,,,True,not yet researched
+1180,HERMÈS,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6106,HUDA BEAUTY,,,,unresolved ownership,,,,none,,,,True,not yet researched
+7050,HUM Nutrition,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6476,Hanni,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6117,Herbivore,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6746,House of Lashes,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6368,Hyper Skin,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6162,IGK,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6156,ILIA,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6235,INC.redible,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6331,Iconic London,,,,unresolved ownership,,,,none,,,,True,not yet researched
+8008,Isle of Paradise,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6035,JIMMY CHOO,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6335,JLo Beauty,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6469,JVN,,,,unresolved ownership,,,,none,,,,True,not yet researched
+3297,Jack Black,,,,unresolved ownership,,,,none,,,,True,not yet researched
+2002,Jillian Dempsey,,,,unresolved ownership,,,,none,,,,True,not yet researched
+5922,Josie Maran,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6254,Jouer Cosmetics,,,,unresolved ownership,,,,none,,,,True,not yet researched
+5841,Juicy Couture,,,,unresolved ownership,,,,none,,,,True,not yet researched
+7070,Juliette Has a Gun,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6472,K18 Biomimetic Hairscience,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6745,KAYALI,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6207,KORA Organics,,,,unresolved ownership,,,,none,,,,True,not yet researched
+5715,KORRES,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6255,Kaja,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6499,Kate McLeod,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6029,Koh Gen Do,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6188,Kopari,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6279,Kosas,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6481,Kulfi,,,,unresolved ownership,,,,none,,,,True,not yet researched
+2366,L'Occitane,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6246,LAWLESS,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6345,LYS Beauty,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6273,Lilly Lashes,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6753,MACRENE actives,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6332,MAKEUP BY MARIO,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6749,MARA,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6338,MERIT,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6134,MILK MAKEUP,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6250,Maison Louis Marie,,,,unresolved ownership,,,,none,,,,True,not yet researched
+8017,Mario Badescu,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6376,Melanin Haircare,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6287,Melt Cosmetics,,,,unresolved ownership,,,,none,,,,True,not yet researched
+5606,Montblanc,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6226,Moon Juice,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6182,Moroccanoil,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6256,Mount Lai,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6026,NAILS INC.,,,,unresolved ownership,,,,none,,,,True,not yet researched
+7025,NEST New York,,,,unresolved ownership,,,,none,,,,True,not yet researched
+7055,NUDESTIX,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6184,Natasha Denona,,,,unresolved ownership,,,,none,,,,True,not yet researched
+8012,Naturally Serious,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6001,NuFACE,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6323,Nécessaire,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6326,ONE/SIZE by Patrick Starrr,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6340,OTHERLAND,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6144,OUAI,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6204,Olaplex,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6313,Overose,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6160,PAT McGRATH LABS,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6286,PATRICK TA,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6366,PATTERN by Tracee Ellis Ross,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6252,PHLUR,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6114,PMD,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6756,PROVEN Skincare,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6209,Peace Out,,,,unresolved ownership,,,,none,,,,True,not yet researched
+3728,Peter Thomas Roth,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6310,Prima,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6475,RANAVAT,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6363,REFY,,,,unresolved ownership,,,,none,,,,True,not yet researched
+7102,RIES,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6367,ROSE INC,,,,unresolved ownership,,,,none,,,,True,not yet researched
+7100,ROSE Ingleton MD,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6155,Rahua,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6317,Rare Beauty by Selena Gomez,,,,unresolved ownership,,,,none,,,,True,not yet researched
+5671,Rosebud Perfume Co.,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6159,Rossano Ferretti Parma,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6748,SIMIHAZE BEAUTY,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6084,SK-II,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6288,SKYLAR,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6303,SOBEL SKIN Rx,,,,unresolved ownership,,,,none,,,,True,not yet researched
+8020,SUNDAY II SUNDAY,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6337,Saie,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6294,Saint Jane Beauty,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6314,Shani Darden Skin Care,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6187,Skin Laundry,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6289,Skinfix,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6130,Slip,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6145,Sol de Janeiro,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6750,Soleil Toujours,,,,unresolved ownership,,,,none,,,,True,not yet researched
+5626,St. Tropez,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6358,StriVectin,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6247,Summer Fridays,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6073,Sunday Riley,,,,unresolved ownership,,,,none,,,,True,not yet researched
+5987,Supergoop!,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6360,Susteau,,,,unresolved ownership,,,,none,,,,True,not yet researched
+5780,T3,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6225,TAN-LUXE,,,,unresolved ownership,,,,none,,,,True,not yet researched
+1722,TOCCA,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6373,TULA Skincare,,,,unresolved ownership,,,,none,,,,True,not yet researched
+5651,TWEEZERMAN,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6238,The 7 Virtues,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6285,The INKEY List,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6380,The Maker,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6375,The Nue Co.,,,,unresolved ownership,,,,none,,,,True,not yet researched
+8000,The Original MakeUp Eraser,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6488,The Outset,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6343,The Phluid Project,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6355,Topicals,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6477,Touchland,,,,unresolved ownership,,,,none,,,,True,not yet researched
+2000,Tower 28 Beauty,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6245,VOLUSPA,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6365,Vegamour,,,,unresolved ownership,,,,none,,,,True,not yet researched
+7064,Velour Lashes,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6112,Verb,,,,unresolved ownership,,,,none,,,,True,not yet researched
+2084,Versace,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6232,Violet Voss,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6501,Viori,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6304,Virtue,,,,unresolved ownership,,,,none,,,,True,not yet researched
+7072,Viseart,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6371,WASO,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6149,Wander Beauty,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6344,Westman Atelier,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6316,Wishful,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6470,World of Chris Collins,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6321,adwoa beauty,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6312,alpyn beauty,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6004,amika,,,,unresolved ownership,,,,none,,,,True,not yet researched
+5938,beautyblender,,,,unresolved ownership,,,,none,,,,True,not yet researched
+7075,belif,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6474,caliray,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6322,dae,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6147,dpHUE,,,,unresolved ownership,,,,none,,,,True,not yet researched
+5864,ghd,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6309,goop,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6357,iNNBEAUTY PROJECT,,,,unresolved ownership,,,,none,,,,True,not yet researched
+7017,iluminage,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6216,lilah b.,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6744,maude,,,,unresolved ownership,,,,none,,,,True,not yet researched
+6166,rms beauty,,,,unresolved ownership,,,,none,,,,True,not yet researched
+3865,stila,,,,unresolved ownership,,,,none,,,,True,not yet researched
+5648,tarte,,,,unresolved ownership,,,,none,,,,True,not yet researched

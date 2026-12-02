@@ -1,0 +1,5 @@
+transaction_id,line_item,disclosed_amount_usd_m,row_role,asset_class,accounting_status,source_id,ppa_version
+T_ELF_NATURIUM,Goodwill,168.979,component,goodwill,preliminary,SRC_ELF_10K_FY2024,preliminary (10-K FY2024); only lines that later changed
+T_ELF_NATURIUM,Net deferred tax liability,-1.935,component,tax,preliminary,SRC_ELF_10K_FY2024,preliminary (10-K FY2024); only lines that later changed
+T_ELF_NATURIUM,Total assets acquired,356.895,subtotal,,preliminary,SRC_ELF_10K_FY2024,preliminary (10-K FY2024); only lines that later changed
+T_ELF_NATURIUM,Total purchase price,333.038,total_value,,preliminary,SRC_ELF_10K_FY2024,preliminary (10-K FY2024); only lines that later changed

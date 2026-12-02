@@ -1,0 +1,30 @@
+source_id,title,publisher,source_type,url,retrieved,used_for,verification
+S01,TVmaze API: Keeping Up with the Kardashians seasons,TVmaze,api,https://api.tvmaze.com/shows/575/seasons,2026-11-28,TV register,retrieved
+S02,TVmaze API: The Kardashians seasons,TVmaze,api,https://api.tvmaze.com/shows/59888/seasons,2026-11-28,TV register,retrieved
+S03,Wikimedia Analytics API (pageviews per article),Wikimedia Foundation,api,https://doc.wikimedia.org/generated-data-platform/aqs/analytics-api/,pending,Attention series,pending retrieval
+S04,GDELT DOC 2.0 API,The GDELT Project,api,https://api.gdeltproject.org/api/v2/doc/doc,2026-11-28,Supplementary media counts,endpoint reachable; series pending
+S05,SEC EDGAR submissions: Coty Inc. (CIK 1024305),U.S. Securities and Exchange Commission,api,https://data.sec.gov/submissions/CIK0001024305.json,pending,Coty 8-K confound screen,pending retrieval
+S06,Stooq daily price history (COTY.US; ^SPX),Stooq,data download,https://stooq.com/q/d/l/?s=coty.us&i=d,pending,Coty returns,pending retrieval; check terms
+S12,Kim Kardashian names shapewear company Skims,CNBC,news,https://www.cnbc.com/2019/08/26/kim-kardashian-names-shapewear-company-skims-plans-september-launch.html,2026-11-28,L05,secondary
+S13,Kim Kardashian is changing the name of her shapewear line,Yahoo Lifestyle,news,https://www.yahoo.com/lifestyle/kim-kardashian-changing-name-her-151750797.html,2026-11-28,L03,secondary
+S14,Kim Kardashian changes name of shapewear line,NBC News,news,https://www.nbcnews.com/news/asian-america/kim-kardashian-changes-name-shapewear-line-after-accusations-cultural-appropriation-n1047266,2026-11-28,L04,secondary
+S15,Kim Kardashian says she understood backlash to Kimono,UPI,news,https://www.upi.com/Entertainment_News/2019/09/10/Kim-Kardashian-says-she-understood-backlash-to-Kimono/2171568121195/,2026-11-28,L06; P04,secondary
+S16,KKW Beauty makeup tutorial (launch coverage),Refinery29,news,https://www.refinery29.com/2017/06/160152/kim-kardashian-kkw-beauty-makeup-tutorial-contouring,2026-11-28,L02; P02,secondary
+S17,Kim Kardashian debuts SKKN by Kim,Yahoo / WWD,news,https://www.yahoo.com/lifestyle/kim-kardashian-debuts-skkn-kim-160131909.html,2026-11-28,L11,secondary
+S18,Kim Kardashian announces skincare brand,Yahoo,news,https://sports.yahoo.com/kim-kardashian-announces-skincare-brand-205850085.html,2026-11-28,L13,secondary
+S20,Kylie Jenner's Lip Kit sold out,International Business Times,news,https://www.ibtimes.com/kylie-jenners-lip-kit-sold-out-heres-how-you-can-get-her-lipstick-christmas-2205284,2026-11-28,L01; P01,secondary
+S21,Kylie Cosmetics relaunches with shoppable livestream,Glossy,news,https://www.glossy.co/beauty/kylie-cosmetics-relaunches-with-shoppable-livestream/,2026-11-28,L14; P05,secondary
+S22,Kim Kardashian launches skin care line SKKN by Kim,Good Morning America,news,https://www.goodmorningamerica.com/gma/story/kim-kardashian-launches-skin-care-line-skkn-kim-85111259,2026-11-28,L15; P06,secondary
+S23,SKKN by Kim launch,E! Online,news,https://fr.eonline.com/news/1335172/kim-kardashian-skkn-by-kim-launch,2026-11-28,L16,secondary
+S24,Kris Jenner and SKKN by Kim makeup,Marie Claire,news,https://www.marieclaire.com/beauty/kris-jenner-skkn-by-kim-makeup,2026-11-28,L17; P07,secondary
+S25,SKKN by Kim winds down operations,BeautyMatter,trade press,https://www.beautymatter.com/articles/skkn-by-kim-winds-down-operations,2026-11-28,L20,secondary
+S30,Coty Inc. Form 8-K (Kylie agreement),Coty Inc. via SEC EDGAR,primary filing,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001024305&type=8-K,2026-11-28,L07; C1,primary (accession 0001193125-19-294319)
+S31,Coty Inc. Form 8-K (Kylie closing),Coty Inc. via SEC EDGAR,primary filing,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001024305&type=8-K,2026-11-28,L08; C2,primary (accession 0001193125-20-002203)
+S32,Coty and Kim Kardashian West announce strategic relationship,Coty / Business Wire,press release,https://www.businesswire.com/news/home/20200629005326/en/Coty-and-Kim-Kardashian-West-Announce-Strategic-Relationship-to-Expand-Beauty-Brands-Globally,2026-11-28,L09; C3,primary
+S33,Coty completes purchase of 20% stake in Kim Kardashian West business,Coty / Business Wire,press release,https://www.businesswire.com/news/home/20210105005325/en/Coty-Completes-Purchase-of-20-Stake-in-Kim-Kardashian-West-Business,2026-11-28,L10; C4,primary
+S34,Kylie Cosmetics relaunch announcement,Coty / Business Wire,press release,https://www.businesswire.com/news/home/20210701005658/en,2026-11-28,L12; C5; P05,primary
+S35,Coty divests stake in SKKN by Kim,Coty Inc.,press release,https://coty.com/news/coty-divests-stake-in-skkn-by-kim,2026-11-28,L19; C6,primary
+S36,Coty names Sue Y. Nabi Chief Executive Officer,Coty / Business Wire,press release,https://www.businesswire.com/news/home/20200702005223/en,2026-12-01,C3 confound,primary
+S37,Coty takes stake in KKW,Happi,trade press,https://www.happi.com/contents/view_breaking-news/2020-06-29/coty-takes-stake-in-kkw/,2026-11-28,C3 confound (earlier talks),secondary
+S40,NikeSKIMS official announcement,Nike Inc.,press release,https://about.nike.com/en/newsroom/releases/nikeskims-official-announcement,2026-11-28,L18; P08,primary
+S41,NikeSKIMS first collection,Nike Inc.,press release,https://about.nike.com/en/newsroom/releases/nikeskims-first-collection-official-film-images,2026-11-28,L21; P08,primary

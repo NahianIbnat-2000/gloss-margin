@@ -1,0 +1,33 @@
+{
+  "products": 8494,
+  "brands": 304,
+  "P6_product_weighted_relationship_verified_V1": 0.3905,
+  "product_weighted_relationship_verified_V1_or_V2": 0.4184,
+  "product_weighted_operating_group_known": 0.4473,
+  "brand_weighted_relationship_verified_V1_or_V2": 0.227,
+  "brand_weighted_operating_group_known": 0.2533,
+  "product_weighted_controlling_or_full": 0.3791,
+  "product_weighted_licensing": 0.0385,
+  "product_weighted_minority_investment": 0.0,
+  "product_weighted_joint_venture": 0.0,
+  "unresolved_brands": 235,
+  "products_in_unresolved_brands": 4940,
+  "rows_by_evidence_level": {
+    "none": 227,
+    "V1": 71,
+    "V2": 6
+  },
+  "rows_by_relationship": {
+    "unresolved ownership": 235,
+    "controlling ownership": 56,
+    "licensing arrangement": 9,
+    "full ownership": 3,
+    "distribution relationship": 1
+  },
+  "P6_threshold": 0.9,
+  "P6_passed": false,
+  "categories_50plus": 52,
+  "categories_with_operating_group_coverage_ge_0.9": 0,
+  "categories_with_operating_group_coverage_ge_0.75": 0,
+  "note": "Assortment shares of product listings, not sales. Not market concentration."
+}

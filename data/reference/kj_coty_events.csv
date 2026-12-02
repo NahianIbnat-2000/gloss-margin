@@ -1,0 +1,7 @@
+coty_event_id,date,event,brand,stake_pct,consideration_usd_m,event_kind,source_id,known_confound,provisional_status
+C1,2019-11-18,Agreement to buy 51% of Kylie beauty business,Kylie Cosmetics,51,600,announcement,S30,"Talks rumoured beforehand; 8-K screen pending",GO-pending-screen
+C2,2020-01-06,Closing of Kylie transaction,Kylie Cosmetics,51,600,completion,S31,"Scheduled closing (low new information)",CONDITIONAL
+C3,2020-06-29,Agreement to buy 20% of Kim Kardashian West's beauty business,KKW Beauty,20,200,announcement,S32,"Talks disclosed earlier in June 2020 (S37); Sue Nabi named CEO 2020-07-02, t+3 sessions (S36)",CONDITIONAL
+C4,2021-01-05,Completion of 20% KKW purchase,KKW Beauty,20,200,completion,S33,"Scheduled closing (low new information)",CONDITIONAL
+C5,2021-07-01,Kylie Cosmetics relaunch announcement,Kylie Cosmetics,,,brand news,S34,"Brand-level news, not a transaction",CONDITIONAL
+C6,2025-03-21,Sale of 20% SKKN stake to SKIMS,SKKN by Kim,20,,divestment,S35,"Buy-back talks reported July 2023 (anticipated); terms undisclosed",CONDITIONAL

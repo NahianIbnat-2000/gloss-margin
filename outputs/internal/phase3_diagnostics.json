@@ -1,0 +1,219 @@
+{
+  "banner": "EXPLORATORY - ingredient mapping (P5) not yet validated. Not for publication.",
+  "matrix": {
+    "products": 5045,
+    "ingredients": 7915,
+    "nonzeros": 156972,
+    "density": 0.00393,
+    "ingredients_in_one_product": 3302,
+    "share_ingredients_in_one_product": 0.417,
+    "top10_ubiquitous": {
+      "water": 3816,
+      "glycerin": 3065,
+      "phenoxyethanol": 2723,
+      "fragrance": 2117,
+      "tocopherol": 2003,
+      "citric acid": 1780,
+      "butylene glycol": 1725,
+      "caprylyl glycol": 1618,
+      "ethylhexylglycerin": 1521,
+      "CI 77891": 1494
+    }
+  },
+  "method_agreement_overlap@10": {
+    "jaccard~tfidf": 0.69,
+    "jaccard~position": 0.564,
+    "tfidf~position": 0.662
+  },
+  "sensitivity_overlap@10_vs_baseline": {
+    "drop_df<=1": {
+      "jaccard": 0.951,
+      "tfidf": 0.931
+    },
+    "drop_df<=5": {
+      "jaccard": 0.914,
+      "tfidf": 0.863
+    },
+    "drop_top1pct_df": {
+      "jaccard": 0.575,
+      "tfidf": 0.783
+    },
+    "drop_top20_df": {
+      "jaccard": 0.714,
+      "tfidf": 0.893
+    }
+  },
+  "parse_uncertainty_overlap@10_high_confidence_entries_only": {
+    "jaccard": 0.916,
+    "tfidf": 0.934
+  },
+  "share_of_matrix_entries_from_medium_confidence_rules": 0.0205,
+  "stability_overlap@10_under_10pct_entry_dropout": {
+    "jaccard": 0.736,
+    "tfidf": 0.787
+  },
+  "list_length_spearman_with_mean_top10_similarity": {
+    "jaccard": 0.059,
+    "tfidf": 0.051,
+    "position": -0.02
+  },
+  "list_length_quartiles": {
+    "0.25": 21.0,
+    "0.5": 29.0,
+    "0.75": 39.0
+  },
+  "category_sensitivity": {
+    "overlap@10_harmonised_vs_original_category": 0.974,
+    "overlap@10_harmonised_vs_no_category_restriction": 0.288,
+    "share_of_unrestricted_top10_in_other_category": 0.713
+  },
+  "same_brand_share_in_top10": {
+    "jaccard": 0.179,
+    "tfidf": 0.181,
+    "position": 0.159
+  },
+  "cross_brand_only_top10_mean_jaccard": 0.212,
+  "all_top10_mean_jaccard": 0.246,
+  "identical_ingredient_list_pairs_top10": {
+    "directed_pairs": 648,
+    "same_brand_share": 0.966
+  },
+  "graph_threshold_profile": [
+    {
+      "k": 10,
+      "min_similarity": 0.0,
+      "edges": 35591,
+      "isolated": 0,
+      "components": 90,
+      "giant_component_share": 0.075
+    },
+    {
+      "k": 10,
+      "min_similarity": 0.1,
+      "edges": 33271,
+      "isolated": 85,
+      "components": 182,
+      "giant_component_share": 0.075
+    },
+    {
+      "k": 10,
+      "min_similarity": 0.2,
+      "edges": 18700,
+      "isolated": 750,
+      "components": 943,
+      "giant_component_share": 0.069
+    },
+    {
+      "k": 10,
+      "min_similarity": 0.3,
+      "edges": 5654,
+      "isolated": 2253,
+      "components": 2762,
+      "giant_component_share": 0.025
+    },
+    {
+      "k": 10,
+      "min_similarity": 0.4,
+      "edges": 2166,
+      "isolated": 3144,
+      "components": 3756,
+      "giant_component_share": 0.01
+    },
+    {
+      "k": 10,
+      "min_similarity": 0.5,
+      "edges": 1281,
+      "isolated": 3608,
+      "components": 4172,
+      "giant_component_share": 0.003
+    }
+  ],
+  "community_stability_leiden_full_graph": {
+    "0.5": {
+      "runs": 10,
+      "mean_pairwise_ARI": 1.0,
+      "min_pairwise_ARI": 1.0,
+      "communities_median": 182.0
+    },
+    "1.0": {
+      "runs": 10,
+      "mean_pairwise_ARI": 0.9973642891713431,
+      "min_pairwise_ARI": 0.9925870632944025,
+      "communities_median": 183.0
+    },
+    "2.0": {
+      "runs": 10,
+      "mean_pairwise_ARI": 0.9959098565967579,
+      "min_pairwise_ARI": 0.9848466154444803,
+      "communities_median": 185.0
+    }
+  },
+  "full_graph_note": "kNN is built within categories, so the full graph splits into category components; full-graph ARI mostly reflects that split. See within-category results.",
+  "community_stability_within_category": {
+    "Moisturizers": {
+      "nodes": 379,
+      "components": 1,
+      "res_0.5": {
+        "runs": 10,
+        "mean_pairwise_ARI": 0.5419397767516085,
+        "min_pairwise_ARI": 0.27407942178064104,
+        "communities_median": 5.0
+      },
+      "res_1.0": {
+        "runs": 10,
+        "mean_pairwise_ARI": 0.6661453419922321,
+        "min_pairwise_ARI": 0.5086473248930442,
+        "communities_median": 11.0
+      }
+    },
+    "Face Serums": {
+      "nodes": 357,
+      "components": 7,
+      "res_0.5": {
+        "runs": 10,
+        "mean_pairwise_ARI": 0.512130552498165,
+        "min_pairwise_ARI": 0.24477110884877099,
+        "communities_median": 10.0
+      },
+      "res_1.0": {
+        "runs": 10,
+        "mean_pairwise_ARI": 0.5513415492787033,
+        "min_pairwise_ARI": 0.4010512557563639,
+        "communities_median": 16.5
+      }
+    },
+    "Shampoo": {
+      "nodes": 226,
+      "components": 1,
+      "res_0.5": {
+        "runs": 10,
+        "mean_pairwise_ARI": 0.7401323093192692,
+        "min_pairwise_ARI": 0.5366555345110368,
+        "communities_median": 5.0
+      },
+      "res_1.0": {
+        "runs": 10,
+        "mean_pairwise_ARI": 0.883141264870908,
+        "min_pairwise_ARI": 0.7496338712481287,
+        "communities_median": 8.5
+      }
+    },
+    "Foundation": {
+      "nodes": 151,
+      "components": 1,
+      "res_0.5": {
+        "runs": 10,
+        "mean_pairwise_ARI": 0.8816114890312715,
+        "min_pairwise_ARI": 0.6985600662404764,
+        "communities_median": 3.0
+      },
+      "res_1.0": {
+        "runs": 10,
+        "mean_pairwise_ARI": 0.7064995525221492,
+        "min_pairwise_ARI": 0.5299601717731348,
+        "communities_median": 6.0
+      }
+    }
+  },
+  "runtime_seconds": 38.3
+}
