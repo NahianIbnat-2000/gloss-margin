@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -239,5 +239,8 @@ $('forest').innerHTML=CO.filter(c=>c[0]!=='highlights_missing').sort((a,b)=>b[1]
 $('vc').innerHTML=VC.map(v=>`<div class="r"><span>${v[0]}</span><span class="t"><span style="width:${v[2]*100}%"></span></span><b>${Math.round(v[2]*100)}%</b></div>`).join('');
 }
 </script>
+<button id="themeBtn" aria-label="Switch light or dark" style="position:fixed;right:14px;bottom:14px;z-index:50;border:1px solid var(--line,#ccc);background:var(--card,#fff);color:var(--ink,#171717);border-radius:20px;padding:7px 14px;font:500 13px Inter,sans-serif;cursor:pointer">Dark</button>
+<script>(()=>{const r=document.documentElement,b=document.getElementById('themeBtn');let t='light';try{t=localStorage.getItem('gm-theme')||'light'}catch(e){}
+const set=v=>{r.dataset.theme=v;b.textContent=v==='light'?'Dark':'Light';try{localStorage.setItem('gm-theme',v)}catch(e){}};set(t);b.onclick=()=>set(r.dataset.theme==='light'?'dark':'light')})()</script>
 </body>
 </html>
