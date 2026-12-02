@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Behind the Gloss</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,600;6..96,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a business dossier, cool and exact; no gossip, every fact tagged with where it comes from.
+   IDEA: a press kit folder: each brand is a file with a money-in / money-out ledger and a dated timeline.
+   PICTURE: the KKW ledger (USD 200m in, USD 74m back) as two bars; the Kylie allocation strip.
+   COLOUR and TYPE: berry #7E1734 cover, accent #A8183F, ivory, ink, lip tint, chrome, capital green; Bodoni Moda + Inter.
+   LAYOUT: finding first, comparison table of Coty's two deals, then one band per dossier with timeline. */
+:root{color-scheme:light dark;
+--bg:light-dark(#FFF8EF,#151112);--ink:light-dark(#171717,#FFF8EF);--mute:light-dark(#5b5552,#c9bfbb);
+--pink:#A8183F;--berry:#7E1734;--tint:#F5B8CB;--chrome:#C7CBD1;--green:light-dark(#28543C,#6fb08c);
+--line:light-dark(#e8ddd2,#3a3133);--card:light-dark(#fffdf9,#1f1919)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Bodoni Moda",Georgia,serif;font-weight:800;line-height:1.05;text-wrap:balance;margin:0 0 .4em}
+h1{font-size:clamp(32px,5vw,52px)}h2{font-size:clamp(26px,3.4vw,38px)}
+h3{font:600 17px/1.3 Inter,sans-serif;margin:0 0 .4em}
+p{max-width:68ch;margin:.5em 0}a{color:var(--pink)}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+.top{background:var(--berry);color:#FFF8EF}.top a{color:#FFF8EF}
+.kick{font-size:14px;opacity:.85;margin-bottom:10px}.lede{font-size:18px;max-width:62ch}
+.ledger{display:grid;gap:14px;margin-top:26px;max-width:860px}
+.ledger .r{display:grid;grid-template-columns:11em minmax(0,1fr) 6em;gap:12px;align-items:center}
+.ledger .t{height:40px;border-radius:20px;background:rgba(255,248,239,.15);overflow:hidden}
+.ledger .t span{display:block;height:100%;border-radius:20px}
+.ledger b{font:800 22px/1 "Bodoni Moda",Georgia,serif;text-align:right;font-variant-numeric:tabular-nums}
+.note{font-size:13px;color:var(--mute)}.top .note{color:#f3d3dc}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{font-weight:600;color:var(--mute);font-size:13px}
+.doss{border-top:1px solid var(--line)}
+.dg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,3vw,44px);align-items:start;margin-top:14px}
+.tl{list-style:none;margin:0;padding:0;border-left:2px solid var(--line)}
+.tl li{position:relative;padding:0 0 16px 20px}
+.tl li::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:6px;background:var(--bg);border:2px solid var(--pink)}
+.tl time{display:block;font-size:13px;color:var(--mute);font-variant-numeric:tabular-nums}
+.tier{font-size:12px;font-weight:600;padding:1px 8px;border-radius:10px;margin-left:6px;white-space:nowrap}
+.t-filing{background:var(--green);color:#FFF8EF}.t-release{background:var(--tint);color:#171717}.t-reported{background:var(--chrome);color:#171717}
+.facts{display:grid;gap:10px}
+.facts div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.facts b{display:block;font:800 26px/1.1 "Bodoni Moda",Georgia,serif;color:var(--pink);font-variant-numeric:tabular-nums}
+.facts span{font-size:14px}
+.bar{display:flex;height:34px;border-radius:17px;overflow:hidden;margin:8px 0}
+.bar div{display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:600;white-space:nowrap;overflow:hidden}
+.key{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:var(--mute)}
+.key i{display:inline-block;width:11px;height:11px;border-radius:6px;margin-right:5px;vertical-align:-1px}
+.scroll{overflow-x:auto}
+footer{font-size:13px;color:var(--mute)}
+@media(max-width:860px){.dg{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.ledger .r{grid-template-columns:minmax(0,1fr) 5em}.ledger .r .t{grid-column:1/-1;grid-row:2}
+table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;color:var(--mute)}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header class="band top"><div class="wrap">
+<div class="kick"><a href="index.html">← Gloss Margin</a> · 07 Behind the Gloss</div>
+<h1>Coty paid $200m to work with Kim Kardashian's beauty brand. Four years later it took $74m back and closed the deal.</h1>
+<p class="lede">Both of Coty's Kardashian-Jenner deals were mostly paid for contracts with the founder, not for brands Coty would own. The filings show how that bet was recorded, and how one of them ended.</p>
+<div class="ledger" role="img" aria-label="Coty and KKW Beauty: USD 200m paid in 2021, USD 74m received in fiscal 2025">
+<div class="r"><span>Paid, January 2021</span><span class="t"><span style="width:100%;background:#FFF8EF"></span></span><b>$200.0m</b></div>
+<div class="r"><span>Received, fiscal 2025</span><span class="t"><span style="width:37%;background:#F5B8CB"></span></span><b>$74.0m</b></div>
+</div>
+<p class="note">Received: Coty's cash proceeds from ending the KKW Collaboration Agreement and selling its 20% stake, as reported in its fiscal 2025 cash flow statement. Coty also recorded a net loss of about $71m on the exit. Not adjusted for interest or for any profit Coty earned from the agreement in between.</p>
+</div></header>
+
+<section class="band"><div class="wrap">
+<h2>Coty's two celebrity deals, side by side</h2>
+<div class="scroll"><table class="stack">
+<thead><tr><th></th><th>Kylie Cosmetics</th><th>KKW Beauty / SKKN BY KIM</th></tr></thead>
+<tbody>
+<tr><td>Deal</td><td>51% of King Kylie LLC; agreed 18 Nov 2019, closed 6 Jan 2020</td><td>20% of KKW Holdings; agreed 29 Jun 2020, closed 4 Jan 2021</td></tr>
+<tr><td>Price</td><td>$600.0m cash</td><td>$200.0m</td></tr>
+<tr><td>Booked as contracts with the founder</td><td>$649.0m (collaboration $369.0m, licence $280.0m): 79.8% of the $812.9m total value</td><td>$180.6m collaboration agreement: 90.3% of the price</td></tr>
+<tr><td>Booked as the business itself</td><td>No trademark; goodwill $128.6m; the other 49% valued at $212.9m</td><td>20% equity stake $19.4m (9.7%), equity method</td></tr>
+<tr><td>Contract life</td><td>20 years</td><td>20 years</td></tr>
+<tr><td>Where it stands</td><td>Still in Coty's brand chart (fiscal 2023 10-K)</td><td>Ended 21 Mar 2025: agreement terminated, stake sold, $142.5m of remaining contract value written off</td></tr>
+</tbody></table></div>
+<p class="note">All amounts as disclosed by Coty, USD. "Booked as" refers to Coty's purchase price allocations, which record accounting values on the deal date, not market values.</p>
+</div></section>
+
+<section class="band doss"><div class="wrap">
+<h2>Kylie Cosmetics</h2>
+<div class="dg">
+<div>
+<p>Coty bought control of Kylie Jenner's beauty business but booked no trademark at all. Four-fifths of the value sits in two 20-year agreements with the founder, so what Coty recorded buying is her continued involvement. In fiscal 2022 Coty reported lower Kylie Skin sales and put it down to less product innovation.</p>
+<div class="bar" role="img" aria-label="Kylie allocation: founder contracts 79.8%, goodwill 15.8%, other 4.4%"><div style="flex:.798;background:var(--berry);color:#FFF8EF">Founder contracts 79.8%</div><div style="flex:.158;background:#171717;color:#FFF8EF">15.8%</div><div style="flex:.044;background:var(--chrome)"></div></div>
+<div class="key"><span><i style="background:var(--berry)"></i>Founder contracts</span><span><i style="background:#171717"></i>Goodwill</span><span><i style="background:var(--chrome)"></i>Customer relationships and net assets</span></div>
+<p class="note">Detail and the full allocation: <a href="buying-the-brand.html">06 Buying the Brand</a>.</p>
+</div>
+<ol class="tl" id="tl-kylie"></ol>
+</div>
+</div></section>
+
+<section class="band doss"><div class="wrap">
+<h2>KKW Beauty to SKKN BY KIM</h2>
+<div class="dg">
+<div>
+<p>Coty's $200m bought a 20% stake and the right to make and sell Kim Kardashian beauty products outside the existing KKW range. Nine-tenths of the price went to that collaboration agreement. The deal also gave Coty an option to buy a further 31%, and the sellers an option to make Coty buy it; Coty judged exercise of either to be remote.</p>
+<div class="facts">
+<div><b>$180.6m</b><span>of the $200m booked as the collaboration agreement, amortised over 20 years</span></div>
+<div><b>$5.6m</b><span>book value of the 20% stake by June 2024, down from $19.4m at purchase</span></div>
+<div><b>$142.5m</b><span>of agreement value still on the books when it was terminated in March 2025</span></div>
+</div>
+</div>
+<ol class="tl" id="tl-kkw"></ol>
+</div>
+</div></section>
+
+<section class="band doss"><div class="wrap">
+<h2>SKIMS, the buyer</h2>
+<p>When Coty left, its stake went to SKIMS, Kim Kardashian's shapewear and apparel company, which said it would put beauty and lifestyle under one brand. SKKN BY KIM was later reported to be winding down, with products to return under the SKIMS name. SKIMS is private, so no allocation or price for this step is public.</p>
+<ol class="tl" id="tl-skims" style="margin-top:14px"></ol>
+</div></section>
+
+<section class="band doss"><div class="wrap">
+<h2>What the filings can and cannot say</h2>
+<p>They show what Coty paid, how its accountants split that price, and what came back. They do not show what either business earned, because Coty does not report brand-level sales for them. None of these brands appear in the Sephora data used elsewhere on this site, so they are told as business histories, not product or price comparisons. No claim is made that fame or television raised or lowered any value.</p>
+<p><span class="tier t-filing">Filing</span> SEC filing by Coty &nbsp; <span class="tier t-release">Company release</span> press release by the company &nbsp; <span class="tier t-reported">Reported</span> news or trade press</p>
+</div></section>
+
+<footer class="band"><div class="wrap">
+<p><b>Sources.</b> Coty Inc. Form 10-K for fiscal <a href="https://www.sec.gov/Archives/edgar/data/1024305/000102430520000084/coty-20200630.htm">2020</a>, <a href="https://www.sec.gov/Archives/edgar/data/1024305/000102430522000053/coty-20220630.htm">2022</a>, <a href="https://www.sec.gov/Archives/edgar/data/1024305/000102430523000060/coty-20230630.htm">2023</a> and <a href="https://www.sec.gov/Archives/edgar/data/1024305/000102430525000030/coty-20250630.htm">2025</a>; <a href="https://www.sec.gov/Archives/edgar/data/1024305/000102430525000018/coty-20250331.htm">Form 10-Q, quarter ended 31 March 2025</a>; <a href="https://coty.com/news/coty-divests-stake-in-skkn-by-kim">Coty press release, 21 March 2025</a>; <a href="https://www.businesswire.com/news/home/20200629005326/en/Coty-and-Kim-Kardashian-West-Announce-Strategic-Relationship-to-Expand-Beauty-Brands-Globally">Coty press release, 29 June 2020</a>. Reported events: links in the repository's <code>data/reference/kj_sources.csv</code>.</p>
+<p>Gloss Margin · Not gossip. Econometrics.</p>
+</div></footer>
+
+<script>
+{
+const T={
+ kylie:[['30 Nov 2015','First Lip Kit release','reported'],['18 Nov 2019','Coty agrees to buy 51% for $600m','filing'],['6 Jan 2020','Deal closes','filing'],['1 Jul 2021','Relaunch with a reformulated range announced','release'],['FY2022','Coty reports lower Kylie Skin sales','filing'],['FY2023','Kylie Jenner still in Coty brand chart','filing']],
+ kkw:[['21 Jun 2017','KKW Beauty launches','reported'],['29 Jun 2020','Coty agrees to buy 20% for $200m','release'],['4 Jan 2021','Deal closes; $180.6m booked as collaboration agreement','filing'],['Jul 2021','KKW Beauty closes temporarily to rebrand','reported'],['21 Jun 2022','SKKN BY KIM launches','reported'],['26 Jan 2024','SKKN BY KIM adds makeup','reported'],['21 Mar 2025','Coty sells stake, agreement terminated, $142.5m written off','filing'],['FY2025','$74.0m cash received; about $71m net loss','filing']],
+ skims:[['21 Mar 2025','Buys Coty\'s 20% stake; plans to unite beauty and lifestyle under SKIMS','release'],['29 Jun 2025','SKKN BY KIM winds down; products to relaunch under SKIMS','reported']]};
+const lab={filing:'Filing',release:'Company release',reported:'Reported'},cls={filing:'t-filing',release:'t-release',reported:'t-reported'};
+for(const k of Object.keys(T))document.getElementById('tl-'+k).innerHTML=T[k].map(([d,e,s])=>`<li><time>${d}<span class="tier ${cls[s]}">${lab[s]}</span></time>${e}</li>`).join('');
+}
+</script>
+</body>
+</html>

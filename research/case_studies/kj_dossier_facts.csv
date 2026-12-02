@@ -1,0 +1,16 @@
+fact_id,dossier,date,fact,value_usd_m,source_tier,source
+F01,Kylie Cosmetics,2019-11-18,Coty agrees to buy 51% of King Kylie LLC (base price USD 600.0m cash),600.0,filing,Coty 10-K FY2020 (acc. 0001024305-20-000084)
+F02,Kylie Cosmetics,2020-01-06,Transaction closes; total value recognised 812.9 incl. NCI 212.9,812.9,filing,Coty 10-K FY2020
+F03,Kylie Cosmetics,2020-01-06,Collaboration agreement 369.0 and licence agreement 280.0 recognised; 20-year lives; no trademark recognised,649.0,filing,Coty 10-K FY2020
+F04,Kylie Cosmetics,2022,Coty reports lower net revenue from Kylie Skin products due to less innovation,,filing,Coty 10-K FY2022 (acc. 0001024305-22-000053)
+F05,Kylie Cosmetics,2023,Kylie Jenner listed in Coty's Prestige brand chart,,filing,Coty 10-K FY2023 (acc. 0001024305-23-000060)
+F06,KKW Beauty / SKKN BY KIM,2020-06-29,Coty agrees to buy 20% of Kim Kardashian West's beauty business for USD 200m,200.0,company release,Coty / Business Wire press release 2020-06-29
+F07,KKW Beauty / SKKN BY KIM,2021-01-04,Purchase of 20% of KKW Holdings completed; USD 200.0m allocated: KKW Collaboration Agreement 180.6 (20-year life) and 20% equity 19.4 (equity method),200.0,filing,Coty 10-K FY2023
+F08,KKW Beauty / SKKN BY KIM,2021-01-04,Call/put options on a further 31% of KKW Holdings; exercise deemed remote by Coty,,filing,Coty 10-K FY2023
+F09,KKW Beauty / SKKN BY KIM,2024-06-30,Carrying value of the 20% equity investment: USD 5.6m,5.6,filing,Coty 10-Q for quarter ended 2025-03-31 (acc. 0001024305-25-000018)
+F10,KKW Beauty / SKKN BY KIM,2025-03-21,Coty sells its 20% stake (KKW Sale Agreement with New KKW Holdings LLC); collaboration agreement terminated; Coty press release says stake sold to SKIMS,,filing,Coty 10-Q Q3 FY2025; Coty press release 2025-03-21
+F11,KKW Beauty / SKKN BY KIM,2025-03-21,Remaining KKW Collaboration Agreement carrying amount of USD 142.5m derecognised,142.5,filing,Coty 10-K FY2025 (acc. 0001024305-25-000030) as summarised by app.edgar.tools
+F12,KKW Beauty / SKKN BY KIM,FY2025,Cash proceeds from termination of collaboration agreement and sale of equity investment: USD 74.0m,74.0,filing,Coty 10-K FY2025 cash flow statement
+F13,KKW Beauty / SKKN BY KIM,FY2025,Net loss on termination of the KKW Collaboration Agreement: USD 71.0m (Q3 release: 71.1m loss on divestiture of SKKN),71.0,filing,Coty 10-K FY2025; Coty Q3 FY2025 earnings release
+F14,SKIMS,2025-03-21,SKIMS to unite beauty and lifestyle ventures under one brand,,company release,Coty press release 2025-03-21
+F15,SKIMS,2025-06-29,SKKN BY KIM winds down; products to relaunch under SKIMS,,reported,BeautyMatter
