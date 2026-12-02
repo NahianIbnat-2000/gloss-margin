@@ -1,0 +1,44 @@
+category,products,brands,sd_log_price,between_brand_share
+Perfume | ml,535,64,0.508,0.593
+Moisturizers | ml,342,88,0.713,0.724
+Face Serums | ml,337,90,0.863,0.823
+Rollerballs & Travel Size | ml,273,44,0.324,0.857
+Shampoo | ml,202,46,0.431,0.876
+Hair Styling Products | ml,190,31,0.674,0.592
+Face Wash & Cleansers | ml,181,82,0.563,0.792
+Conditioner | ml,160,42,0.508,0.935
+Body Lotions & Body Oils | ml,154,67,1.127,0.852
+Eye Creams & Treatments | ml,145,75,0.573,0.922
+Cologne | ml,123,22,0.378,0.62
+Lipstick | g,108,47,0.673,0.658
+Scalp Treatments | ml,102,41,0.803,0.727
+Hair Masks | ml,102,35,0.581,0.818
+Foundation | ml,100,53,0.348,0.703
+Mascara | ml,99,52,0.54,0.845
+Face Primer | ml,93,55,0.486,0.703
+Face Masks | ml,87,47,0.805,0.945
+Face Sunscreen | ml,75,37,0.638,0.547
+Toners | ml,70,44,0.661,0.764
+Setting Spray & Powder | g,59,34,0.643,0.66
+Concealer | ml,58,41,0.542,0.624
+Lip Balms & Treatments | ml,57,48,0.837,0.96
+Eyebrow | g,57,30,1.871,0.56
+Lip Balms & Treatments | g,56,36,0.949,0.87
+Face Oils | ml,56,39,0.845,0.906
+Hair Oil | ml,55,34,0.701,0.879
+Highlighter | g,54,37,0.543,0.816
+Blush | g,53,35,0.355,0.784
+Mists & Essences | ml,53,38,0.972,0.94
+Lip Gloss | ml,51,35,0.474,0.848
+Eyeliner | g,50,35,1.194,0.664
+Leave-In Conditioner | ml,49,27,0.54,0.766
+Eyeliner | ml,40,27,0.844,0.614
+Bronzer | g,40,28,0.493,0.786
+Foundation | g,39,26,0.509,0.506
+Body Wash & Shower Gel | ml,38,21,0.673,0.938
+Setting Spray & Powder | ml,37,25,1.093,0.836
+Eye Palettes | g,34,20,1.124,0.993
+Eyebrow | ml,34,22,0.942,0.704
+Hair Primers | ml,34,16,0.493,0.649
+Eyeshadow | g,32,23,0.79,0.866
+Lip Liner | g,32,23,0.885,0.894

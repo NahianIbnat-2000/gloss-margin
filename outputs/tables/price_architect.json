@@ -1,0 +1,239 @@
+{
+  "note": "Associations only; listed prices, one snapshot; shares of listings not sales.",
+  "sample": {
+    "sample_products": 4546,
+    "brands": 261,
+    "categories": 43,
+    "celebrity_products": 161,
+    "celebrity_brands": 10,
+    "P8_threshold_3000_met": true
+  },
+  "variance": {
+    "total_within_category_variance": 0.4802,
+    "between_brand_share": 0.7625
+  },
+  "hedonic": {
+    "n": 4546,
+    "r2": 0.914,
+    "clusters": 261,
+    "coefficients": [
+      {
+        "term": "lsize",
+        "coef": -0.8952,
+        "se": 0.0248,
+        "ci_low": -0.9438,
+        "ci_high": -0.8465,
+        "pct_diff": NaN,
+        "pct_ci": null
+      },
+      {
+        "term": "vegan",
+        "coef": -0.1169,
+        "se": 0.0798,
+        "ci_low": -0.2732,
+        "ci_high": 0.0394,
+        "pct_diff": -11.0,
+        "pct_ci": [
+          -23.9,
+          4.0
+        ]
+      },
+      {
+        "term": "cruelty_free",
+        "coef": 0.0384,
+        "se": 0.0563,
+        "ci_low": -0.0719,
+        "ci_high": 0.1487,
+        "pct_diff": 3.9,
+        "pct_ci": [
+          -6.9,
+          16.0
+        ]
+      },
+      {
+        "term": "clean_sephora",
+        "coef": -0.084,
+        "se": 0.0708,
+        "ci_low": -0.2227,
+        "ci_high": 0.0547,
+        "pct_diff": -8.1,
+        "pct_ci": [
+          -20.0,
+          5.6
+        ]
+      },
+      {
+        "term": "planet_positive",
+        "coef": -0.0762,
+        "se": 0.0916,
+        "ci_low": -0.2558,
+        "ci_high": 0.1034,
+        "pct_diff": -7.3,
+        "pct_ci": [
+          -22.6,
+          10.9
+        ]
+      },
+      {
+        "term": "no_parabens",
+        "coef": -0.0906,
+        "se": 0.0543,
+        "ci_low": -0.197,
+        "ci_high": 0.0158,
+        "pct_diff": -8.7,
+        "pct_ci": [
+          -17.9,
+          1.6
+        ]
+      },
+      {
+        "term": "fragrance_free",
+        "coef": -0.1197,
+        "se": 0.0806,
+        "ci_low": -0.2777,
+        "ci_high": 0.0382,
+        "pct_diff": -11.3,
+        "pct_ci": [
+          -24.2,
+          3.9
+        ]
+      },
+      {
+        "term": "hyaluronic",
+        "coef": 0.0396,
+        "se": 0.0481,
+        "ci_low": -0.0547,
+        "ci_high": 0.1339,
+        "pct_diff": 4.0,
+        "pct_ci": [
+          -5.3,
+          14.3
+        ]
+      },
+      {
+        "term": "vitamin_c",
+        "coef": 0.0443,
+        "se": 0.0602,
+        "ci_low": -0.0737,
+        "ci_high": 0.1623,
+        "pct_diff": 4.5,
+        "pct_ci": [
+          -7.1,
+          17.6
+        ]
+      },
+      {
+        "term": "anti_aging",
+        "coef": 0.2723,
+        "se": 0.0523,
+        "ci_low": 0.1697,
+        "ci_high": 0.3748,
+        "pct_diff": 31.3,
+        "pct_ci": [
+          18.5,
+          45.5
+        ]
+      },
+      {
+        "term": "highlights_missing",
+        "coef": -0.0946,
+        "se": 0.0433,
+        "ci_low": -0.1794,
+        "ci_high": -0.0098,
+        "pct_diff": -9.0,
+        "pct_ci": [
+          -16.4,
+          -1.0
+        ]
+      },
+      {
+        "term": "online_only",
+        "coef": 0.0376,
+        "se": 0.0528,
+        "ci_low": -0.0659,
+        "ci_high": 0.141,
+        "pct_diff": 3.8,
+        "pct_ci": [
+          -6.4,
+          15.1
+        ]
+      },
+      {
+        "term": "sephora_exclusive",
+        "coef": -0.1625,
+        "se": 0.0932,
+        "ci_low": -0.3451,
+        "ci_high": 0.0201,
+        "pct_diff": -15.0,
+        "pct_ci": [
+          -29.2,
+          2.0
+        ]
+      },
+      {
+        "term": "limited_edition",
+        "coef": 0.0545,
+        "se": 0.051,
+        "ci_low": -0.0455,
+        "ci_high": 0.1545,
+        "pct_diff": 5.6,
+        "pct_ci": [
+          -4.4,
+          16.7
+        ]
+      },
+      {
+        "term": "new",
+        "coef": 0.0147,
+        "se": 0.0535,
+        "ci_low": -0.0901,
+        "ci_high": 0.1195,
+        "pct_diff": 1.5,
+        "pct_ci": [
+          -8.6,
+          12.7
+        ]
+      },
+      {
+        "term": "group_verified",
+        "coef": 0.1108,
+        "se": 0.0877,
+        "ci_low": -0.0611,
+        "ci_high": 0.2827,
+        "pct_diff": 11.7,
+        "pct_ci": [
+          -5.9,
+          32.7
+        ]
+      },
+      {
+        "term": "celebrity",
+        "coef": 0.0146,
+        "se": 0.0945,
+        "ci_low": -0.1707,
+        "ci_high": 0.1999,
+        "pct_diff": 1.5,
+        "pct_ci": [
+          -15.7,
+          22.1
+        ]
+      }
+    ]
+  },
+  "brand_fe_model": {
+    "r2": 0.976
+  },
+  "celebrity": {
+    "founder_groups": 9,
+    "brands": 10,
+    "mean_index_celebrity": -0.1014,
+    "price_level_vs_typical": 0.904,
+    "mean_index_other_brands": -0.0093,
+    "permutation_p_two_sided": 0.4945,
+    "draws": 20000,
+    "leave_one_group_out_range": [
+      0.864,
+      0.956
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+term,coef,se,ci_low,ci_high,pct_diff,pct_ci
+lsize,-0.8952,0.0248,-0.9438,-0.8465,,
+vegan,-0.1169,0.0798,-0.2732,0.0394,-11.0,"[np.float64(-23.9), np.float64(4.0)]"
+cruelty_free,0.0384,0.0563,-0.0719,0.1487,3.9,"[np.float64(-6.9), np.float64(16.0)]"
+clean_sephora,-0.084,0.0708,-0.2227,0.0547,-8.1,"[np.float64(-20.0), np.float64(5.6)]"
+planet_positive,-0.0762,0.0916,-0.2558,0.1034,-7.3,"[np.float64(-22.6), np.float64(10.9)]"
+no_parabens,-0.0906,0.0543,-0.197,0.0158,-8.7,"[np.float64(-17.9), np.float64(1.6)]"
+fragrance_free,-0.1197,0.0806,-0.2777,0.0382,-11.3,"[np.float64(-24.2), np.float64(3.9)]"
+hyaluronic,0.0396,0.0481,-0.0547,0.1339,4.0,"[np.float64(-5.3), np.float64(14.3)]"
+vitamin_c,0.0443,0.0602,-0.0737,0.1623,4.5,"[np.float64(-7.1), np.float64(17.6)]"
+anti_aging,0.2723,0.0523,0.1697,0.3748,31.3,"[np.float64(18.5), np.float64(45.5)]"
+highlights_missing,-0.0946,0.0433,-0.1794,-0.0098,-9.0,"[np.float64(-16.4), np.float64(-1.0)]"
+online_only,0.0376,0.0528,-0.0659,0.141,3.8,"[np.float64(-6.4), np.float64(15.1)]"
+sephora_exclusive,-0.1625,0.0932,-0.3451,0.0201,-15.0,"[np.float64(-29.2), np.float64(2.0)]"
+limited_edition,0.0545,0.051,-0.0455,0.1545,5.6,"[np.float64(-4.4), np.float64(16.7)]"
+new,0.0147,0.0535,-0.0901,0.1195,1.5,"[np.float64(-8.6), np.float64(12.7)]"
+group_verified,0.1108,0.0877,-0.0611,0.2827,11.7,"[np.float64(-5.9), np.float64(32.7)]"
+celebrity,0.0146,0.0945,-0.1707,0.1999,1.5,"[np.float64(-15.7), np.float64(22.1)]"
