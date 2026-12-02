@@ -66,3 +66,8 @@ New rules (each logged as the mapping method): qualifier-stripped (usp, "sunscre
 Effect on the full data: 666 of 11,021 distinct strings (1,063 occurrences) change mapping; canonical ingredients fall from 8,680 to 8,108. Every change was listed and read; false merges found in drafts (lactobacillus/pomegranate, citronellal/citronellol, tocopheryl/tocopherol, green tea/white tea, "terpineol allergens") were blocked by rules and locked in `tests/test_engine_1_4.py`.
 Development check, not a test: of the 48 non-correct rows in the 1.3 review, about 17 are now mapped as the reviewer asked.
 Test design: `P5 engine 1.4 test | engine sha 8813f0337bd0eadc1f06e8e925669689713d10bca9bcb9e90c21ec5df9db16da | seed 20270301 | 150 distinct-uniform + 150 occurrence-weighted | pass: overall >= 0.95`. SHA-256 of that string: `fc80688b8ec5bce13c0e20f8fa1eede1d0316dc82182a0fd6461465bab504d52`.
+
+## Engine 1.4 labels (D47, 2026-12-02): AI review plus blind human spot-check
+Chosen by Nahian before any 1.4 verdict existed: the D43 design. AI review of all 300 rows: `P5_fresh_sample_engine_1_4_AI_REVIEW_by_Claude.csv`.
+AI-review score (not yet checked): overall 86.7% (260/300, Wilson 82.4-90.1); weighted 99.7%; false merges 0; false splits 25; frequent 97.9%, middle 80.7%, rare 71.0%. Below the 95% pass rule.
+Blind spot-check: `P5_spot_check_40_BLIND_engine_1_4.csv`, seed 20270302, 20 rows the AI marked correct and 20 it did not; no AI verdict shown. Score with `python research/ingredients/spot_check.py score <sheet> 1.4`. Gate as in D43: more than 4 disagreements in 40 means the AI review cannot stand in and the 300 rows need human labels.

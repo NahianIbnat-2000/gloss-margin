@@ -83,3 +83,6 @@ Labels are Nahian's review, described by her as human review polished with anoth
 
 ## D46 — Engine 1.4 frozen; P5 test sample drawn (2 Dec 2026)
 Engine 1.4 built from the 1.3 review errors and frozen before drawing seed 20270301 (pre-registered, see P5 protocol). Pass rule unchanged at 95%. The database is rebuilt with 1.4 (dataset 2026.12.02-e). Labels: Nahian's review, as for 1.3.
+
+## D47 — Engine 1.4 P5 labels by AI review with a blind 40-row human spot-check (2 Dec 2026)
+Chosen by Nahian (option 2). AI review gives 86.7%, below 95%; the spot-check decides whether that figure stands.

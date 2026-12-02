@@ -10,14 +10,17 @@ import sys
 import numpy as np
 import pandas as pd
 
-AI = "outputs/audit/P5_fresh_sample_engine_1_3_AI_REVIEW_by_Claude.csv"
-SHEET = "outputs/audit/P5_spot_check_40_BLIND.csv"
-SEED = 20261205
+ROUNDS = {  # engine: (AI review, blind sheet, seed)
+    "1.3": ("outputs/audit/P5_fresh_sample_engine_1_3_AI_REVIEW_by_Claude.csv", "outputs/audit/P5_spot_check_40_BLIND.csv", 20261205),
+    "1.4": ("outputs/audit/P5_fresh_sample_engine_1_4_AI_REVIEW_by_Claude.csv", "outputs/audit/P5_spot_check_40_BLIND_engine_1_4.csv", 20270302),
+}
+AI, SHEET, SEED = ROUNDS["1.3"]
 SHOW = ["row_id", "original_string", "engine_prediction", "mapping_method",
         "other_strings_with_same_canonical", "similar_canonical_names_possible_split"]
 
 
-def draw():
+def draw(engine="1.3"):
+    AI, SHEET, SEED = ROUNDS[engine]
     d = pd.read_csv(AI, dtype=str).fillna("")
     ok = d.human_verdict.eq("correct")
     rng = np.random.default_rng(SEED)
@@ -29,7 +32,8 @@ def draw():
     return s
 
 
-def score(path):
+def score(path, engine="1.3"):
+    AI = ROUNDS[engine][0]
     s = pd.read_csv(path, dtype=str).fillna("")
     v = s.verdict.str.strip().str.lower()
     if (v == "").any():
@@ -40,10 +44,10 @@ def score(path):
     agree = h_ok == a_ok
     po = agree.mean()
     pe = h_ok.mean() * a_ok.mean() + (1 - h_ok.mean()) * (1 - a_ok.mean())
-    w = np.where(a_ok, 255 / 300, 45 / 300)
+    share = pd.read_csv(AI, dtype=str).human_verdict.str.lower().eq("correct").mean()
     out = {"n": len(s), "disagreements": int((~agree).sum()),
            "agreement_raw": round(float(po), 3),
-           "agreement_weighted_to_sample": round(float(np.mean([agree[a_ok].mean() * 255 / 300 + agree[~a_ok].mean() * 45 / 300])), 3),
+           "agreement_weighted_to_sample": round(float(agree[a_ok].mean() * share + agree[~a_ok].mean() * (1 - share)), 3),
            "agreement_when_AI_said_correct": round(float(agree[a_ok].mean()), 3),
            "agreement_when_AI_said_not_correct": round(float(agree[~a_ok].mean()), 3),
            "cohens_kappa": round(float((po - pe) / (1 - pe)), 3) if pe < 1 else None,
@@ -52,4 +56,8 @@ def score(path):
 
 
 if __name__ == "__main__":
-    print(score(sys.argv[1]) if len(sys.argv) > 1 else draw().shape)
+    # usage: spot_check.py draw <engine> | spot_check.py score <sheet> <engine>
+    if sys.argv[1] == "draw":
+        print(draw(sys.argv[2]).shape)
+    else:
+        print(score(sys.argv[2], sys.argv[3]))
