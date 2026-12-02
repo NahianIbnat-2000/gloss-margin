@@ -175,6 +175,8 @@ def run():
                   product_ingredients=product_ingredients, brands=brands, ownership_history=ownership,
                   transactions=transactions, purchase_price_allocations=ppa, sources=sources,
                   ppa_version_history=ppa_versions, transactions_accounting_summary=tx_summary)
+    if DB.exists():  # always rebuild from scratch; avoids DuckDB storage-version clashes between machines
+        DB.unlink()
     con = duckdb.connect(str(DB))
     for name, df in tables.items():
         df.to_parquet(PROC / f"{name}.parquet", index=False)

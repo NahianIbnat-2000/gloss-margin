@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Buying the Brand</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,600;6..96,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: beauty editorial meets a filings desk; precise, calm, no hype.
+   IDEA: a shade card for money: each deal is a swatch strip showing where the price went.
+   PICTURE: three full-width allocation strips (100% value basis), then a live valuation dial.
+   COLOUR and TYPE: Gloss Pink on Editorial Ivory, Ink text, Capital Green for trademarks, Chrome for detail; Bodoni Moda + Inter.
+   LAYOUT: finding and strips first, deal facts table, reading, then the Valuation Studio with result large beside inputs. */
+:root{color-scheme:light dark;
+--bg:light-dark(#FFF8EF,#151112);--ink:light-dark(#171717,#FFF8EF);--mute:light-dark(#5b5552,#c9bfbb);
+--pink:#C91845;--tint:#F5B8CB;--chrome:#C7CBD1;--green:light-dark(#28543C,#5fa07c);--gw:light-dark(#171717,#FFF8EF);
+--line:light-dark(#e8ddd2,#3a3133);--card:light-dark(#fffdf9,#1f1919)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Bodoni Moda",Georgia,serif;font-weight:800;line-height:1.05;text-wrap:balance;margin:0 0 .4em}
+h1{font-size:clamp(32px,5vw,52px)}h2{font-size:clamp(26px,3.4vw,38px)}
+h3{font:600 17px/1.3 Inter,sans-serif;margin:0 0 .3em}
+p{max-width:68ch;margin:.5em 0}
+a{color:var(--pink)}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+.top{background:var(--pink);color:#FFF8EF}.top a{color:#FFF8EF}
+.kick{font-size:14px;opacity:.85;margin-bottom:10px}
+.lede{font-size:18px;max-width:62ch}
+.strips{display:grid;gap:22px;margin-top:28px}
+.strip .lab{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:15px;margin-bottom:8px}
+.strip .lab b{font:800 20px/1.2 "Bodoni Moda",Georgia,serif}
+.bar{display:flex;height:58px;border-radius:29px;overflow:hidden;box-shadow:inset 0 0 0 1px rgba(255,248,239,.35)}
+.seg{display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:600;white-space:nowrap;overflow:hidden}
+.legend{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:20px;font-size:14px}
+.legend i{display:inline-block;width:14px;height:14px;border-radius:7px;vertical-align:-2px;margin-right:6px}
+.c-contract{background:#FFF8EF;color:#C91845}.c-tm{background:#28543C;color:#FFF8EF}.c-cust{background:#F5B8CB;color:#171717}
+.c-gw{background:#171717;color:#FFF8EF}.c-net{background:#C7CBD1;color:#171717}
+.note{font-size:13px;color:var(--mute)}.top .note{color:#ffe3ea}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{font-weight:600;color:var(--mute);font-size:13px}
+td.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.cols>div{border-top:3px solid var(--pink);padding-top:12px}
+.studio{background:var(--card);border-top:1px solid var(--line)}
+.sgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:32px;align-items:start}
+.ctl{display:grid;gap:14px}
+.ctl label{display:grid;gap:4px;font-size:14px;font-weight:500}
+.ctl .row{display:flex;justify-content:space-between;gap:8px}
+.ctl output{font-variant-numeric:tabular-nums;color:var(--pink);font-weight:600}
+input[type=range]{width:100%;height:44px;accent-color:var(--pink)}
+input[type=number]{font:16px Inter,sans-serif;padding:10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);width:100%}
+.presets{display:flex;flex-wrap:wrap;gap:8px}
+.presets button,.tog{font:600 14px Inter,sans-serif;min-height:44px;padding:0 16px;border-radius:22px;border:1.5px solid var(--pink);background:transparent;color:var(--ink);cursor:pointer}
+.presets button[aria-pressed=true]{background:var(--pink);color:#FFF8EF}
+button:focus-visible,input:focus-visible{outline:3px solid var(--tint);outline-offset:2px}
+.result{position:sticky;top:16px}
+.big{font:800 clamp(44px,7vw,76px)/1 "Bodoni Moda",Georgia,serif;color:var(--pink);font-variant-numeric:tabular-nums}
+.hyp{display:inline-block;font-size:13px;font-weight:600;border:1px solid var(--pink);color:var(--pink);border-radius:12px;padding:2px 10px;margin-bottom:10px}
+.cmp{margin:18px 0;display:grid;gap:10px}
+.cmp .r{display:grid;grid-template-columns:9.5em minmax(0,1fr) 5.5em;gap:10px;align-items:center;font-size:14px}
+.cmp .t{height:16px;border-radius:8px;background:var(--line);overflow:hidden}.cmp .t span{display:block;height:100%;border-radius:8px}
+.heat{display:grid;grid-template-columns:4.2em repeat(5,minmax(0,1fr));gap:3px;font-size:12px;font-variant-numeric:tabular-nums;margin-top:8px}
+.heat div{padding:7px 2px;text-align:center;border-radius:4px}.heat .h{color:var(--mute);background:none}
+.scroll{overflow-x:auto}
+footer{font-size:13px;color:var(--mute)}
+@media(max-width:860px){.sgrid{grid-template-columns:minmax(0,1fr)}.result{position:static}.cols{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.seg span{display:none}.bar{height:44px}table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;color:var(--mute)}.stack td:empty{display:none}}
+@media(prefers-reduced-motion:no-preference){.seg{transition:flex-grow .6s ease}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header class="band top"><div class="wrap">
+<div class="kick"><a href="index.html" style="color:#FFF8EF">← Gloss Margin</a> · 06 Buying the Brand</div>
+<h1>Coty put 80% of Kylie Cosmetics' value into two founder contracts. e.l.f. put most of Naturium and rhode into goodwill.</h1>
+<p class="lede">Each strip is one acquisition's purchase price allocation: where the acquirer's accountants placed the value of the whole business on the day it closed. Same industry, three very different pictures of what was bought.</p>
+<div class="strips" id="strips"></div>
+<div class="legend" id="legend"></div>
+<p class="note">Shares of the 100% acquisition-date value in each purchase price allocation (Coty: USD 600.0m paid for 51% plus USD 212.9m non-controlling interest). rhode figures are preliminary. Source: SEC filings listed below.</p>
+</div></header>
+
+<section class="band"><div class="wrap">
+<h2>The three deals</h2>
+<div class="scroll"><table class="stack">
+<thead><tr><th>Deal</th><th>Announced / closed</th><th>Stake</th><th class="n">Value, USD m</th><th>Paid with</th><th>Brand or founder assets: useful life</th><th>Accounting</th></tr></thead>
+<tbody id="deals"></tbody></table></div>
+<p class="note">rhode earnout: recorded at USD 7.1m at closing against a USD 200m maximum, remeasured to USD 64.7m at 31 March 2026. Naturium announcement date not checked in the filings reviewed.</p>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap cols">
+<div><h3>Kylie: buying a relationship</h3><p>Coty recorded no trademark at all. USD 649m sits in a 20-year collaboration agreement and a 20-year licence with the founder, so the accounts treat Kylie Jenner's continued involvement, not a brand Coty owns outright, as the main asset. Goodwill was only 15.8%.</p></div>
+<div><h3>Naturium and rhode: buying a brand and a future</h3><p>e.l.f. booked trademarks it owns (37.4% and 30.8%) with 15-year lives, plus retailer relationships. More than half of each price is goodwill: value the accountants could not tie to a separately identifiable asset, such as expected growth and fit with e.l.f.</p></div>
+<div><h3>What this does and does not show</h3><p>These are three cases, not a sample. They show how acquirers recorded value, not what drove the prices, and they cannot measure a "celebrity premium". The goodwill share also depends on how much the accountants could identify, not only on what the buyer paid for.</p></div>
+</div></section>
+
+<section class="band studio" id="studio"><div class="wrap">
+<h2>Valuation Studio</h2>
+<p>Value a beauty trademark with the relief-from-royalty method, the method e.l.f. reports using for both trademarks: what the owner saves by not paying a royalty to use the brand, after tax, discounted to today. Pick a deal to start from its booked trademark, then change the assumptions.</p>
+<div class="sgrid" style="margin-top:22px">
+<div class="ctl">
+<div class="presets" id="presets"></div>
+<label>Starting annual sales, USD m <input type="number" id="R0" min="1" step="1"></label>
+<label><span class="row">Royalty rate <output id="o-roy"></output></span><input type="range" id="roy" min="1" max="20" step="0.5"></label>
+<label><span class="row">Discount rate <output id="o-disc"></output></span><input type="range" id="disc" min="6" max="20" step="0.5"></label>
+<label><span class="row">Growth in year 1 <output id="o-g1"></output></span><input type="range" id="g1" min="-10" max="60" step="1"></label>
+<label><span class="row">Long-run growth (reached by year 5) <output id="o-gl"></output></span><input type="range" id="gl" min="0" max="5" step="0.5"></label>
+<label><span class="row">Brand life, years <output id="o-life"></output></span><input type="range" id="life" min="5" max="30" step="1"></label>
+<label><span class="row">Tax rate <output id="o-tax"></output></span><input type="range" id="tax" min="15" max="30" step="1"></label>
+<label style="grid-template-columns:auto 1fr;align-items:center;gap:10px"><input type="checkbox" id="tab" style="width:22px;height:22px;accent-color:var(--pink)"> Add tax amortisation benefit (15-year US tax life)</label>
+<p class="note" id="basisnote"></p>
+</div>
+<div class="result" aria-live="polite">
+<span class="hyp">Hypothetical: your assumptions, not company forecasts</span>
+<div class="big" id="val">–</div>
+<div class="note">Modelled trademark value, USD m</div>
+<div class="cmp" id="cmp"></div>
+<p id="implied"></p>
+<h3 style="margin-top:20px">Value across royalty and discount rates</h3>
+<div class="heat" id="heat"></div>
+<p class="note">Each cell: modelled value as a share of the booked trademark, other inputs as set. Pink cells exceed the booked value.</p>
+</div>
+</div>
+</div></section>
+
+<footer class="band"><div class="wrap">
+<p><b>Method.</b> V = Σ<sub>t=1..N</sub> R<sub>t</sub> × royalty × (1 − tax) / (1 + r)<sup>t</sup>, with growth fading linearly from year 1 to the long-run rate by year 5. The optional tax amortisation benefit multiplies V by 1 / (1 − tax × PV of a 15-year straight-line deduction). Starting sales for the e.l.f. presets annualise the first reported period under e.l.f. (Naturium: USD 53.4m over 179 days; rhode: USD 293.5m over 238 days). That run-rate includes holiday seasons and post-deal distribution changes, so it is a rough anchor, not the sales known when the price was agreed. Coty did not disclose Kylie Cosmetics' sales separately in the filings reviewed, so it has no sales-based preset.</p>
+<p><b>Sources.</b> <a href="https://www.sec.gov/Archives/edgar/data/1024305/000102430520000084/coty-20200630.htm">Coty Inc., Form 10-K, fiscal 2020</a> · <a href="https://www.sec.gov/Archives/edgar/data/1600033/000160003324000020/elf-20240331.htm">e.l.f. Beauty, Form 10-K, fiscal 2024</a> · <a href="https://www.sec.gov/Archives/edgar/data/1600033/000160003326000020/elf-20260331.htm">e.l.f. Beauty, Form 10-K, fiscal 2026</a></p>
+<p>Gloss Margin · Not gossip. Econometrics.</p>
+</div></footer>
+
+<script>
+{
+const DEALS=[
+ {id:'kylie',name:'Coty / Kylie Cosmetics',ann:'18 Nov 2019',closed:'6 Jan 2020',stake:'51%',total:812.9,paid:'USD 600.0m cash; NCI 212.9m at fair value',lives:'Founder collaboration and licence agreements: 20 years each',acct:'Final',
+  parts:{contract:649.0,tm:0,cust:27.0,gw:128.6,net:8.3}},
+ {id:'naturium',name:'e.l.f. / Naturium',ann:'–',closed:'4 Oct 2023',stake:'100%',total:333.038,paid:'Cash 275.3m + stock 57.8m',lives:'Trademarks: 15 years; customer relationships: 10 and 3 years',acct:'Final',
+  parts:{contract:0,tm:124.5,cust:37.6,gw:168.962,net:1.976},sales:53.421,days:179},
+ {id:'rhode',name:'e.l.f. / rhode',ann:'28 May 2025',closed:'5 Aug 2025',stake:'100%',total:897.527,paid:'Cash 590.1m + stock 300.3m + earnout 7.1m',lives:'Trademarks: 15 years; customer relationships: 12 years',acct:'Preliminary',
+  parts:{contract:0,tm:276.3,cust:104.6,gw:512.893,net:3.734},sales:293.5,days:238}];
+const CAT=[['contract','Founder contracts','c-contract'],['tm','Trademarks','c-tm'],['cust','Customer relationships','c-cust'],['gw','Goodwill','c-gw'],['net','Net tangible and working capital','c-net']];
+const f1=x=>x.toLocaleString('en-US',{minimumFractionDigits:1,maximumFractionDigits:1});
+const pct=x=>(x*100).toFixed(1)+'%';
+const $=id=>document.getElementById(id);
+
+$('strips').innerHTML=DEALS.map(d=>`<div class="strip"><div class="lab"><b>${d.name}</b><span>USD ${f1(d.total)}m · ${d.stake} · ${d.acct.toLowerCase()}</span></div>
+<div class="bar" role="img" aria-label="${d.name}: ${CAT.filter(c=>d.parts[c[0]]>0).map(c=>c[1]+' '+pct(d.parts[c[0]]/d.total)).join(', ')}">${CAT.filter(c=>d.parts[c[0]]>0).map(c=>{const s=d.parts[c[0]]/d.total;return `<div class="seg ${c[2]}" style="flex:${s} 1 0" title="${c[1]}: USD ${f1(d.parts[c[0]])}m (${pct(s)})">${s>0.07?`<span>${pct(s)}</span>`:''}</div>`}).join('')}</div></div>`).join('');
+$('legend').innerHTML=CAT.map(c=>`<span><i class="${c[2]}"></i>${c[1]}</span>`).join('');
+$('deals').innerHTML=DEALS.map(d=>`<tr><td><b>${d.name}</b></td><td>${d.ann} / ${d.closed}</td><td>${d.stake}</td><td class="n">${f1(d.total)}</td><td>${d.paid}</td><td>${d.lives}</td><td>${d.acct}</td></tr>`).join('');
+
+const P={naturium:{R0:Math.round(53.421*365/179),booked:124.5,label:'Naturium trademarks, booked USD 124.5m'},
+         rhode:{R0:Math.round(293.5*365/238),booked:276.3,label:'rhode trademarks, booked USD 276.3m'},
+         custom:{R0:100,booked:null,label:'Your own brand'}};
+const S={preset:'rhode',R0:P.rhode.R0,roy:7,disc:12,g1:20,gl:3,life:15,tax:25,tab:false};
+$('presets').innerHTML=Object.keys(P).map(k=>`<button type="button" data-p="${k}" aria-pressed="false">${k==='custom'?'Custom':k==='rhode'?'rhode':'Naturium'}</button>`).join('');
+
+function model(o){let R=o.R0,v=0;for(let t=1;t<=o.life;t++){const g=t<=5?o.g1+(o.gl-o.g1)*(t-1)/4:o.gl;R*=1+g/100;v+=R*o.roy/100*(1-o.tax/100)/Math.pow(1+o.disc/100,t)}
+ if(o.tab){let pv=0;for(let t=1;t<=15;t++)pv+=(1/15)/Math.pow(1+o.disc/100,t);v*=1/(1-o.tax/100*pv)}return v}
+
+function render(){
+ for(const k of ['roy','disc','g1','gl','life','tax']){$(k).value=S[k];$('o-'+k).textContent=k==='life'?S[k]:S[k]+'%'}
+ $('R0').value=S.R0;$('tab').checked=S.tab;
+ document.querySelectorAll('#presets button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.p===S.preset));
+ const v=model(S),bk=P[S.preset].booked;
+ $('val').textContent=f1(v);
+ const mx=Math.max(v,bk||0)*1.1||1;
+ $('cmp').innerHTML=`<div class="r"><span>Your model</span><span class="t"><span style="width:${v/mx*100}%;background:var(--pink)"></span></span><b style="text-align:right">${f1(v)}</b></div>`+
+  (bk?`<div class="r"><span>Booked by e.l.f.</span><span class="t"><span style="width:${bk/mx*100}%;background:var(--green)"></span></span><b style="text-align:right">${f1(bk)}</b></div>`:'');
+ if(bk){const unit=model({...S,roy:1});const imp=bk/unit;$('implied').innerHTML=`With every other input as set, a royalty of <b>${imp.toFixed(1)}%</b> reproduces the booked value. ${P[S.preset].label}.`}
+ else $('implied').textContent='Custom brand: no booked value to compare against.';
+ $('basisnote').textContent=S.preset==='custom'?'Enter your own starting sales.':`Starting sales default to the annualised first period under e.l.f. (USD ${P[S.preset].R0}m); see Method below for why this is only a rough anchor.`;
+ const rs=[S.roy-2,S.roy-1,S.roy,S.roy+1,S.roy+2].map(x=>Math.max(0.5,x)),ds=[S.disc-3,S.disc,S.disc+3].map(x=>Math.max(1,x));
+ const ref=bk||v;let h='<div class="h">disc. \\ roy.</div>'+rs.map(r=>`<div class="h">${r}%</div>`).join('');
+ for(const d of ds){h+=`<div class="h">${d}%</div>`;for(const r of rs){const x=model({...S,roy:r,disc:d})/ref;const a=Math.min(1,Math.abs(x-1)*1.6);
+  h+=`<div style="background:${x>=1?`rgba(201,24,69,${0.15+a*0.75})`:`rgba(40,84,60,${0.12+a*0.6})`};color:${a>0.5?'#FFF8EF':'inherit'}">${Math.round(x*100)}%</div>`}}
+ $('heat').innerHTML=h}
+
+$('presets').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;S.preset=b.dataset.p;S.R0=P[S.preset].R0;render()});
+for(const k of ['roy','disc','g1','gl','life','tax'])$(k).addEventListener('input',e=>{S[k]=+e.target.value;render()});
+$('R0').addEventListener('input',e=>{const x=+e.target.value;if(x>0){S.R0=x;render()}});
+$('tab').addEventListener('change',e=>{S.tab=e.target.checked;render()});
+render();
+}
+</script>
+</body>
+</html>
