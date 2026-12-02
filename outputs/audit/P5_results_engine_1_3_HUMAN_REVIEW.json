@@ -1,0 +1,95 @@
+{
+ "overall_accuracy": {
+  "k": 252,
+  "n": 300,
+  "rate": 0.84,
+  "wilson95": [
+   0.7943,
+   0.8771
+  ]
+ },
+ "frequency_weighted_accuracy": {
+  "rate": 0.9983,
+  "bootstrap95": [
+   0.9971,
+   0.9991
+  ]
+ },
+ "false_merge_rate": {
+  "k": 0,
+  "n": 300,
+  "rate": 0.0,
+  "wilson95": [
+   0.0,
+   0.0126
+  ]
+ },
+ "false_split_rate": {
+  "k": 18,
+  "n": 300,
+  "rate": 0.06,
+  "wilson95": [
+   0.0383,
+   0.0928
+  ]
+ },
+ "unresolved_or_unverifiable_rate": {
+  "k": 27,
+  "n": 300,
+  "rate": 0.09,
+  "wilson95": [
+   0.0626,
+   0.1278
+  ]
+ },
+ "by_stratum": {
+  "frequent (top decile)": {
+   "k": 129,
+   "n": 129,
+   "rate": 1.0,
+   "wilson95": [
+    0.9711,
+    1.0
+   ]
+  },
+  "rare (appears once)": {
+   "k": 39,
+   "n": 69,
+   "rate": 0.5652,
+   "wilson95": [
+    0.4479,
+    0.6757
+   ]
+  },
+  "middle": {
+   "k": 84,
+   "n": 102,
+   "rate": 0.8235,
+   "wilson95": [
+    0.7382,
+    0.8854
+   ]
+  }
+ },
+ "malformed_or_dropped_strings": {
+  "k": 0,
+  "n": 2,
+  "rate": 0.0,
+  "wilson95": [
+   0.0,
+   0.6576
+  ]
+ },
+ "error_types": {
+  "": 22,
+  "false_split": 18,
+  "wrong_parse": 4,
+  "should_drop": 3,
+  "wrongly_dropped": 1
+ },
+ "engine": "1.3",
+ "sample_seed": 20270115,
+ "labels": "Human review (Nahian Ibnat, AI-assisted), D34 applied to 6 rows",
+ "pass_rule": "overall >= 0.95",
+ "passed": false
+}

@@ -71,3 +71,12 @@ See `outputs/audit/sample_construction.json`. Numbers are copied into the data c
 
 ## D42 — Behind the Gloss scope (2 Dec 2026)
 Built as business dossiers from Coty filings (Kylie Cosmetics, KKW Beauty/SKKN BY KIM, SKIMS). Every event tagged Filing / Company release / Reported. No TV, stock, sentiment or causal analysis. These brands are not in the Sephora snapshot, so no price or similarity claims. Open point: the FY2025 10-K text says the KKW sale was on 31 March 2025, while the Q3 10-Q and Coty's press release say 21 March; the site uses 21 March. The $142.5m derecognised amount is taken from a secondary summary of the FY2025 10-K and should be checked against the filing when SEC access is set up.
+
+## D43 — P5 labelling by AI review plus blind human spot-check (2 Dec 2026)
+Approved by Nahian. Full design and gate in `protocol/p5_validation_protocol.md`. Pass rule unchanged at 95%; engine 1.3 scores 85.0% on AI labels, so P5 is not passed. Five engine 1.2 confirmation rows (colour lakes) changed to correct under D34 by Claude at Nahian's request, recorded in the `revised_by` column of `P5_confirm_engine_1_2_FINAL.csv`.
+
+## D44 — Full human review of the engine 1.3 fresh sample (2 Dec 2026)
+Nahian chose to label all 300 rows herself, replacing D43. P5 is scored on her labels with `evaluate_p5.py`; the AI review and the 40-row spot-check sheet are kept as records only. Pass rule unchanged (95%).
+
+## D45 — P5 labels for engine 1.3 (2 Dec 2026)
+Labels are Nahian's review, described by her as human review polished with another AI tool; recorded as "Human review (AI-assisted)". D34 applied to 6 rows and error codes standardised by Claude at her request, per-row log kept. Engine 1.3 fails P5 (84.0% vs 95%).

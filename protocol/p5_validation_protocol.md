@@ -36,3 +36,26 @@ The fresh 1.3 sample shares 44 strings with the 1.2 review sheet (mostly very co
 
 ## Confirmation of the AI-assisted 1.2 review
 `outputs/audit/P5_confirm_AI_verdicts_engine_1_2.csv`: 75 rows (all 45 rows not marked correct + 30 random correct rows, seed 20261204). your_decision = agree | disagree. This documents engine 1.2 only; it is not the P5 test.
+
+## Amendment D43 (2026-12-02): AI review with human spot-check
+Decided by Nahian before any spot-check verdict existed. The P5 labels for the engine 1.3 fresh sample are the AI review
+(`P5_fresh_sample_engine_1_3_AI_REVIEW_by_Claude.csv`), checked by a blind human spot-check of 40 rows
+(`P5_spot_check_40_BLIND.csv`, seed 20261205: 20 rows the AI marked correct, 20 it did not; no AI verdict shown).
+Scoring: `python research/ingredients/spot_check.py <completed sheet>`. Reported: disagreements, agreement (raw, weighted to
+the 255/45 split, and per stratum) and Cohen's kappa.
+Gate, fixed before labelling: more than 4 disagreements in 40 means the AI review cannot stand in for human labels, and the
+full 300 rows need human verdicts.
+**The pass rule is unchanged** (overall accuracy at least 95%). On the AI labels engine 1.3 scores 85.0% (Wilson 80.5-88.6),
+so P5 is **not passed** whatever the spot-check shows. The spot-check decides whether the 85.0% figure can be trusted.
+Public wording: "checked by an AI review of 300 sampled names, with a blind human spot-check of 40".
+
+## D44 (2026-12-02): D43 replaced
+Nahian will label all 300 rows of `P5_fresh_sample_engine_1_3_seed20270115.csv`. Her labels are the P5 labels. The AI review is kept for comparison after she finishes, not before.
+
+## Result for engine 1.3 (2 Dec 2026): NOT PASSED
+Labels: human review by Nahian Ibnat, prepared with help from another AI tool (her description), `P5_fresh_sample_engine_1_3_HUMAN_REVIEW_final.csv`.
+Changes by Claude at her request, logged per row in `revision_by_Claude`: 6 colour-lake rows set to correct under D34; 8 error codes renamed to the protocol vocabulary. The submitted file is kept unchanged as `..._as_submitted.csv`.
+Overall 84.0% (252/300, Wilson 79.4-87.7). Weighted 99.8% (bootstrap 99.7-99.9). False merges 0. False splits 18.
+By stratum: frequent 100% (129/129), middle 82.4% (84/102), rare 56.5% (39/69). Unverifiable 22.
+Agreement with the separate AI review: 89.3% of verdicts.
+Next: engine 1.4 targets false splits, broken fragments and non-ingredient strings; scored on a new sample with a new seed recorded here before drawing.
