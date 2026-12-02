@@ -21,7 +21,13 @@ RULES = {
     "typo-repair": "Rare string (<=3 uses, 14+ letters, no digits) one edit away from a frequent name (100+ uses), edit not in the first 3 or last 3 letters",
     "concatenation-split": "Rare string that is exactly 2-3 frequent names (20+ uses each, each part 4+ letters) written without commas, or two names (5+ uses) joined by 'and'",
     "non-ingredient-text": "Dropped: shade numbers, marketing sentences, bare fragments ('oil', 'copolymer')",
-    "malformed": "Dropped: punctuation-only or numeric-only fragment",
+    "malformed": "Dropped: punctuation-only, numeric-only or 1-2 character fragment",
+    "qualifier-stripped": "Engine 1.4: grade or marketing word removed ('usp', 'sunscreen', 'hydrator', 'all natural blend of') and the rest is a known name",
+    "gloss-key": "Engine 1.4: same botanical name and plant part as a frequent name, differing only in the common-name gloss in brackets",
+    "slash-synonym": "Engine 1.4: every part of an 'a/b' string is the same known ingredient or a Latin/French translation of it",
+    "broken-bracket": "Engine 1.4: stray ')' or unclosed '[' removed and the rest is a known name",
+    "label-prefix": "Engine 1.4: shade or product label before ':' removed ('luna: talc' -> talc)",
+    "follows-redirect": "Engine 1.4: same letters-and-digits key as a string that was redirected, so it follows it",
 }
 
 

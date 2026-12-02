@@ -13,7 +13,7 @@ import similarity as S  # noqa: E402
 import graph as G  # noqa: E402
 from evaluate_p5 import score, wilson  # noqa: E402
 
-ENGINE_SHA = "13a66e5373f925aa76889569c4b0394348f6ffc30baf0a67010de15eb21d8eff"
+ENGINE_SHA = "8813f0337bd0eadc1f06e8e925669689713d10bca9bcb9e90c21ec5df9db16da"
 
 
 def test_engine_frozen():
@@ -87,3 +87,7 @@ def test_formula_family_collapse_removes_same_brand_identical_lists():
     assert M.products.formula_family_id.is_unique
     t = S.topk(M, "jaccard", 10)
     assert not ((t.similarity >= 0.999) & t.same_brand).any()
+
+
+def test_engine_1_3_kept():
+    assert hashlib.sha256((ROOT / "research/ingredients/engine_v1_3_frozen.py").read_bytes()).hexdigest() == "13a66e5373f925aa76889569c4b0394348f6ffc30baf0a67010de15eb21d8eff"

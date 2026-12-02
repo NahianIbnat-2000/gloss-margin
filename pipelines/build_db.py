@@ -24,7 +24,7 @@ PROC = ROOT / "data/processed"; PROC.mkdir(parents=True, exist_ok=True)
 META = ROOT / "data/metadata"; META.mkdir(parents=True, exist_ok=True)
 AUD = ROOT / "outputs/audit"; AUD.mkdir(parents=True, exist_ok=True)
 DB = PROC / "gloss_margin.duckdb"
-DATASET_VERSION = "2026.12.02-d"
+DATASET_VERSION = "2026.12.02-e"
 SNAPSHOT = "2023-03"  # month stated in the dataset description (secondary sources); exact day unknown
 
 EXCLUDE_CATS = {"Value & Gift Sets", "Mini Size", "Tools", "Brushes & Applicators", "Accessories",
@@ -183,7 +183,7 @@ def run():
         con.execute(f"CREATE OR REPLACE TABLE {name} AS SELECT * FROM read_parquet('{PROC / (name + '.parquet')}')")
     con.execute("CREATE OR REPLACE TABLE research_outputs (output_id VARCHAR, dataset_version VARCHAR, method_version VARCHAR, "
                 "model_specification VARCHAR, generation_date DATE, validation_status VARCHAR)")
-    con.execute("INSERT INTO research_outputs VALUES ('phase2_build', ?, 'engine-1.3-frozen', 'database build', CURRENT_DATE, 'integrity-checked')",
+    con.execute("INSERT INTO research_outputs VALUES ('phase2_build', ?, 'engine-1.4-frozen', 'database build', CURRENT_DATE, 'integrity-checked')",
                 [DATASET_VERSION])
 
     # ---------------- integrity checks

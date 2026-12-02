@@ -80,3 +80,6 @@ Nahian chose to label all 300 rows herself, replacing D43. P5 is scored on her l
 
 ## D45 — P5 labels for engine 1.3 (2 Dec 2026)
 Labels are Nahian's review, described by her as human review polished with another AI tool; recorded as "Human review (AI-assisted)". D34 applied to 6 rows and error codes standardised by Claude at her request, per-row log kept. Engine 1.3 fails P5 (84.0% vs 95%).
+
+## D46 — Engine 1.4 frozen; P5 test sample drawn (2 Dec 2026)
+Engine 1.4 built from the 1.3 review errors and frozen before drawing seed 20270301 (pre-registered, see P5 protocol). Pass rule unchanged at 95%. The database is rebuilt with 1.4 (dataset 2026.12.02-e). Labels: Nahian's review, as for 1.3.

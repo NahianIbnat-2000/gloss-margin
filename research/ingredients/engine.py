@@ -1,7 +1,8 @@
 """Ingredient entity resolution for Gloss Margin.
 
 Raw strings are never modified; every mapping records method and confidence.
-Engine version 1.3 (locant commas, concatenation split, conservative typo repair, prose-only drop rule).
+Engine version 1.4 (1.3 + redirects of rare variants to frequent names: qualifier strip, gloss key, slash synonyms,
+broken-bracket repair, label prefixes; wider typo repair; "(and)" and ";" lists; product-name and short-code drops).
 Pipeline: fragments -> variant lists -> tokens -> name alternatives -> synonym clusters -> canonical name.
 """
 from __future__ import annotations
@@ -58,7 +59,7 @@ import html as _html
 
 def clean(t: str) -> str:
     t = t.replace(" ", " ").strip()
-    t = re.sub(r"[*†‡¹²³⁴]+", "", t)
+    t = re.sub(r"[*†‡¹²³⁴]+|&d?dagger;?", "", t)
     t = re.sub(r"\s+", " ", t).strip(" .;:-").lower()
     t = re.sub(r"^(ingredients|ingrédients|inci|active ingredients?|inactive ingredients?|purpose)\s*:?\s*", "", t)
     t = re.sub(r"\s+\d+(\.\d+)?\s*%$", "", t)            # concentration suffix, e.g. "avobenzone 2%"
@@ -159,11 +160,16 @@ LANG_GROUPS = {
 }
 LANG_INDEX = {n: g for g, names in LANG_GROUPS.items() for n in names}
 CI_RE = re.compile(r"\b(?:c\.?\s?[il1]\.?)\s*(\d{5})(?::\d)?\b")
-NON_INGREDIENT = re.compile(r"^(shade|color|colour|formula)\s*#?\s*\d+|\b(supports|contains|helps|becomes|nourishes|soothes|protects?|hydrates|adds|smooth(?:s|es)|your|skin's|skin’s)\b|^and\b|^(oil|copolymer|alpha|coco|extract)$")
-MALFORMED = re.compile(r"^[\(\)\[\]:;,±+\-–]|may also contain|^\d+$|^[^a-z]*$")
+NON_INGREDIENT = re.compile(r"^shades?\s*:|\b(eyeshadow|lipstick|lip gloss|stick in)\b|^(shade|color|colour|formula)\s*#?\s*\d+|\b(supports|contains|helps|becomes|nourishes|soothes|protects?|hydrates|adds|smooth(?:s|es)|your|skin's|skin’s)\b|^and\b|^(oil|copolymer|alpha|coco|extract)$")
+MALFORMED = re.compile(r"^[\(\)\[\]:;,±+\-–]|may also contain|^\d+$|^[^a-z]*$|^.{1,2}$")
 
 
 PART_WORDS = re.compile(r"\b(root|leaf|leaves|extract|oil|seed|flower|fruit|water|butter|wax|bark|peel|stem|kernel|juice|ferment|powder|resin|wood|gum)\b")
+GLOSS_PARTS = re.compile(r"\b(root|leaf|leaves|extract|oil|seed|flower|fruit|butter|wax|bark|peel|stem|kernel|juice|powder|resin|wood|gum|starch|cera)\b")
+QUAL_LEAD = re.compile(r"^(sunscreen|all[- ]natural blend of|all[- ]natural|naturally derived)\s+")
+QUAL_TAIL = re.compile(r"\s+(usp|nf|fcc|ph\.? ?eur|hydrator|naturally derived(?: compound)?|essential oil for fragrance|for fragrance)$")
+TRANSLATION = re.compile(r"^(cera|cire|extrait|huile|beurre)\b|\bcera$")
+EXTRA_PARTS = re.compile(r"\b(root|leaf|leaves|extract|oil|seed|flower|fruit|butter|wax|bark|peel|stem|kernel|juice|powder|resin|wood|gum|starch|sprout|germ|bran|needle|bud|husk|hull|shoot|berry|nut|cone|twig|tuber|rhizome|bulb|petal|sporocarp|callus|pulp|cell)s?\b")
 
 
 def compact(name: str) -> str:
@@ -200,6 +206,53 @@ def classify(tok: str):
 CI_COMMON_NAME: dict[str, str | None] = {}
 SPLITS: dict[str, list[str]] = {}     # engine 1.3: token -> parts when it is a concatenation of known names
 TYPO: dict[str, str] = {}             # engine 1.3: rare token -> frequent token it repairs to
+REDIRECT: dict[str, tuple[str, str]] = {}  # engine 1.4: rare token -> (frequent token, rule)
+
+
+def gloss_key(t: str):
+    """Key with parenthetical glosses removed, for binomial names with a plant part: 'zea mays (corn/ble) starch'
+    and 'zea mays (corn) starch' share 'zeamaysstarch'. None when the name is not of that shape."""
+    if "(" not in t and not re.match(r"^[a-z]+ [a-z]+ ", t):
+        return None
+    outer = re.split(r"\s*\(", t)[0].strip()
+    if len(outer.split()) < 2:
+        return None
+    k = re.sub(r"\([^()]*\)", " ", t)
+    inside = set(EXTRA_PARTS.findall(" ".join(re.findall(r"\(([^()]*)\)", t))))
+    if inside - set(EXTRA_PARTS.findall(k)):
+        return None  # '(rice bran)', '(pea sprout)': the gloss names a different part
+    if "(" in k or ")" in k or not GLOSS_PARTS.search(k) or "/" in k:
+        return None
+    return compact(k)
+
+
+def _glosses(t: str) -> set:
+    return set(re.findall(r"[a-z]{3,}", " ".join(re.findall(r"\(([^()]*)\)", t))))
+
+
+def _gloss_compatible(rare: str, target: str) -> bool:
+    """A rare variant may join a target if either has no gloss or their glosses share a word:
+    '(sunflower/tournesol)' joins '(sunflower)', but '(green tea)' does not join '(white tea)'."""
+    g1, g2 = _glosses(rare), _glosses(target)
+    return not g1 or not g2 or bool(g1 & g2 - {"tea", "oil", "extract", "organic"})
+
+
+def _candidates(t: str):
+    """Repairs a rare token could stand for, each with its rule name, most specific first."""
+    out = []
+    q = QUAL_TAIL.sub("", QUAL_LEAD.sub("", t)).strip()
+    if q != t:
+        out.append((q, "qualifier-stripped"))
+    if ")" in t and ("(" not in t or t.index(")") < t.index("(")):
+        out.append((re.sub(r"\s+", " ", t.replace(")", "", 1)).strip(), "broken-bracket"))
+        out.append((t[t.index(")") + 1:].strip(), "broken-bracket"))
+    if "[" in t and "]" not in t:
+        out.append((t[:t.index("[")].strip(), "broken-bracket"))
+    m = re.match(r"^([^:()/;]{1,40}):\s*(.+)$", t)
+    if m and not re.search(r"\ballergens?$", m.group(1)):
+        m = re.match(r"^[^:]+:\s*(.+)$", t)
+        out.append((m.group(1).strip(), "label-prefix"))
+    return out
 
 
 def _segment(words, known, depth=0):
@@ -236,12 +289,18 @@ def _edit1(a: str, b: str):
 
 
 def _prepare(freq: Counter) -> None:
-    SPLITS.clear(); TYPO.clear()
+    SPLITS.clear(); TYPO.clear(); REDIRECT.clear()
     known_strong = {t for t, n in freq.items() if n >= 20 and " and " not in t}
     known_and = {t for t, n in freq.items() if n >= 5}
     for t, n in freq.items():
         if n >= 5 or CI_RE.search(t):
             continue
+        if " (and) " in t or ";" in t:  # engine 1.4: supplier '(and)' lists and ';'-joined entries
+            raw = [re.sub(r"^[^:]{1,40}:\s*", "", x).strip(" ()") for x in re.split(r"\s*\(and\)\s*|\s*;\s*", t)]
+            parts = [x for x in raw if x in known_and]
+            if len(parts) >= 2:
+                SPLITS[t] = parts
+                continue
         if " and " in t:
             parts = [x.strip() for x in t.split(" and ")]
             if len(parts) == 2 and all(p in known_and for p in parts):
@@ -252,31 +311,92 @@ def _prepare(freq: Counter) -> None:
         seg = _segment(t.split(), known_strong)
         if seg and min(len(x) for x in seg) >= 4:  # 'arginine pca' is one INCI name, not two
             SPLITS[t] = seg
-    common = [t for t, n in freq.items() if n >= 100 and len(t) >= 14 and not re.search(r"\d", t)]
+    common = [t for t, n in freq.items() if n >= 100 and len(t) >= 8 and not re.search(r"\d", t)]
     by_len = defaultdict(list)
     for c in common:
         by_len[len(c)].append(c)
     for t, n in freq.items():
-        if n > 3 or len(t) < 14 or re.search(r"\d", t) or t in SPLITS:
+        if n > 3 or len(t) < 8 or re.search(r"\d", t) or t in SPLITS:
             continue
         for L in (len(t) - 1, len(t), len(t) + 1):
             for c in by_len.get(L, []):
                 pos = _edit1(t, c)
-                if pos is not None and 3 <= pos <= len(c) - 4:
+                # 1.3: 14+ letters, edit not in first/last 3. 1.4 adds: 8-13 letters if the target has 200+ uses;
+                # 14+ letters may also be edited at the end. The first 3 letters are never edited (ethyl/methyl).
+                if pos is None or pos < 3:
+                    continue
+                if len(t) == len(c) and pos >= len(c) - 3 and t[pos + 1:] == c[pos + 1:]:
+                    continue  # substitution near the end changes a chemical suffix
+                if (len(t) >= 14) or (freq[c] >= 200 and pos <= len(c) - 2):
                     TYPO[t] = c
                     break
             if t in TYPO:
                 break
+    # engine 1.4 redirects: a rare token (<5 uses) that is a variant of a frequent name (5+ uses, more uses than it)
+    gk0 = defaultdict(Counter)
+    for t, n in freq.items():
+        k = gloss_key(t)
+        if k and n >= 5:
+            gk0[k][t] = n
+    gk = {}
+    for k, c in gk0.items():  # target: the gloss-free form if frequent, else the only frequent form; else ambiguous
+        plain = [x for x in c if "(" not in x]
+        if plain:
+            gk[k] = Counter({max(plain, key=c.get): 1})
+        elif len(c) == 1:
+            gk[k] = c
+    for t, n in freq.items():
+        if n >= 5 or t in SPLITS or t in TYPO or CI_RE.search(t):
+            continue
+        target = None
+        for cand, rule in _candidates(t):
+            if classify(cand)[0] is None:
+                continue
+            if freq.get(cand, 0) >= 5:
+                target = (cand, rule); break
+            k = gloss_key(cand)
+            if k and k in gk:
+                target = (gk[k].most_common(1)[0][0], rule + "+gloss-key"); break
+        if target is None:
+            k = gloss_key(t)
+            if k and k in gk and t not in gk[k] and _gloss_compatible(t, gk[k].most_common(1)[0][0]):
+                target = (gk[k].most_common(1)[0][0], "gloss-key")
+        if target is None and "/" in t:
+            parts = [x.strip() for x in split_top(t, seps="/") if x.strip()]
+            if len(parts) >= 2:
+                hits = []
+                ok = True
+                for x in parts:
+                    k = gloss_key(x)
+                    if freq.get(x, 0) >= 5:
+                        hits.append((freq[x], x))
+                    elif k and k in gk:
+                        hits.append((gk[k].most_common(1)[0][1], gk[k].most_common(1)[0][0]))
+                    elif not TRANSLATION.search(x):
+                        ok = False
+                if ok and hits and len({h[1] for h in hits}) == 1:
+                    target = (hits[0][1], "slash-synonym")
+        if target and target[0] != t and freq.get(target[0], 0) > n:
+            REDIRECT[t] = target
 
 
 def build_mapping(tokens: list[str]):
     """token -> (canonical, method, confidence, group size). Canonical = most frequent surface form sharing the key."""
     freq = Counter(tokens)
     _prepare(freq)
-    keyed = {t: classify(TYPO.get(t, t)) for t in freq}
+    keyed = {t: classify(TYPO.get(t, REDIRECT.get(t, (t,))[0])) for t in freq}
     for t in TYPO:
         k, meth, conf = keyed[t]
         keyed[t] = (k, "typo-repair", "medium")
+    for t, (_, rule) in REDIRECT.items():
+        k, meth, conf = keyed[t]
+        keyed[t] = (k, rule, "medium")
+    moved = defaultdict(set)
+    for t in REDIRECT:
+        moved[classify(t)[0]].add(keyed[t][0])
+    for t, (k, meth, conf) in list(keyed.items()):
+        if t not in REDIRECT and t not in TYPO and len(moved.get(k, ())) == 1 and freq[t] < 5:
+            keyed[t] = (next(iter(moved[k])), "follows-redirect", "medium")
     groups = defaultdict(list)
     for t, (k, meth, conf) in keyed.items():
         if k is not None:

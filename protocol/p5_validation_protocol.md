@@ -59,3 +59,10 @@ Overall 84.0% (252/300, Wilson 79.4-87.7). Weighted 99.8% (bootstrap 99.7-99.9).
 By stratum: frequent 100% (129/129), middle 82.4% (84/102), rare 56.5% (39/69). Unverifiable 22.
 Agreement with the separate AI review: 89.3% of verdicts.
 Next: engine 1.4 targets false splits, broken fragments and non-ingredient strings; scored on a new sample with a new seed recorded here before drawing.
+
+## Engine 1.4 (frozen 2026-12-02) and its test sample, pre-registered before drawing
+Engine 1.4 SHA-256: `8813f0337bd0eadc1f06e8e925669689713d10bca9bcb9e90c21ec5df9db16da` (1.3 kept as `engine_v1_3_frozen.py`). Built from the errors in the 1.3 reviews (development use).
+New rules (each logged as the mapping method): qualifier-stripped (usp, "sunscreen", "hydrator"...), gloss-key (binomial names that differ only in a common-name gloss, when the glosses agree or one is absent and the gloss names no extra plant part), slash-synonym, broken-bracket, label-prefix (shade labels such as "luna: talc"), follows-redirect; "(and)" and ";" lists split; shade lines, product names and 1-2 character codes dropped; typo repair widened to 8+ letters for very common targets, never editing the first 3 letters or substituting in the last 3.
+Effect on the full data: 666 of 11,021 distinct strings (1,063 occurrences) change mapping; canonical ingredients fall from 8,680 to 8,108. Every change was listed and read; false merges found in drafts (lactobacillus/pomegranate, citronellal/citronellol, tocopheryl/tocopherol, green tea/white tea, "terpineol allergens") were blocked by rules and locked in `tests/test_engine_1_4.py`.
+Development check, not a test: of the 48 non-correct rows in the 1.3 review, about 17 are now mapped as the reviewer asked.
+Test design: `P5 engine 1.4 test | engine sha 8813f0337bd0eadc1f06e8e925669689713d10bca9bcb9e90c21ec5df9db16da | seed 20270301 | 150 distinct-uniform + 150 occurrence-weighted | pass: overall >= 0.95`. SHA-256 of that string: `fc80688b8ec5bce13c0e20f8fa1eede1d0316dc82182a0fd6461465bab504d52`.
