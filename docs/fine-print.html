@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Fine Print</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,600;6..96,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#FFF8EF,#151112);--ink:light-dark(#171717,#FFF8EF);--mute:light-dark(#5b5552,#c9bfbb);
+--pink:light-dark(#A8183F,#E0607E);--berry:#7E1734;--tint:#F5B8CB;--chrome:light-dark(#C7CBD1,#4a4446);
+--line:light-dark(#e8ddd2,#3a3133);--card:light-dark(#fffdf9,#1f1919);--grid:light-dark(#eee4da,#2c2426)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Bodoni Moda",Georgia,serif;font-weight:800;line-height:1.05;text-wrap:balance;margin:0 0 .4em}
+h1{font-size:clamp(30px,4.6vw,50px)}h2{font-size:clamp(24px,3.2vw,36px)}
+h3{font:600 17px/1.3 Inter,sans-serif;margin:0 0 .4em}
+p{max-width:70ch;margin:.5em 0}a{color:var(--pink)}
+.band{padding:clamp(28px,4vw,60px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+.top{background:var(--berry);color:#FFF8EF}.top a{color:#FFF8EF}
+.kick{font-size:14px;opacity:.85;margin-bottom:10px}.lede{font-size:18px;max-width:64ch}
+.flag{margin-top:22px;border:1.5px dashed #F5B8CB;border-radius:14px;padding:14px 18px;max-width:860px;font-size:15px}
+.flag b{display:block;font-size:13px;letter-spacing:.04em;margin-bottom:4px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:24px;max-width:960px}
+.stats div{background:rgba(255,248,239,.1);border-radius:14px;padding:12px 16px}
+.stats b{display:block;font:800 30px/1.1 "Bodoni Moda",Georgia,serif;font-variant-numeric:tabular-nums}
+.stats span{font-size:14px;color:#f3d3dc}
+.note{font-size:13px;color:var(--mute)}
+.sec{border-top:1px solid var(--line)}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{font-weight:600;color:var(--mute);font-size:12.5px}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.scroll{overflow-x:auto}
+.chart{position:relative;margin-top:12px}
+.chart svg{display:block;width:100%;height:auto;overflow:visible}
+.tip{position:absolute;pointer-events:none;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 11px;font-size:13px;box-shadow:0 4px 18px rgba(0,0,0,.12);opacity:0;transition:opacity .12s;max-width:260px;z-index:5}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,3vw,44px);align-items:start}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px;margin-top:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.card h3{margin-bottom:2px}.card .note{margin:0 0 8px}
+.ing{display:grid;grid-template-columns:minmax(0,1fr) 92px 4.2em;gap:8px;align-items:center;font-size:13px;margin:5px 0}
+.ing .t{position:relative;height:10px;background:var(--grid);border-radius:5px}
+.ing .t span{position:absolute;left:0;top:0;bottom:0;border-radius:5px;background:var(--pink)}
+.ing .t i{position:absolute;top:-3px;bottom:-3px;width:2px;background:var(--ink)}
+.ing em{font-style:normal;text-align:right;font-variant-numeric:tabular-nums;color:var(--mute)}
+.key{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--mute);margin-top:6px}
+.key i{display:inline-block;vertical-align:-1px;margin-right:6px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.tabs button{font:600 14px Inter,sans-serif;min-height:40px;padding:0 16px;border-radius:20px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--pink);border-color:var(--pink);color:#FFF8EF}
+footer{font-size:13px;color:var(--mute)}
+#themeBtn{position:fixed;right:14px;bottom:14px;z-index:50;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:20px;padding:7px 14px;font:500 13px Inter,sans-serif;cursor:pointer}
+@media(max-width:860px){.grid2{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;color:var(--mute);font-size:12.5px}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<style>.ok{color:var(--ink)}.no{color:var(--pink);font-weight:600}ul.plain{padding-left:1.1em}ul.plain li{margin:.35em 0;max-width:70ch}</style>
+<header class="band top"><div class="wrap">
+<div class="kick"><a href="index.html">← Gloss Margin</a> · 09 The Fine Print</div>
+<h1>What passed, what failed, and what this site does not claim.</h1>
+<p class="lede">Two of the checks set at the start were not met. This page says which, by how much, and what was done about it, including one rule that was relaxed after the results were known.</p>
+</div></header>
+
+<section class="band"><div class="wrap">
+<h2>The checks</h2>
+<div class="scroll"><table class="stack">
+<thead><tr><th>Check</th><th>Target</th><th class="n">Result</th><th>Status</th><th>What it affects</th></tr></thead>
+<tbody>
+<tr><td>P5 ingredient matching, engine 1.4</td><td>95% of sampled names right</td><td class="n">86.7%</td><td class="no">Not passed</td><td>02 Dupe Economy, 03 Beauty Network (published as exploratory)</td></tr>
+<tr><td>P5, weighted by how often a name is used</td><td>reported, not a gate</td><td class="n">99.7%</td><td class="ok">Reported</td><td>Shows errors sit in rare names</td></tr>
+<tr><td>P5 false merges (two ingredients joined)</td><td>reported, not a gate</td><td class="n">0 of 300</td><td class="ok">Reported</td><td>Matches can be missed, not invented</td></tr>
+<tr><td>P6 ownership coverage</td><td>90% of listings</td><td class="n">39.1%</td><td class="no">Not passed</td><td>04 narrowed to a verified map; no concentration claims</td></tr>
+<tr><td>P8 price sample size</td><td>3,000 products</td><td class="n">4,546</td><td class="ok">Passed</td><td>05 Price Architect</td></tr>
+<tr><td>Formula groups stable across 10 runs</td><td>ARI 0.8 or more</td><td class="n">3 of 25 categories</td><td class="ok">Applied</td><td>Only those 3 are described in 03</td></tr>
+<tr><td>Similarity method chosen on a blind relevance check</td><td>300 labelled pairs</td><td class="n">not done</td><td class="no">Open</td><td>02 uses Jaccard, the simplest measure</td></tr>
+</tbody></table></div>
+<h3 style="margin-top:22px">How the ingredient check went</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Engine</th><th>Labels</th><th class="n">Accuracy</th><th>Outcome</th></tr></thead><tbody>
+<tr><td>1.2</td><td>AI-assisted review</td><td class="n">85.0%</td><td>Development result; fixes made</td></tr>
+<tr><td>1.3</td><td>Nahian's review, AI-assisted</td><td class="n">84.0%</td><td>Not passed; fixes made</td></tr>
+<tr><td>1.4</td><td>AI review, blind 40-row spot-check by Nahian (AI-assisted): 4 disagreements, kappa 0.8</td><td class="n">86.7%</td><td>Not passed; final</td></tr>
+</tbody></table></div>
+<p class="note">No round of labels was done by a person working without AI help. Each engine was frozen before its test sample was drawn.</p>
+</div></section>
+
+<section class="band sec"><div class="wrap">
+<h2>Where the rules were bent</h2>
+<ul class="plain">
+<li><b>Sections 02 and 03 were published although P5 failed</b> (decision D49). The original rule was "no publication until P5 passes". This was changed after the result was known, so it is a deviation, not a pass. Every page in those sections says so.</li>
+<li><b>Labels were made with AI help.</b> The human role was confirming and spot-checking, not labelling from scratch (D43, D45, D47).</li>
+<li><b>The ingredient engine was revised three times</b> after seeing errors. Each revision was frozen and tested on a fresh sample before any result was used (D26, D33, D46).</li>
+<li><b>Ownership was narrowed</b> to brands verified in primary sources after coverage fell short (D29).</li>
+</ul>
+</div></section>
+
+<section class="band sec"><div class="wrap grid2">
+<div><h2>What this site does not claim</h2>
+<ul class="plain">
+<li>That anything here causes anything. Every result is an association in one snapshot.</li>
+<li>That shared ingredient lists mean shared formulas, makers or performance. Labels list names, not amounts.</li>
+<li>Market shares or sales. Counts are shares of Sephora listings.</li>
+<li>That fame, television or social media changed any price or value. Those analyses were ruled out at the start.</li>
+<li>That any brand is independent unless a primary source says so.</li>
+</ul></div>
+<div><h2>Limits of the data</h2>
+<ul class="plain">
+<li>One retailer, one country, one month (Sephora US, March 2023). Prices are list prices, not what buyers paid.</li>
+<li>Fragrance (930 products), sets and multi-shade lists are left out of ingredient comparisons.</li>
+<li>Kardashian-Jenner brands are not in the Sephora file, so 07 is a business history from filings.</li>
+<li>Valuations in 06 are hypothetical models with stated inputs, not estimates of real value.</li>
+<li>One write-off figure in 07 ($142.5m) comes from a secondary summary of a Coty filing and is marked for re-checking.</li>
+</ul></div>
+</div></section>
+
+<footer class="band"><div class="wrap">
+<p><b>Licence.</b> Sephora data: CC BY 4.0 (Nady Inky, Kaggle). Filings: public record. Code: see the repository. Research and writing by Nahian Ibnat.</p>
+<p>Gloss Margin · Not gossip. Econometrics.</p></div></footer>
+<button id="themeBtn" aria-label="Switch light or dark">Dark</button>
+<script>(()=>{const r=document.documentElement,b=document.getElementById('themeBtn');let t='light';try{t=localStorage.getItem('gm-theme')||'light'}catch(e){}
+const set=v=>{r.dataset.theme=v;b.textContent=v==='light'?'Dark':'Light';try{localStorage.setItem('gm-theme',v)}catch(e){}};set(t);b.onclick=()=>set(r.dataset.theme==='light'?'dark':'light')})()</script>
+</body>
+</html>
