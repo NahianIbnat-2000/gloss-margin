@@ -71,3 +71,8 @@ Test design: `P5 engine 1.4 test | engine sha 8813f0337bd0eadc1f06e8e92566968971
 Chosen by Nahian before any 1.4 verdict existed: the D43 design. AI review of all 300 rows: `P5_fresh_sample_engine_1_4_AI_REVIEW_by_Claude.csv`.
 AI-review score (not yet checked): overall 86.7% (260/300, Wilson 82.4-90.1); weighted 99.7%; false merges 0; false splits 25; frequent 97.9%, middle 80.7%, rare 71.0%. Below the 95% pass rule.
 Blind spot-check: `P5_spot_check_40_BLIND_engine_1_4.csv`, seed 20270302, 20 rows the AI marked correct and 20 it did not; no AI verdict shown. Score with `python research/ingredients/spot_check.py score <sheet> 1.4`. Gate as in D43: more than 4 disagreements in 40 means the AI review cannot stand in and the 300 rows need human labels.
+
+## Result for engine 1.4 (2 Dec 2026): NOT PASSED
+Spot-check by Nahian (AI-assisted, her description), `P5_spot_check_40_engine_1_4_REVIEWED_Nahian_AI_assisted.csv`: 4 disagreements in 40 (gate: at most 4), raw agreement 90%, weighted to the sample 93.7%, Cohen's kappa 0.80. The gate is met, so the AI review stands.
+Overall 86.7% (260/300, Wilson 82.4-90.1). Pass rule 95%. With her verdicts on the 4 disputed rows: 87.3% (262/300). Not passed either way.
+Error profile: 0 false merges; 25 false splits. False splits make two products look less alike than they are, so they bias similarity scores downward; they cannot create a false "dupe".

@@ -1,0 +1,10 @@
+{
+ "n": 40,
+ "disagreements": 4,
+ "agreement_raw": 0.9,
+ "agreement_weighted_to_sample": 0.937,
+ "agreement_when_AI_said_correct": 0.95,
+ "agreement_when_AI_said_not_correct": 0.85,
+ "cohens_kappa": 0.8,
+ "gate_passed": true
+}

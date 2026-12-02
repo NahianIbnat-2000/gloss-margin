@@ -1,0 +1,242 @@
+{
+ "status": "EXPLORATORY: ingredient matching did not pass its pre-set check (86.7% vs 95% target; 0 false merges)",
+ "products": 4684,
+ "categories": 96,
+ "cross_brand_pairs_all": 326346,
+ "cross_brand_pairs_with_comparable_unit_price": 234263,
+ "main": {
+  "jaccard>=0.5": {
+   "pairs": 189,
+   "median_ratio": 1.43,
+   "share_ratio_ge_2": 0.265,
+   "share_ratio_ge_3": 0.101,
+   "categories": 25
+  },
+  "jaccard>=0.7": {
+   "pairs": 45,
+   "median_ratio": 1.33,
+   "share_ratio_ge_2": 0.267,
+   "share_ratio_ge_3": 0.067,
+   "categories": 8
+  },
+  "jaccard>=0.9": {
+   "pairs": 15,
+   "median_ratio": 1.6,
+   "share_ratio_ge_2": 0.267,
+   "share_ratio_ge_3": 0.067,
+   "categories": 6
+  },
+  "all_cross_brand_pairs": {
+   "pairs": 234263,
+   "median_ratio": 1.77,
+   "share_ratio_ge_2": 0.427,
+   "share_ratio_ge_3": 0.243
+  }
+ },
+ "spearman_jaccard_vs_log_ratio": -0.12,
+ "robust_common_ingredients_only": {
+  "ingredients_kept": 751,
+  "jaccard>=0.5": {
+   "pairs": 294,
+   "median_ratio": 1.42,
+   "share_ratio_ge_2": 0.276,
+   "share_ratio_ge_3": 0.109,
+   "categories": 32
+  },
+  "jaccard>=0.7": {
+   "pairs": 61,
+   "median_ratio": 1.33,
+   "share_ratio_ge_2": 0.262,
+   "share_ratio_ge_3": 0.082,
+   "categories": 12
+  },
+  "jaccard>=0.9": {
+   "pairs": 19,
+   "median_ratio": 1.42,
+   "share_ratio_ge_2": 0.158,
+   "share_ratio_ge_3": 0.053,
+   "categories": 7
+  },
+  "all_cross_brand_pairs": {
+   "pairs": 234263,
+   "median_ratio": 1.77,
+   "share_ratio_ge_2": 0.427,
+   "share_ratio_ge_3": 0.243
+  },
+  "overlap_of_close_pairs_with_main": 0.978
+ },
+ "robust_families_not_collapsed": {
+  "jaccard>=0.5": {
+   "pairs": 203,
+   "median_ratio": 1.43,
+   "share_ratio_ge_2": 0.256,
+   "share_ratio_ge_3": 0.099,
+   "categories": 25
+  },
+  "jaccard>=0.7": {
+   "pairs": 50,
+   "median_ratio": 1.36,
+   "share_ratio_ge_2": 0.26,
+   "share_ratio_ge_3": 0.06,
+   "categories": 8
+  },
+  "jaccard>=0.9": {
+   "pairs": 17,
+   "median_ratio": 1.6,
+   "share_ratio_ge_2": 0.235,
+   "share_ratio_ge_3": 0.059,
+   "categories": 6
+  },
+  "all_cross_brand_pairs": {
+   "pairs": 249414,
+   "median_ratio": 1.78,
+   "share_ratio_ge_2": 0.427,
+   "share_ratio_ge_3": 0.242
+  }
+ },
+ "tfidf_cosine_on_close_pairs": {
+  "median": 0.877,
+  "share_ge_0.7": 0.978
+ },
+ "order_of_near_identical_lists": {
+  "pairs": 15,
+  "identical_order": 4,
+  "median_kendall_tau": 0.937
+ },
+ "list_length": {
+  "median_close_pairs": 22.0,
+  "median_all": 29.0
+ },
+ "bins": [
+  {
+   "bin": "[0.0, 0.1)",
+   "pairs": 112052,
+   "median_ratio": 1.89,
+   "p25": 1.33,
+   "p75": 3.29,
+   "share_ge_2": 0.47
+  },
+  {
+   "bin": "[0.1, 0.2)",
+   "pairs": 106912,
+   "median_ratio": 1.7,
+   "p25": 1.27,
+   "p75": 2.68,
+   "share_ge_2": 0.396
+  },
+  {
+   "bin": "[0.2, 0.3)",
+   "pairs": 13449,
+   "median_ratio": 1.58,
+   "p25": 1.22,
+   "p75": 2.36,
+   "share_ge_2": 0.332
+  },
+  {
+   "bin": "[0.3, 0.4)",
+   "pairs": 1417,
+   "median_ratio": 1.52,
+   "p25": 1.2,
+   "p75": 2.34,
+   "share_ge_2": 0.313
+  },
+  {
+   "bin": "[0.4, 0.5)",
+   "pairs": 244,
+   "median_ratio": 1.4,
+   "p25": 1.14,
+   "p75": 2.25,
+   "share_ge_2": 0.295
+  },
+  {
+   "bin": "[0.5, 0.6)",
+   "pairs": 99,
+   "median_ratio": 1.43,
+   "p25": 1.22,
+   "p75": 2.0,
+   "share_ge_2": 0.263
+  },
+  {
+   "bin": "[0.6, 0.7)",
+   "pairs": 45,
+   "median_ratio": 1.46,
+   "p25": 1.17,
+   "p75": 2.2,
+   "share_ge_2": 0.267
+  },
+  {
+   "bin": "[0.7, 0.8)",
+   "pairs": 17,
+   "median_ratio": 1.32,
+   "p25": 1.31,
+   "p75": 2.11,
+   "share_ge_2": 0.353
+  },
+  {
+   "bin": "[0.8, 0.9)",
+   "pairs": 13,
+   "median_ratio": 1.23,
+   "p25": 1.14,
+   "p75": 1.79,
+   "share_ge_2": 0.154
+  },
+  {
+   "bin": "[0.9, 1.0)",
+   "pairs": 15,
+   "median_ratio": 1.6,
+   "p25": 1.17,
+   "p75": 2.03,
+   "share_ge_2": 0.267
+  }
+ ],
+ "by_category": [
+  {
+   "category": "Eyeliner",
+   "pairs": 19,
+   "median_ratio": 1.6,
+   "all_pairs": 1701
+  },
+  {
+   "category": "Eyebrow",
+   "pairs": 8,
+   "median_ratio": 1.32,
+   "all_pairs": 1575
+  },
+  {
+   "category": "Mascara",
+   "pairs": 8,
+   "median_ratio": 1.29,
+   "all_pairs": 4631
+  },
+  {
+   "category": "Lipstick",
+   "pairs": 4,
+   "median_ratio": 1.59,
+   "all_pairs": 3762
+  },
+  {
+   "category": "Foundation",
+   "pairs": 3,
+   "median_ratio": 1.16,
+   "all_pairs": 4982
+  },
+  {
+   "category": "Concealer",
+   "pairs": 1,
+   "median_ratio": 1.02,
+   "all_pairs": 1567
+  },
+  {
+   "category": "Face Primer",
+   "pairs": 1,
+   "median_ratio": 1.18,
+   "all_pairs": 3978
+  },
+  {
+   "category": "Lip Liner",
+   "pairs": 1,
+   "median_ratio": 1.14,
+   "all_pairs": 370
+  }
+ ]
+}

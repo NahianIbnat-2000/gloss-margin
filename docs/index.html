@@ -108,14 +108,17 @@ footer{background:#171717;color:#FFF8EF}footer a{color:var(--tint)}
 
 <main>
 <section class="band sec" id="dupe-economy"><div class="wrap">
-<div class="head"><span class="num">02</span><h2>The Dupe Economy</h2><span class="chip wait">Awaiting validation</span></div>
-<p>Which products share most of their formula, and how far apart are their prices? This section compares ingredient lists across 5,045 products (4,685 distinct formulas) to find close matches across brands.</p>
-<div class="locked"><h3>Why it is locked</h3><p>Results here depend on reading ingredient lists correctly. The matching engine is right for 99.8% of ingredient mentions weighted by use, with no false merges found, but on rare strings it falls short of the pre-registered 95% rule, and the check so far is an AI review, not a human one. Rankings will appear only after the human validation test (P5) passes.</p></div>
+<div class="head"><span class="num">02</span><h2>The Dupe Economy</h2><span class="chip wait">Exploratory</span></div>
+<p>Of 326,346 pairs of products from different brands in the same category, 45 share at least 70% of their ingredients. Among those close pairs, 27% still differ in price by 2× or more per unit, against 43% of all pairs.</p>
+<p class="note">Exploratory: the ingredient-matching check was not passed (86.7% against a 95% target, no wrong merges), so matches can be missed but not invented.</p>
+<a class="cta" href="dupe-economy.html">Open The Dupe Economy</a>
 </div></section>
 
 <section class="band sec" id="beauty-network"><div class="wrap">
-<div class="head"><span class="num">03</span><h2>The Beauty Network</h2><span class="chip wait">Awaiting validation</span></div>
-<p>A map of products linked by shared ingredients, to see which formulas cluster together inside each category. Built and stress-tested internally; clusters in skincare categories are not yet stable across runs, so none are described here.</p>
+<div class="head"><span class="num">03</span><h2>The Beauty Network</h2><span class="chip wait">Exploratory</span></div>
+<p>80 of 237 brands are linked to another brand by at least one product pair sharing half its ingredients. Inside categories, formula types are stable enough to describe in only 3 of 25: foundation, eyebrow and body lotions.</p>
+<p class="note">Exploratory, for the same reason as 02.</p>
+<a class="cta" href="beauty-network.html">Open The Beauty Network</a>
 </div></section>
 
 <section class="band sec" id="ownership-empire"><div class="wrap">
@@ -186,7 +189,7 @@ footer{background:#171717;color:#FFF8EF}footer a{color:var(--tint)}
 <div class="grid2">
 <div><h3>Validation status</h3>
 <ul class="plain">
-<li><b>Ingredient matching (P5): not passed.</b> AI review: 85.0% overall, 99.8% weighted by use, 0 false merges. Human test pending.</li>
+<li><b>Ingredient matching (P5): not passed.</b> Engine 1.4: 86.7% of sampled names right against a 95% target (AI review, confirmed by a blind spot-check of 40 rows); 99.7% weighted by use; 0 false merges. Sections 02 and 03 are published as exploratory (decision D49).</li>
 <li><b>Ownership coverage (P6): not passed</b> (39.1% vs 90%). Ownership analysis narrowed to a verified map.</li>
 <li>Fragrance excluded from ingredient similarity (930 products), kept everywhere else.</li>
 <li>One price snapshot, so no price changes over time are studied.</li>

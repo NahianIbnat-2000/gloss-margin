@@ -86,3 +86,9 @@ Engine 1.4 built from the 1.3 review errors and frozen before drawing seed 20270
 
 ## D47 — Engine 1.4 P5 labels by AI review with a blind 40-row human spot-check (2 Dec 2026)
 Chosen by Nahian (option 2). AI review gives 86.7%, below 95%; the spot-check decides whether that figure stands.
+
+## D48 — Engine 1.4 fails P5 (2 Dec 2026)
+86.7% on the AI review, confirmed by the blind spot-check (4/40 disagreements, kappa 0.80). Sections 02 and 03 stay unpublished pending Nahian's decision on the next step.
+
+## D49 — Publish 02 and 03 as exploratory despite P5 failing (3 Dec 2026)
+Nahian chose this after the 1.4 result (option 2 of three; recommended by Claude). This relaxes the Phase 2 rule "no publication until P5 passes" and is recorded as a deliberate deviation, not a pass. Conditions: every page carries an EXPLORATORY banner stating 86.7% vs 95%; claims are descriptive; dupe counts are stated as lower bounds (errors are all false splits, which hide matches); robustness on common ingredients only (where matching was 97.9% right) is shown; clusters are reported only where the pre-set ARI >= 0.8 rule holds. The blind relevance check that would choose the similarity method is still not done, so Jaccard is used as the simplest measure with TF-IDF agreement reported.
