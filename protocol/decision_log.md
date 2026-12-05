@@ -98,3 +98,6 @@ Receipts: a ledger of 21 headline numbers, each read from its output file by the
 
 ## D51 — Case study report (3 Dec 2026)
 LaTeX report in `research/paper/` (Times New Roman 12pt, APA 7 via biblatex-apa, every citation, table, figure and equation reference linked). Every number in the text is generated from outputs by `make_assets.py` (numbers.tex) and `make_tables.py`. Similarity sections marked exploratory; the D49 deviation and AI-assisted labelling stated in the Limitations section. PDF published at docs/gloss-margin-report.pdf.
+
+## D52 — Checking the two flagged filing facts (5 Dec 2026)
+`research/corporate_finance/check_sec_flags.py` pulls Coty 10-K/10-Q filings since April 2025 and e.l.f. filings since August 2025 through SECClient (Nahian's .env user agent, cached, rate-limited) and saves the text around every KKW/SKKN and rhode passage to `outputs/audit/sec_flag_checks.txt`. The $142.5m KKW figure and the rhode preliminary allocation stay flagged until that output is read. README rewritten to the current state of the project.
