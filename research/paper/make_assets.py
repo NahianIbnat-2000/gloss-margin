@@ -61,7 +61,7 @@ def fig_forest(pa):
 
 
 def fig_ppa(tx):
-    rows = [("Kylie Cosmetics (Coty, 2020)", "T_COTY_KYLIE"), ("Naturium (e.l.f., 2023)", "T_ELF_NATURIUM"), ("rhode (e.l.f., 2025, preliminary)", "T_ELF_RHODE")]
+    rows = [("Kylie Cosmetics (Coty, 2020)", "T_COTY_KYLIE"), ("Naturium (e.l.f., 2023)", "T_ELF_NATURIUM"), ("rhode (e.l.f., 2025)", "T_ELF_RHODE")]
     parts = [("goodwill_share", "Goodwill", INK), ("contract_related_share", "Founder contracts", BERRY), ("trademark_share", "Trademarks", PINK),
              ("customer_share", "Customer relationships", "#E58FA8"), (None, "Other net assets", LIGHT)]
     fig, ax = plt.subplots(figsize=(6.3, 2.4))

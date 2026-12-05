@@ -69,7 +69,7 @@ table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-bl
 <div class="r"><span>Paid, January 2021</span><span class="t"><span style="width:100%;background:#FFF8EF"></span></span><b>$200.0m</b></div>
 <div class="r"><span>Received, fiscal 2025</span><span class="t"><span style="width:37%;background:#F5B8CB"></span></span><b>$74.0m</b></div>
 </div>
-<p class="note">Received: Coty's cash proceeds from ending the KKW Collaboration Agreement and selling its 20% stake, as reported in its fiscal 2025 cash flow statement. Coty also recorded a net loss of about $71m on the exit. Not adjusted for interest or for any profit Coty earned from the agreement in between.</p>
+<p class="note">Received: Coty's cash proceeds from ending the KKW Collaboration Agreement and selling its 20% stake: total consideration received, as reported in its fiscal 2025 annual report. Coty also recorded a loss of $71.0m on ending the agreement and $1.5m on selling the stake. Not adjusted for interest or for any profit Coty earned from the agreement in between.</p>
 </div></header>
 
 <section class="band"><div class="wrap">
@@ -82,7 +82,7 @@ table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-bl
 <tr><td>Booked as contracts with the founder</td><td>$649.0m (collaboration $369.0m, licence $280.0m): 79.8% of the $812.9m total value</td><td>$180.6m collaboration agreement: 90.3% of the price</td></tr>
 <tr><td>Booked as the business itself</td><td>No trademark; goodwill $128.6m; the other 49% valued at $212.9m</td><td>20% equity stake $19.4m (9.7%), equity method</td></tr>
 <tr><td>Contract life</td><td>20 years</td><td>20 years</td></tr>
-<tr><td>Where it stands</td><td>Still in Coty's brand chart (fiscal 2023 10-K)</td><td>Ended 21 Mar 2025: agreement terminated, stake sold, $142.5m of remaining contract value written off</td></tr>
+<tr><td>Where it stands</td><td>Still in Coty's brand chart (fiscal 2023 10-K)</td><td>Ended March 2025: agreement terminated 21 March, $142.5m of remaining contract value derecognised; stake sold 31 March</td></tr>
 </tbody></table></div>
 <p class="note">All amounts as disclosed by Coty, USD. "Booked as" refers to Coty's purchase price allocations, which record accounting values on the deal date, not market values.</p>
 </div></section>
@@ -136,7 +136,7 @@ table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-bl
 {
 const T={
  kylie:[['30 Nov 2015','First Lip Kit release','reported'],['18 Nov 2019','Coty agrees to buy 51% for $600m','filing'],['6 Jan 2020','Deal closes','filing'],['1 Jul 2021','Relaunch with a reformulated range announced','release'],['FY2022','Coty reports lower Kylie Skin sales','filing'],['FY2023','Kylie Jenner still in Coty brand chart','filing']],
- kkw:[['21 Jun 2017','KKW Beauty launches','reported'],['29 Jun 2020','Coty agrees to buy 20% for $200m','release'],['4 Jan 2021','Deal closes; $180.6m booked as collaboration agreement','filing'],['Jul 2021','KKW Beauty closes temporarily to rebrand','reported'],['21 Jun 2022','SKKN BY KIM launches','reported'],['26 Jan 2024','SKKN BY KIM adds makeup','reported'],['21 Mar 2025','Coty sells stake, agreement terminated, $142.5m written off','filing'],['FY2025','$74.0m cash received; about $71m net loss','filing']],
+ kkw:[['21 Jun 2017','KKW Beauty launches','reported'],['29 Jun 2020','Coty agrees to buy 20% for $200m','release'],['4 Jan 2021','Deal closes; $180.6m booked as collaboration agreement','filing'],['Jul 2021','KKW Beauty closes temporarily to rebrand','reported'],['21 Jun 2022','SKKN BY KIM launches','reported'],['26 Jan 2024','SKKN BY KIM adds makeup','reported'],['21 Mar 2025','Collaboration agreement terminated; $142.5m of remaining value derecognised','filing'],['31 Mar 2025','Coty sells its 20% stake (date per fiscal 2025 annual report)','filing'],['FY2025','$74.0m total consideration received; $71.0m loss on the agreement, $1.5m on the stake','filing']],
  skims:[['21 Mar 2025','Buys Coty\'s 20% stake; plans to unite beauty and lifestyle under SKIMS','release'],['29 Jun 2025','SKKN BY KIM winds down; products to relaunch under SKIMS','reported']]};
 const lab={filing:'Filing',release:'Company release',reported:'Reported'},cls={filing:'t-filing',release:'t-release',reported:'t-reported'};
 for(const k of Object.keys(T))document.getElementById('tl-'+k).innerHTML=T[k].map(([d,e,s])=>`<li><time>${d}<span class="tier ${cls[s]}">${lab[s]}</span></time>${e}</li>`).join('');

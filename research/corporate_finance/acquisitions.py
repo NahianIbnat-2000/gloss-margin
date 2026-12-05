@@ -27,10 +27,10 @@ META = {
                            filing="e.l.f. 10-K FY2024 (preliminary, acc. 0001600033-24-000020); 10-K FY2026 (final, acc. 0001600033-26-000020)"),
     "T_ELF_RHODE": dict(acquirer="e.l.f. Beauty, Inc.", target="HRBeauty LLC (rhode)", announcement_date="2025-05-28 (merger agreement date)",
                         completion_date="2025-08-05", interest_acquired="100%", consideration_usd_m=897.527, nci_usd_m=0.0,
-                        consideration_form="cash 590.149 + stock 300.278 + earnout fair value 7.1 (max 200 cash; remeasured 64.7 at 2026-03-31)",
+                        consideration_form="cash 590.149 + stock 300.278 + earnout fair value 7.1 (max 200 cash; remeasured 64.7 at 2026-03-31 and 98.5 at 2026-09-30)",
                         measurement_basis="ASC 805 acquisition method; earnout at fair value via Monte Carlo simulation; intangibles Level 3",
-                        accounting_status="preliminary as of 10-K FY2026 (filed 2026-05-21); later update NOT YET CHECKED (10-Q for quarter ended 2026-09-30 pending SEC configuration)",
-                        filing="e.l.f. 10-K FY2026 (acc. 0001600033-26-000020)"),
+                        accounting_status="final (finalised quarter ended 2026-06-30, unchanged from the preliminary 10-K FY2026 figures; 10-Q for quarter ended 2026-09-30)",
+                        filing="e.l.f. 10-K FY2026 (acc. 0001600033-26-000020); 10-Q quarter ended 2026-09-30 (acc. 0001600033-26-000050)"),
 }
 
 

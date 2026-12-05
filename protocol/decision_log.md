@@ -101,3 +101,8 @@ LaTeX report in `research/paper/` (Times New Roman 12pt, APA 7 via biblatex-apa,
 
 ## D52 — Checking the two flagged filing facts (5 Dec 2026)
 `research/corporate_finance/check_sec_flags.py` pulls Coty 10-K/10-Q filings since April 2025 and e.l.f. filings since August 2025 through SECClient (Nahian's .env user agent, cached, rate-limited) and saves the text around every KKW/SKKN and rhode passage to `outputs/audit/sec_flag_checks.txt`. The $142.5m KKW figure and the rhode preliminary allocation stay flagged until that output is read. README rewritten to the current state of the project.
+
+## D53 — Flagged filing facts confirmed (5 Dec 2026)
+From `outputs/audit/sec_flag_checks.txt` (run by Nahian):
+- Coty 10-Q for the quarter ended 31 March 2025 and 10-K FY2025/FY2026: the KKW Collaboration Agreement was terminated on 21 March 2025 and its remaining carrying amount of USD 142.5m derecognised; the 20% stake in KKW Holdings was sold on 31 March 2025; total consideration received USD 74.0m; losses of USD 71.0m (agreement) and USD 1.5m (stake). The two dates are two events, not a conflict. Secondary source (EdgarTools) removed from the site and report.
+- e.l.f. 10-Q for the quarter ended 30 September 2026: rhode purchase price allocation finalised in the quarter ended 30 June 2026 with no change (goodwill 512.893, trademarks 276.3, customer relationships 104.6, total 897.527). Earnout remeasured to USD 98.5m (7.1m at acquisition, 64.7m at 31 March 2026). Status changed from preliminary to final everywhere.

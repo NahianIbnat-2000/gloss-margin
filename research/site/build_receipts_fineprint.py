@@ -51,11 +51,11 @@ def ledger():
         ("05 Price Architect", "Price change for 1% larger size, per unit", f"{coef['lsize']['coef']:.3f}%", *P, "Sephora listings", "association"),
         ("06 Buying the Brand", "Kylie: share booked as founder contracts", f"{tx.loc['T_COTY_KYLIE', 'contract_related_share'] * 100:.1f}%", *X, "Coty 10-K FY2020", "as filed"),
         ("06 Buying the Brand", "Naturium: share booked as goodwill", f"{tx.loc['T_ELF_NATURIUM', 'goodwill_share'] * 100:.1f}%", *X, "e.l.f. 10-K FY2024, FY2026", "as filed"),
-        ("06 Buying the Brand", "rhode: share booked as goodwill", f"{tx.loc['T_ELF_RHODE', 'goodwill_share'] * 100:.1f}%", *X, "e.l.f. 10-K FY2026", "preliminary, as filed"),
+        ("06 Buying the Brand", "rhode: share booked as goodwill", f"{tx.loc['T_ELF_RHODE', 'goodwill_share'] * 100:.1f}%", *X, "e.l.f. 10-K FY2026; 10-Q Sep 2026 (final)", "as filed"),
         ("07 Behind the Gloss", "Coty's price for 20% of KKW Holdings", f"${kj.loc['F07', 'value_usd_m']:.1f}m", *K, "Coty 10-K FY2023", "as filed"),
         ("07 Behind the Gloss", "Booked as the KKW collaboration agreement", f"${kj.loc['F07', 'value_usd_m'] - 19.4:.1f}m", *K, "Coty 10-K FY2023", "as filed"),
-        ("07 Behind the Gloss", "Cash received on exit, fiscal 2025", f"${kj.loc['F12', 'value_usd_m']:.1f}m", *K, "Coty 10-K FY2025", "as filed"),
-        ("07 Behind the Gloss", "Agreement value written off, March 2025", f"${kj.loc['F11', 'value_usd_m']:.1f}m", *K, "Coty 10-K FY2025, via secondary summary", "to re-check"),
+        ("07 Behind the Gloss", "Consideration received on exit, fiscal 2025", f"${kj.loc['F12', 'value_usd_m']:.1f}m", *K, "Coty 10-K FY2025", "as filed"),
+        ("07 Behind the Gloss", "Agreement value written off, March 2025", f"${kj.loc['F11', 'value_usd_m']:.1f}m", *K, "Coty 10-Q Mar 2025; 10-K FY2025", "as filed"),
     ]
     return rows
 
@@ -95,7 +95,7 @@ code{{font-size:13px;word-break:break-all}} pre{{background:var(--card);border:1
 <div class="scroll"><table class="stack" id="ledger">
 <thead><tr><th>Section</th><th>Number</th><th class="n">Value</th><th>Script → output</th><th>Underlying source</th><th>Status</th></tr></thead>
 <tbody>{tr}</tbody></table></div>
-<p class="note">Status: <b>as filed</b> = copied from a company filing; <b>descriptive</b> = a count or share in the data; <b>association</b> = a regression or comparison result, not a cause; <b>exploratory</b> = rests on a check that was not passed; <b>to re-check</b> = taken from a secondary summary of a filing.</p>
+<p class="note">Status: <b>as filed</b> = copied from a company filing; <b>descriptive</b> = a count or share in the data; <b>association</b> = a regression or comparison result, not a cause; <b>exploratory</b> = rests on a check that was not passed.</p>
 </div></section>
 
 <section class="band sec"><div class="wrap">
@@ -190,7 +190,7 @@ def fine_print():
 <li>Fragrance (930 products), sets and multi-shade lists are left out of ingredient comparisons.</li>
 <li>Kardashian-Jenner brands are not in the Sephora file, so 07 is a business history from filings.</li>
 <li>Valuations in 06 are hypothetical models with stated inputs, not estimates of real value.</li>
-<li>One write-off figure in 07 ($142.5m) comes from a secondary summary of a Coty filing and is marked for re-checking.</li>
+<li>The two figures once marked for re-checking ($142.5m in 07 and the rhode allocation in 06) were confirmed against the SEC filings on 5 December 2026 (decision D52).</li>
 </ul></div>
 </div></section>
 
