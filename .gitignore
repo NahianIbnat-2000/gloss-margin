@@ -4,3 +4,11 @@ __pycache__/
 .pytest_cache/
 *.duckdb.wal
 data/processed/*.duckdb
+# LaTeX build files
+research/paper/*.aux
+research/paper/*.bcf
+research/paper/*.blg
+research/paper/*.log
+research/paper/*.out
+research/paper/*.run.xml
+research/paper/*.toc
