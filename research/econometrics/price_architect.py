@@ -107,7 +107,9 @@ def brand_index(d):
     bi["fe"] -= np.average(bi.fe, weights=bi.products)
     bi["price_level_vs_typical"] = np.exp(bi.fe)
     bi["percentile"] = bi.fe.rank(pct=True)
-    return bi.sort_values("fe", ascending=False), m
+    # round so the file is identical across machines (last-digit floating point noise otherwise changes every row)
+    bi[["fe", "price_level_vs_typical", "percentile"]] = bi[["fe", "price_level_vs_typical", "percentile"]].round(6)
+    return bi.sort_values(["fe", "brand_name"], ascending=[False, True]).reset_index(drop=True), m
 
 
 def celebrity_permutation(bi, draws=20000, seed=20261202):
