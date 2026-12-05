@@ -521,10 +521,6 @@ Engine & Labels & Accuracy & Outcome \\
 
 \Cref{tab:p5hist} shows accuracy rising from 85.0\% to \nPFourAcc\% over three rounds while staying below the target. Gains came from the rare tail; much of what remains is text on labels that no rule can identify, such as cut-off names or shade labels.
 
-\section{Changes from version 1}\label{app:changes}
-
-Version 2.0 (December 2026) corrects four statements in version 1 and adds checks. (1) Version 1 said matching errors could only hide matches and that counts of close pairs were lower bounds. A direct test shows counts move in both directions under other cleaning choices (\cref{sec:robust}); the claim is withdrawn. (2) Version 1 gave the count of close pairs among priced pairs (\nCloseSeven{}) next to the number of all pairs (\nPairsAll{}). Both denominators are now stated: \nCloseSevenAll{} of all \nPairsAll{} pairs, \nCloseSeven{} of \nPairsPriced{} priced pairs. (3) \enquote{Formula types} and \enquote{formula groups} are renamed ingredient-profile communities, since amounts are not disclosed. (4) The celebrity result is described as inconclusive rather than as showing no premium. Added: the cleaning-error test, the AI-graded relevance check of five similarity measures, six further price specifications, the ownership definitions, and the Coty and KKW comparison stated as book values rather than a return. Decisions D54 to D57 in the project's decision log record these changes \parencite{glossmargin}.
-
 \section{Replication}\label{app:replication}
 
 All code and derived data are public \parencite{glossmargin}. With the raw file from \textcite{inky2023} in \texttt{data/raw/}, the commands below rebuild every number in this report.
