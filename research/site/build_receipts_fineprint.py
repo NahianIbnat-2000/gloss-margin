@@ -195,6 +195,7 @@ def fine_print():
 </div></section>
 
 <footer class="band"><div class="wrap">
+<p><b>Full report.</b> <a href="gloss-margin-report.pdf">Gloss Margin: Ingredient Overlap, Price Gaps and Deal Accounting in Prestige Beauty</a> (PDF, December 2026).</p>
 <p><b>Licence.</b> Sephora data: CC BY 4.0 (Nady Inky, Kaggle). Filings: public record. Code: see the repository. Research and writing by Nahian Ibnat.</p>
 <p>Gloss Margin · Not gossip. Econometrics.</p></div></footer>
 """ + TAIL

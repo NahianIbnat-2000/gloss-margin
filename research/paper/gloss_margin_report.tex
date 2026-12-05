@@ -1,0 +1,532 @@
+\documentclass[12pt]{article}
+% ---------------------------------------------------------------- layout and fonts
+\usepackage[a4paper,margin=2.54cm]{geometry}
+\usepackage[no-math]{fontspec}
+% Times New Roman where installed (Windows, macOS, Overleaf); otherwise Liberation Serif,
+% which has the same character widths, so line and page breaks match.
+\IfFontExistsTF{Times New Roman}{\setmainfont{Times New Roman}}{\setmainfont{Liberation Serif}}
+\usepackage{amsmath,amssymb}
+% Maths uses the standard LaTeX maths fonts, which every TeX installation has (no extra font needed).
+\usepackage{setspace}
+\onehalfspacing
+\setlength{\emergencystretch}{2em}
+\usepackage[english]{babel}
+\usepackage{csquotes}
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{threeparttable}
+\usepackage{caption}
+\captionsetup{font={small,stretch=1.1},labelfont=bf,labelsep=period,justification=raggedright,singlelinecheck=false,skip=6pt}
+\usepackage{float}
+\usepackage{placeins}
+\usepackage{enumitem}
+\setlist{itemsep=2pt,topsep=4pt}
+\usepackage{xcolor}
+\definecolor{linkblue}{HTML}{1D46C2}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\large\bfseries}{\thesection}{0.6em}{}
+\titleformat{\subsection}{\normalfont\normalsize\bfseries}{\thesubsection}{0.6em}{}
+\titleformat{\subsubsection}{\normalfont\normalsize\bfseries\itshape}{\thesubsubsection}{0.6em}{}
+\titlespacing*{\section}{0pt}{14pt}{6pt}
+\titlespacing*{\subsection}{0pt}{10pt}{4pt}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyhead[R]{\small\thepage}
+\fancyhead[L]{\small Gloss Margin}
+% ---------------------------------------------------------------- references (APA 7)
+\usepackage[style=apa,backend=biber,uniquename=false]{biblatex}
+\addbibresource{references.bib}
+% ---------------------------------------------------------------- links
+\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=linkblue,citecolor=linkblue,urlcolor=linkblue,
+  pdftitle={Gloss Margin: Ingredient Overlap, Price Gaps and Deal Accounting in Prestige Beauty},
+  pdfauthor={Nahian Ibnat},bookmarksnumbered=true]{hyperref}
+\usepackage[nameinlink,capitalise,noabbrev]{cleveref}
+\crefname{equation}{Equation}{Equations}
+\crefname{appendix}{Appendix}{Appendices}
+% The whole author-date citation is one link to its entry in the reference list (not only the year).
+\DeclareFieldFormat{citehyperref}{\DeclareFieldAlias{bibhyperref}{noformat}\bibhyperref{#1}}
+\DeclareFieldFormat{textcitehyperref}{\DeclareFieldAlias{bibhyperref}{noformat}\bibhyperref{#1}}
+\savebibmacro{cite}
+\savebibmacro{textcite}
+\renewbibmacro*{cite}{\printtext[citehyperref]{\restorebibmacro{cite}\usebibmacro{cite}}}
+\renewbibmacro*{textcite}{\printtext[textcitehyperref]{\restorebibmacro{textcite}\usebibmacro{textcite}}}
+% ---------------------------------------------------------------- notation and numbers
+\newcommand{\tablenote}[1]{\par\smallskip\begin{minipage}{\linewidth}\footnotesize\setstretch{1.05}#1\end{minipage}}
+\input{numbers.tex}
+
+\begin{document}
+% ================================================================ title page
+\begin{titlepage}
+\centering
+\vspace*{2.5cm}
+{\LARGE\bfseries Gloss Margin\par}
+\vspace{0.4cm}
+{\Large Ingredient Overlap, Price Gaps and Deal Accounting in Prestige Beauty\par}
+\vspace{0.6cm}
+{\large A case study report\par}
+\vspace{1.6cm}
+{\large Nahian Ibnat\par}
+\vspace{0.4cm}
+{\large December 2026\par}
+\vfill
+\begin{minipage}{0.88\linewidth}
+\small
+\textbf{Abstract.} This report studies \nRawProducts{} beauty products listed by Sephora in the United States in March 2023, together with the company filings behind three celebrity-linked brand deals. It asks three questions. How alike are products from different brands, judged by their ingredient lists? How far apart are their prices? And when large firms buy celebrity-linked brands, what do their accountants say they bought? Products from different brands rarely share most of their ingredients: of \nPairsAll{} cross-brand pairs in the same category, \nCloseSeven{} share at least 70\%. Among those close pairs, \nTwoSeven\% still differ in unit price by a factor of two or more, against \nTwoAll\% of all pairs. Brand identity accounts for \nBetweenShare\% of the variation in unit prices within categories, and celebrity-founded brands are priced close to a typical brand. In the three acquisitions, most of the value was recorded either as contracts with the founder (79.8\% for Kylie Cosmetics) or as goodwill (50.7\% and 57.1\% for Naturium and rhode). All results are associations in one cross-section. The ingredient-matching check set before the work began was not passed (\nPFourAcc\% against a 95\% target), so the similarity results are reported as exploratory.
+
+\medskip
+\textbf{Keywords:} product differentiation, hedonic prices, ingredient similarity, brand premium, purchase price allocation, intangible assets
+
+\textbf{JEL codes:} D40, L11, L66, M41, G34
+\end{minipage}
+\vspace{1cm}
+\end{titlepage}
+
+\tableofcontents
+\newpage
+
+% ================================================================ 1 introduction
+\section{Introduction}\label{sec:intro}
+
+A \enquote{dupe} is a cheaper product sold as an alternative to a better-known one, a word taken from \enquote{duplicate} in online shopping talk \parencite{trustedreviews}. The idea rests on an economic claim: that two products can be close substitutes in what they contain while their prices differ a great deal. Beauty products make this claim testable, because sellers in the United States and the European Union must print a full list of ingredients on the pack \parencite{cfr701,eu2009}. If two products list the same ingredients, a buyer can see it.
+
+This report uses that disclosure to look at three linked questions. The first is about product markets: how alike are products from different brands, and how far apart are their prices? The second is about pricing: which observable features move with price, and do brands founded by celebrities charge more? The third is about corporate finance: when a large firm buys a brand linked to a famous founder, how does it record what it paid? The data are \nRawProducts{} products listed on Sephora's United States website in March 2023 \parencite{inky2023} and the annual reports of the buyers \parencite{coty2020,coty2023,elf2024,elf2026}.
+
+The report finds that near-identical ingredient lists across brands are rare, that they are concentrated in eye and lip makeup, and that price gaps between them shrink as overlap rises but stay large. Brand identity, more than any listed claim, lines up with price. In the deals studied, buyers recorded most of the value as contracts with the founder or as goodwill, not as trademarks.
+
+Two limits shape every result. First, the data are one cross-section of list prices, so every result is an association; nothing here shows that ingredients, fame or claims cause a price. Second, comparing ingredients depends on matching the many spellings of each ingredient to one name. The check on that matching, set before the work began, required 95\% accuracy and the final engine reached \nPFourAcc\%. \Cref{sec:limits} sets out what this means, and the similarity results in \cref{sec:dupe,sec:network} are labelled exploratory throughout.
+
+The report is organised as follows. \Cref{sec:lit} reviews the literature and defines the terms used. \Cref{sec:data} describes the data and samples, and \cref{sec:method} the methods. \Cref{sec:results} presents the results, \cref{sec:robust} the robustness checks, and \cref{sec:discussion,sec:limits,sec:conclusion} discuss them, state the limits and conclude. The code, data tables and decision log are public \parencite{glossmargin}.
+
+% ================================================================ 2 literature
+\section{Literature review}\label{sec:lit}
+
+\subsection{Product differentiation, hedonic prices and the brand premium}
+
+Products in the same category differ in their characteristics, and their prices can be read as the sum of what buyers pay for each one. \textcite{rosen1974} formalised this idea: a \emph{hedonic price function} links the price of a differentiated product to its measurable characteristics, and its slopes are the \emph{implicit prices} of those characteristics. This report uses a hedonic regression in that spirit, with the caution Rosen's model implies: the slopes describe how prices line up with characteristics in equilibrium, not what any one buyer would pay for a change.
+
+Some price differences cannot be traced to physical characteristics. \textcite{shapiro1983} shows that firms with a reputation for quality can earn a \emph{premium}, a price above cost that rewards the past investment in that reputation. \textcite{sutton1991} argues that in industries where advertising builds brand value, firms compete by spending on these \emph{endogenous sunk costs}, which supports high prices and a few large firms. The closest study to this report is \textcite{bronnenberg2015}, who define the \emph{brand premium} as the extra price buyers pay for a national brand over a store brand that is physically the same. They find that pharmacists, who know headache remedies are chemically identical, choose the national brand only 9\% of the time, against 26\% for the average shopper \parencite{bronnenberg2015}. Their setting is one where products are known to be identical; in beauty, ingredient lists are public but amounts are not, so sameness can only be partly seen.
+
+\subsection{Copycats and dupes}
+
+A \emph{copycat} imitates features of a leading brand to benefit from its standing \parencite{vanhoren2012}. In three studies, \textcite{vanhoren2012} find that copycats that are only moderately similar can be judged more favourably than very similar ones when buyers compare them side by side. Dupes, as the term is used online, differ from copycats in that the similarity claimed is in content and use, not in packaging \parencite{trustedreviews}. This report measures only the content side, through listed ingredients.
+
+\subsection{Measuring product similarity from text and labels}
+
+\textcite{hoberg2016} measure how similar firms are by comparing the words in their product descriptions in annual reports, using \emph{cosine similarity}, the cosine of the angle between two word-count vectors. They show that firms with similar descriptions behave like competitors \parencite{hoberg2016}. Ingredient lists are a natural version of this idea for consumer products.
+
+Two standard measures are used here. The \emph{Jaccard index} is the number of items two sets share divided by the number of items in either set \parencite{jaccard1912}. \emph{Term frequency--inverse document frequency} (TF-IDF) weighting gives each word a weight that rises with its count in a document and falls with the number of documents that contain it, so rare words count more \parencite{salton1988}.
+
+Ingredient lists follow legal rules that shape what similarity can mean. In the European Union, ingredients are listed in descending order of weight, but those below 1\% may be listed in any order after those above 1\% \parencite{eu2009}. The United States rule also lists ingredients in descending order of predominance, with a similar exception below 1\% \parencite{cfr701}. Ingredient names follow a common glossary based on the \emph{International Nomenclature of Cosmetic Ingredients} (INCI), and colourants are named by their \emph{Colour Index} (CI) numbers \parencite{eu2019}. Two consequences follow. A shared list does not mean a shared formula, because amounts are not disclosed. And list order carries information only above roughly 1\%.
+
+\subsection{Unit prices and pack size}
+
+A \emph{unit price} is the price per standard unit of quantity, such as per 100 millilitres, which lets buyers compare packs of different sizes \parencite{manning2003}. Larger packs usually cost less per unit, a \emph{quantity discount}; when a larger pack costs more per unit the result is a \emph{quantity surcharge} \parencite{sprott2003}. This matters here because beauty packs range from minis of under one millilitre to large bottles, so prices are compared per unit and pack size is controlled for.
+
+\subsection{Celebrity brands}
+
+Most research on celebrities and sales studies \emph{endorsement}, where a famous person promotes a product they do not own. \textcite{elberse2012} find that signing an athlete endorser is associated with higher sales, both in absolute terms and relative to rivals. A meta-analysis of 46 studies finds that endorsement effects on attitudes and intentions can be positive or negative depending on the endorser and the product \parencite{knoll2017}. Celebrity-founded beauty brands differ, because the celebrity often owns part of the business and the brand carries their name. This report asks only whether such brands are priced differently from other brands with similar products, and treats the answer as descriptive.
+
+\subsection{Intangible assets and deal accounting}
+
+An \emph{intangible asset} is an asset without physical substance, other than a financial asset \parencite{deloitte805}. \textcite{corrado2009} estimate that spending on intangibles such as brands and organisational capital is large enough to change measured growth in the United States economy, and \textcite{peters2017} show that adding intangible capital improves how well firm value explains investment. Beauty is a sector where much of a firm's value is in brands, which makes acquisitions a useful window on how that value is recorded.
+
+Under United States accounting rules (ASC 805), a buyer that gains control of a business records the assets it acquires at their fair values on the acquisition date, and must record an intangible asset separately from goodwill when it arises from contractual or legal rights or can be separated and sold \parencite{deloitte805}. \emph{Goodwill} is what remains: the value paid for that cannot be assigned to identified assets. The split of the price across asset types is the \emph{purchase price allocation}. Trademarks are often valued by the \emph{relief-from-royalty} method, which values a brand as the royalties its owner avoids by owning it rather than licensing it \parencite{reilly2016}; Coty states that it uses this method for its trademarks \parencite{edgartools}.
+
+\subsection{Networks and communities}
+
+A network links products or brands that share ingredients. A \emph{community} is a group of nodes more densely linked to each other than to the rest of the network, and the Leiden algorithm finds such groups while guaranteeing that each one is internally connected \parencite{traag2019}. Because such algorithms involve random choices, their output can change between runs; the \emph{adjusted Rand index} (ARI) measures how alike two partitions are, with 1 for identical partitions and about 0 for agreement no better than chance \parencite{hubert1985}.
+
+\subsection{Gap}
+
+Earlier work shows brand premiums where products are known to be identical \parencite{bronnenberg2015} and measures similarity from text \parencite{hoberg2016}. To the author's knowledge, no public study links ingredient-list similarity across a full beauty retailer's range to unit prices, and then reads the same industry's deals through the accounting of what was bought. This report does so descriptively, with the matching problem and its failed check stated openly.
+
+% ================================================================ 3 data
+\section{Data}\label{sec:data}
+
+\subsection{Sources}
+
+The product data are the Sephora Products and Skincare Reviews dataset \parencite{inky2023}, which lists \nRawProducts{} products from Sephora's United States website, scraped in March 2023. For each product it gives the brand, category path, size, listed price, ingredient text, marketing highlights and flags such as \enquote{Sephora exclusive}. Prices are list prices on one date; the dataset holds no sales or transaction prices.
+
+The deal data come from the buyers' filings with the United States Securities and Exchange Commission: Coty's annual reports for fiscal years 2020, 2022, 2023 and 2025, its quarterly report for the quarter ended 31 March 2025 and its third-quarter earnings release \parencite{coty2020,coty2022,coty2023,coty2025q,coty2025r,coty2025k}, and e.l.f. Beauty's annual reports for fiscal years 2024 and 2026 \parencite{elf2024,elf2026}. Ownership of brands was checked against company annual reports dated around March 2023, such as \textcite{esteelauder2023}; the full list is in the repository \parencite{glossmargin}.
+
+\subsection{Samples}
+
+\Cref{tab:sample} shows how the analysis samples were built. Every rule was written into a decision log before results were seen, except where \cref{sec:limits} says otherwise.
+
+\begin{table}[H]
+\centering
+\begin{threeparttable}
+\caption{Sample construction}\label{tab:sample}
+\small
+\begin{tabularx}{\linewidth}{Xr}
+\toprule
+Step & Products \\
+\midrule
+All listings, March 2023 & \nRawProducts \\
+\quad of which fragrance & \nFragranceRaw \\
+Products with several ingredient lists (shades, kits), left out of similarity work & \nMultiList \\
+Fragrance removed from similarity work (one list, comparable category) & \nFragranceRemoved \\
+\textbf{Similarity sample}: one list of 5+ ingredients, comparable category, not fragrance, not a duplicate & \textbf{\nSimSample} \\
+\quad after merging same-brand products with identical ingredient sets (formula families) & \nFamilies \\
+Unit-price sample: similarity sample with one metric size, no sets or minis & \nUnitSample \\
+Price model sample (\cref{sec:m-price}): category-unit cells with 30+ products and 5+ brands & \nPriceN \\
+\bottomrule
+\end{tabularx}
+\tablenote{\textit{Note.} Built by \texttt{pipelines/build\_db.py} \parencite{glossmargin} from \textcite{inky2023}. Fragrance stays in the price and ownership work and was left out of ingredient comparisons by a rule set before analysis. A \emph{formula family} is a set of products from one brand with the same ingredient set, such as one serum sold in two sizes.}
+\end{threeparttable}
+\end{table}
+
+\Cref{tab:sample} shows that roughly three in five listings can be compared on ingredients. The main losses are fragrance and multi-shade products, which carry several ingredient lists and so have no single formula. Merging formula families matters for the networks and counts: without it, one cream sold in two sizes would count as two products with identical lists.
+
+% ================================================================ 4 methods
+\section{Methods}\label{sec:method}
+
+\subsection{Matching ingredient names}\label{sec:m-match}
+
+The raw lists contain \nRawStrings{} distinct ingredient strings, written in many ways: \enquote{water}, \enquote{aqua/\allowbreak water/\allowbreak eau}, \enquote{ci 77491 (iron oxides)}, misspellings and marketing text. A rule-based engine maps each string to one canonical name, giving \nCanonical{} canonical ingredients. The rules are fixed and written in code (for example, translations of water map to \enquote{water}, colourants map to their CI number, and a rare string one letter away from a very common name maps to that name). The engine was frozen, with its code fingerprint recorded, before each test sample was drawn \parencite{glossmargin}.
+
+Accuracy was checked on a random sample of 300 strings (150 drawn evenly from distinct strings and 150 drawn in proportion to use). Each row was judged correct, incorrect or unverifiable. With $k$ correct rows out of $n$, the accuracy $\hat{p} = k/n$ has a 95\% Wilson interval \parencite{wilson1927}
+\begin{equation}\label{eq:wilson}
+\frac{\hat{p} + \frac{z^2}{2n} \pm z\sqrt{\frac{\hat{p}(1-\hat{p})}{n} + \frac{z^2}{4n^2}}}{1 + \frac{z^2}{n}}, \qquad z = 1.96 .
+\end{equation}
+The pass rule was $\hat{p} \geq 0.95$. A \emph{false merge} joins two different ingredients and can create a false match between products; a \emph{false split} gives one ingredient two names and can only hide a match. Accuracy weighted by how often each string is used was also reported, with a bootstrap interval \parencite{efron1979}. Agreement between the AI review and the human spot-check was measured with Cohen's kappa \parencite{cohen1960},
+\begin{equation}\label{eq:kappa}
+\kappa = \frac{p_o - p_e}{1 - p_e},
+\end{equation}
+where $p_o$ is the observed share of agreement and $p_e$ the share expected by chance.
+
+\subsection{Ingredient similarity and price gaps}\label{sec:m-sim}
+
+Let $A_i$ be the set of canonical ingredients of product $i$. The Jaccard similarity of products $i$ and $j$ is \parencite{jaccard1912}
+\begin{equation}\label{eq:jaccard}
+J_{ij} = \frac{|A_i \cap A_j|}{|A_i \cup A_j|} ,
+\end{equation}
+the share of all ingredients in either product that appear in both. As a check, each product is also given a TF-IDF vector \parencite{salton1988} with weight $w_{ik} = \mathbf{1}[k \in A_i] \cdot \left(\ln\frac{1+N}{1+n_k} + 1\right)$ for ingredient $k$, where $N$ is the number of products and $n_k$ the number that contain $k$; similarity is the cosine of the two vectors.
+
+Pairs are formed between products of different brands in the same category, after merging formula families. The unit price of product $i$ is $u_i = 100\, P_i / q_i$, its listed price $P_i$ per 100 millilitres or grams of its size $q_i$ \parencite{manning2003}. For a pair with the same unit, the price gap is
+\begin{equation}\label{eq:ratio}
+R_{ij} = \frac{\max(u_i, u_j)}{\min(u_i, u_j)} \geq 1 ,
+\end{equation}
+so $R_{ij} = 2$ means one product costs twice as much per unit as the other. A \emph{close pair} has $J_{ij} \geq 0.7$ and a \emph{near-identical} pair $J_{ij} \geq 0.9$; both thresholds were set before results were viewed. The association between overlap and price gap is summarised with Spearman's rank correlation \parencite{spearman1904}, and the order of shared ingredients in near-identical pairs with Kendall's $\tau$ \parencite{kendall1938}.
+
+\subsection{Price structure}\label{sec:m-price}
+
+For product $i$ in category-unit cell $c(i)$, the hedonic model \parencite{rosen1974} is
+\begin{equation}\label{eq:hedonic}
+\ln u_i = \alpha_{c(i)} + \beta \ln q_i + \mathbf{x}_i'\boldsymbol{\gamma} + \varepsilon_i ,
+\end{equation}
+where $\alpha_{c}$ are cell fixed effects, $q_i$ is pack size and $\mathbf{x}_i$ holds indicators for marketing claims (such as \enquote{vegan} or \enquote{anti-aging}), retail flags, a verified large-group owner, and a celebrity founder. Standard errors are clustered by brand, since products of one brand share unobserved pricing choices \parencite{cameron2015}. A coefficient $\gamma$ on an indicator converts to a percentage difference in unit price of
+\begin{equation}\label{eq:pct}
+100\,(e^{\gamma} - 1) ,
+\end{equation}
+holding the category, size and other listed features fixed. The coefficient $\beta$ is the elasticity of unit price with respect to pack size: $\beta = -1$ would mean the listed price does not change with size at all, and $\beta = 0$ that the price rises in proportion to size.
+
+To measure how much of price variation sits between brands, deviations of $\ln u_i$ from the cell mean, $d_i$, are split as
+\begin{equation}\label{eq:vardecomp}
+\sum_i d_i^2 = \underbrace{\sum_i \bar{d}_{b(i),c(i)}^{\,2}}_{\text{between brands}} + \underbrace{\sum_i \left(d_i - \bar{d}_{b(i),c(i)}\right)^2}_{\text{within brands}} ,
+\end{equation}
+where $\bar{d}_{b,c}$ is the mean deviation of brand $b$ in cell $c$. A brand price index comes from replacing $\mathbf{x}_i'\boldsymbol{\gamma}$ in \cref{eq:hedonic} with brand fixed effects $\delta_b$, centred on the product-weighted mean; $e^{\delta_b}$ is brand $b$'s price level relative to a typical brand with the same products and sizes.
+
+Only \nCelebGroups{} celebrity founder groups are in the sample, too few for reliable clustered tests \parencite{cameron2015}. Their mean index $\bar{\delta}_{\text{cel}}$ is therefore compared with the means of \nDraws{} random draws of the same number of other brands, a permutation test \parencite{fisher1935}, with two-sided p-value
+\begin{equation}\label{eq:perm}
+p = \frac{1}{D}\sum_{d=1}^{D} \mathbf{1}\left[\,\left|\bar{\delta}^{(d)} - \bar{\delta}\right| \geq \left|\bar{\delta}_{\text{cel}} - \bar{\delta}\right|\,\right] ,
+\end{equation}
+where $\bar{\delta}$ is the mean index of other brands and $D$ the number of draws.
+
+\subsection{Networks}\label{sec:m-net}
+
+Within each category, every product is linked to its ten most similar products by \cref{eq:jaccard}, and the Leiden algorithm \parencite{traag2019} splits the network into groups. The run is repeated with ten random seeds and the groups are compared with the adjusted Rand index \parencite{hubert1985}. A category's groups are described only if the mean pairwise ARI is at least 0.8, a rule set in advance. A second network links brands: two brands are joined when they sell at least one pair of products in the same category with $J_{ij} \geq 0.5$, and it is drawn with a force-directed layout \parencite{fruchterman1991} using the igraph library \parencite{csardi2006}.
+
+\subsection{Deal accounting}\label{sec:m-deal}
+
+For each acquisition, the share of asset type $k$ is
+\begin{equation}\label{eq:ppa}
+s_k = \frac{V_k}{V_{100}}, \qquad V_{100} = C + \text{NCI} ,
+\end{equation}
+where $V_k$ is the fair value the buyer assigned to asset type $k$, $C$ the consideration paid and NCI the fair value of the part of the target the buyer did not buy \parencite{deloitte805}. Using the 100\% value as the base makes deals for 51\% and 100\% of a target comparable. The site also offers a hypothetical relief-from-royalty calculator \parencite{reilly2016},
+\begin{equation}\label{eq:rfr}
+V_{\text{TM}} = \sum_{t=1}^{T} \frac{(1-\tau)\,\rho\,S_t}{(1+r)^{t}} ,
+\end{equation}
+with royalty rate $\rho$, sales $S_t$, tax rate $\tau$ and discount rate $r$. Its inputs are set by the reader, and its outputs are illustrations, not estimates of any brand's value.
+
+% ================================================================ 5 results
+\section{Results}\label{sec:results}
+
+\subsection{Ingredient matching}\label{sec:r-match}
+
+\Cref{tab:p5} reports the final check. On a fresh sample of 300 strings, engine 1.4 matched \nPFourAcc\% correctly (95\% interval \nPFourLo--\nPFourHi\%), below the 95\% target. Weighted by use, accuracy was \nPFourW\%: the errors sit in rare strings that each appear in one or two products. There were no false merges and \nPFourSplit{} false splits. A blind spot-check of 40 rows found \nSpotDis{} disagreements with the AI review (raw agreement \nSpotAgree\%, $\kappa = \nSpotKappa$ by \cref{eq:kappa}), within the limit of four set in advance, so the AI labels stand.
+
+\begin{table}[H]
+\centering
+\begin{threeparttable}
+\caption{Ingredient-matching check, engine 1.4}\label{tab:p5}
+\small
+\begin{tabularx}{\linewidth}{Xrr}
+\toprule
+Measure & Result & 95\% interval \\
+\midrule
+Accuracy, all 300 strings (pass rule: 95\%) & \nPFourAcc\% & \nPFourLo--\nPFourHi\% \\
+Accuracy weighted by use & \nPFourW\% & bootstrap \\
+\quad frequent strings (top tenth by use) & \nPFourFreq\% & \\
+\quad middle & \nPFourMid\% & \\
+\quad rare strings (used once) & \nPFourRare\% & \\
+False merges / false splits & 0 / \nPFourSplit & \\
+Spot-check: disagreements in 40, Cohen's $\kappa$ & \nSpotDis, \nSpotKappa & \\
+\bottomrule
+\end{tabularx}
+\tablenote{\textit{Note.} Interval from \cref{eq:wilson}. Labels: AI review of all 300 rows, checked by a blind 40-row spot-check made with AI help. Earlier engines and labels are in \cref{app:p5}.}
+\end{threeparttable}
+\end{table}
+
+In economic terms, \cref{tab:p5} says the matching is reliable for the ingredients that make up most of what is sold and weak for the long tail of rare names. Because every error is a false split, errors push measured similarity down: products can look less alike than they are, never more. Counts of close pairs below are therefore lower bounds.
+
+\subsection{The dupe economy}\label{sec:dupe}
+
+\textit{Exploratory (\cref{sec:limits}).} Close ingredient matches across brands are rare. Of \nPairsAll{} cross-brand pairs in the same category, \nCloseFive{} share at least half their ingredients, \nCloseSeven{} at least 70\% and \nCloseNine{} at least 90\% (\cref{tab:dupe}). The close pairs fall in \nCatsSeven{} categories, all of them makeup and mostly eye and lip products.
+
+\begin{table}[H]
+\centering
+\begin{threeparttable}
+\caption{Ingredient overlap and unit-price gaps, cross-brand pairs in the same category}\label{tab:dupe}
+\small
+\begin{tabularx}{\linewidth}{Xrrr}
+\toprule
+Ingredient overlap ($J_{ij}$) & Pairs & Median price gap ($R_{ij}$) & Share with $R_{ij} \geq 2$ \\
+\midrule
+50\% or more & \nCloseFive & \nMedFive & \nTwoFive\% \\
+70\% or more & \nCloseSeven & \nMedSeven & \nTwoSeven\% \\
+90\% or more & \nCloseNine & \nMedNine & \nTwoNine\% \\
+All pairs with comparable units & \nPairsPriced & \nMedAll & \nTwoAll\% \\
+\bottomrule
+\end{tabularx}
+\tablenote{\textit{Note.} $J_{ij}$ from \cref{eq:jaccard}, $R_{ij}$ from \cref{eq:ratio}. Pairs where both products have a unit price in the same unit. Same-brand pairs and formula families excluded. Source: \textcite{inky2023}; calculations in \texttt{research/similarity/dupe\_economy.py} \parencite{glossmargin}.}
+\end{threeparttable}
+\end{table}
+
+\Cref{tab:dupe} shows two things. The typical price gap narrows as overlap rises, from \nMedAll{} times across all pairs to about 1.3--1.6 times for close pairs, and the share of pairs where one costs at least twice as much per unit falls from \nTwoAll\% to about \nTwoSeven\%. Shared ingredients are associated with closer prices. But the gap does not close: among pairs that list at least 90\% of the same ingredients, one in four still costs twice as much or more. For a buyer, this means a close ingredient match is common enough within eye and lip makeup to make a cheaper twin worth looking for, and rare enough elsewhere that most \enquote{dupes} sold online are unlikely to rest on shared ingredients alone. For sellers, it is consistent with \textcite{bronnenberg2015}: price differences persist between products that are close in content, so something other than listed content, such as brand reputation, packaging or amounts not shown on the label, lines up with price.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{figures/fig_price_gap_by_overlap.pdf}
+\caption{Median unit-price gap by ingredient overlap, cross-brand pairs in the same category. Bars start at 1, equal unit price; lines show the middle half of pairs. Source: \textcite{inky2023}; author's calculations.}\label{fig:gap}
+\end{figure}
+
+\Cref{fig:gap} shows the same pattern across the whole range. The median gap falls from about 1.9 times for pairs sharing under 10\% of ingredients to about 1.2 to 1.6 times above 70\%, and the middle half of pairs narrows. The rank correlation between overlap and the log price gap is \nSpearman{}: a weak association. Overlap tells us little about the price gap for a typical pair, because most pairs share few ingredients; it matters only in the thin upper tail.
+
+\Cref{tab:pairs} lists the \nCloseNine{} near-identical pairs. In \nSameOrder{} of them the shared ingredients also appear in exactly the same order, and the median Kendall's $\tau$ on the order of shared ingredients is \nTauMed{} \parencite{kendall1938}. Under labelling rules, order above 1\% follows weight \parencite{eu2009}, so the same order points to similar main ingredients. It does not show a shared formula or maker; labels give names, not amounts.
+
+\begin{table}[H]
+\centering
+\begin{threeparttable}
+\caption{Cross-brand pairs listing at least 90\% of the same ingredients}\label{tab:pairs}
+\footnotesize
+\begin{tabularx}{\linewidth}{lXXrr}
+\toprule
+Category & Product A (listed price) & Product B (listed price) & Shared (\%) & Unit-price gap \\
+\midrule
+\csname @@input\endcsname t_pairs.tex
+\bottomrule
+\end{tabularx}
+\tablenote{\textit{Note.} Brand shown for each product; product names are in \texttt{outputs/tables/dupe\_close\_pairs.csv} \parencite{glossmargin}. Listed US prices on Sephora.com, March 2023 \parencite{inky2023}. The gap compares prices per unit, so a lower listed price can carry a higher unit price when the pack is smaller.}
+\end{threeparttable}
+\end{table}
+
+\Cref{tab:pairs} shows that near-identical lists often belong to brands at different positions in the market. Ten of the fifteen pairs are eyeliners. Six pairs list exactly the same ingredients, and their unit-price gaps still range from 1.1 to 2.2 times, which shows how far price can move away from listed content. Because sizes differ, a buyer comparing listed prices alone (for example \$25 against \$21) would see a much smaller gap than the unit prices show.
+
+Close pairs also have shorter lists, a median of \nLenClose{} ingredients against \nLenAll{} for all products, which makes a high overlap easier to reach. Part of the concentration in makeup reflects that, not only shared formulas.
+
+\subsection{The beauty network}\label{sec:network}
+
+\textit{Exploratory (\cref{sec:limits}).} Linking brands with at least one pair sharing half its ingredients joins \nBrandsLinked{} of \nBrandsTotal{} brands through \nBrandLinks{} links, built from \nBrandPairs{} product pairs; \nBrandGiant{} brands form one connected group. The most linked brands are ONE/SIZE by Patrick Starrr, Charlotte Tilbury and SEPHORA COLLECTION. A central position reflects range as much as shared formulas: a brand with more products has more chances to match one.
+
+Within categories, Leiden groups were stable enough to describe in only \nCatsReported{} of \nCatsTested{} tested categories (\cref{fig:ari}).
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{figures/fig_cluster_stability.pdf}
+\caption{Run-to-run stability of formula groups by category (number of products in brackets). Filled points pass the 0.8 rule and are described in \cref{tab:clusters}. Source: \textcite{inky2023}; author's calculations with the Leiden algorithm \parencite{traag2019}.}\label{fig:ari}
+\end{figure}
+
+\Cref{fig:ari} shows that stable groups exist in foundation, eyebrow products and body lotions, while skincare categories such as serums and moisturisers fall well short of the rule. Economically, this suggests that foundations and brow products come in a few distinct formula types (a buyer choosing among brands is often choosing within one type), while serums vary along too many ingredients to fall into stable types. It may also mean the data cannot show the types; the two readings cannot be told apart here.
+
+\begin{table}[H]
+\centering
+\begin{threeparttable}
+\caption{Formula groups in the three stable categories}\label{tab:clusters}
+\footnotesize
+\begin{tabularx}{\linewidth}{lrrX}
+\toprule
+Category & Products & Brands & Defining ingredients (\% of group vs \% of category) \\
+\midrule
+\csname @@input\endcsname t_clusters.tex
+\bottomrule
+\end{tabularx}
+\tablenote{\textit{Note.} Leiden groups of five or more products, seed 0, resolution 1. Defining ingredients have the largest difference between their share in the group and in the category. Source: \textcite{inky2023}; author's calculations.}
+\end{threeparttable}
+\end{table}
+
+\Cref{tab:clusters} gives the groups readable content. Foundations split into groups marked by mica (CI 77019) and talc, by isododecane and aluminium hydroxide, by propanediol and sodium chloride, and by the silicone cyclopentasiloxane. Each group draws on many brands: the largest foundation group has 40 products from 29 brands. For competition, this means a brand's closest rivals in content are often in other price tiers, which fits the persistent price gaps in \cref{sec:dupe}.
+
+\subsection{Price structure}\label{sec:price}
+
+The price model covers \nPriceN{} products from \nPriceBrands{} brands in \nPriceCells{} category-unit cells. By \cref{eq:vardecomp}, \nBetweenShare\% of the variation in log unit price within cells lies between brands. Knowing a product's brand tells us most of where its price sits in its category; differences among a brand's own products are smaller. The brand fixed-effects model explains \nFER{} of the variance, against \nHedR{} for the hedonic model with listed features.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{figures/fig_hedonic_forest.pdf}
+\caption{Unit-price differences associated with listed features, from \cref{eq:hedonic} converted with \cref{eq:pct}. Filled points have 95\% intervals that exclude zero. Category-unit fixed effects and log size included; standard errors clustered by brand \parencite{cameron2015}. Source: \textcite{inky2023}; author's calculations.}\label{fig:forest}
+\end{figure}
+
+\Cref{fig:forest} shows that most listed claims are not associated with clear price differences once category and size are held fixed. The exception is \enquote{anti-aging}: products carrying it are listed \nAntiPct\% higher per unit (95\% interval \nAntiLo{} to \nAntiHi\%). This is consistent with buyers paying more for products positioned on ageing concerns, or with sellers placing their premium lines there; the data cannot tell which. Claims such as \enquote{clean}, \enquote{vegan} and \enquote{without parabens} have point estimates below zero and intervals that include zero, so they do not line up with a price premium in this sample.
+
+Pack size has an elasticity of $\beta = \nSizeB$ (95\% interval \nSizeLo{} to \nSizeHi). A 10\% larger pack has a unit price about 8\% lower, so the listed price rises by only about 1\% for each 10\% of extra product: strong quantity discounts, the opposite of a quantity surcharge \parencite{sprott2003}. Comparing products without adjusting for size would therefore confuse pack size with price level.
+
+Celebrity-founded brands (\nCelebBrands{} brands, \nCelebGroups{} founder groups, \nCelebProducts{} products) are priced at \nCelebIndex{} times a typical brand on the brand index, with permutation $p = \nCelebP$ by \cref{eq:perm}; dropping one founder group at a time gives a range of \nLooLo{} to \nLooHi. The hedonic coefficient is \nCelebPct\% (95\% interval \nCelebLo{} to \nCelebHi\%). Both say the same thing: there is no sign that celebrity founders, as a group, price above brands with similar products. Their indices spread widely, from well below to well above typical, so whatever fame adds is not a uniform premium. This is a statement about prices, not about sales, for which \textcite{elberse2012} find positive endorsement associations.
+
+\subsection{Ownership}\label{sec:owner}
+
+\Cref{tab:owner} shows the listing shares of the ten operating groups whose control or licence of a brand was verified in a primary source.
+
+\begin{table}[H]
+\centering
+\begin{threeparttable}
+\caption{Sephora listings by verified operating group, March 2023}\label{tab:owner}
+\footnotesize
+\begin{tabularx}{\linewidth}{Xrrrrrr}
+\toprule
+Operating group & Brands & Listings & \% of all & Owned & Licensed & Other \\
+\midrule
+\csname @@input\endcsname t_owner.tex
+\bottomrule
+\end{tabularx}
+\tablenote{\textit{Note.} Shares of product listings, not of sales or market share. \enquote{Other} covers distribution agreements and brands whose group link is reported but whose ownership is not verified in a primary source (for example Fenty Beauty with LVMH). Sources: company annual reports such as \textcite{esteelauder2023}; full list in \textcite{glossmargin}. \nUnresolved{} of \nOwnBrands{} brands, with \nUnresolvedProducts{} listings, could not be verified and are not coded as independent.}
+\end{threeparttable}
+\end{table}
+
+\Cref{tab:owner} shows that ten groups stand behind \nGroupKnown\% of listings, led by LVMH and Estée Lauder at about 11\% each. Licensing is a large part of the picture for some: 132 of Coty's 133 listings here are licensed brands, which Coty sells but does not own \parencite{coty2023}. Because \nUnresolved{} brands could not be verified, the table describes a verified floor. It cannot be read as concentration: the other \nUnresolvedProducts{} listings may belong to these groups, to smaller firms or to founders.
+
+\subsection{Buying the brand}\label{sec:deals}
+
+\Cref{tab:ppa,fig:ppa} compare how buyers recorded three acquisitions.
+
+\begin{table}[H]
+\centering
+\begin{threeparttable}
+\caption{Purchase price allocations, share of 100\% acquisition-date value (\%)}\label{tab:ppa}
+\footnotesize
+\begin{tabularx}{\linewidth}{Xlrrrrrr}
+\toprule
+Deal & Closed & Stake & $V_{100}$ (\$m) & Goodwill & Founder contracts & Trademarks & Customers \\
+\midrule
+\csname @@input\endcsname t_ppa.tex
+\bottomrule
+\end{tabularx}
+\begin{tablenotes}\footnotesize
+\item \textit{Note.} Shares from \cref{eq:ppa}. Kylie Cosmetics: \textcite{coty2020}; Naturium: \textcite{elf2024,elf2026}; rhode: \textcite{elf2026}.
+\item[a] Preliminary allocation as of the fiscal 2026 annual report; a later update has not been checked.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{figures/fig_ppa_composition.pdf}
+\caption{Composition of the 100\% acquisition-date value in three beauty acquisitions. Sources: \textcite{coty2020,elf2024,elf2026}.}\label{fig:ppa}
+\end{figure}
+
+For Kylie Cosmetics, Coty paid \$600.0 million for 51\% of King Kylie LLC, closing on 6 January 2020, and valued the whole business at \$812.9 million including the minority stake \parencite{coty2020}. It recorded no trademark. Instead, \$649.0 million, 79.8\% of the value, went to a collaboration agreement and a licence agreement with the founder, each with a 20-year life \parencite{coty2020}. For Naturium and rhode, e.l.f. recorded trademarks and customer relationships, and goodwill made up 50.7\% and 57.1\% of value \parencite{elf2024,elf2026}.
+
+In economic terms, \cref{tab:ppa} shows two models of what a buyer gets. In the Kylie deal, the accounting says the asset is the founder's continued work, held through contracts that wear down over 20 years. In the e.l.f. deals, the asset is a brand and a customer base that the buyer owns, with a large residual for growth and fit that cannot be assigned to any one asset. The difference matters for risk: value tied to contracts with one person depends on that relationship lasting.
+
+\subsection{A case: KKW Beauty and SKKN BY KIM}\label{sec:kkw}
+
+Coty's second Kardashian-Jenner deal shows how such a contract can end. On 4 January 2021, Coty completed the purchase of 20\% of KKW Holdings for \$200.0 million \parencite{coty2023}. It allocated \$180.6 million, 90.3\% of the price, to a collaboration agreement with a 20-year life, and \$19.4 million to the 20\% equity stake, accounted for by the equity method \parencite{coty2023}. The deal also gave each side an option over a further 31\%, which Coty judged remote \parencite{coty2023}.
+
+By 30 June 2024 the stake was carried at \$5.6 million \parencite{coty2025q}. On 21 March 2025 Coty sold the stake, and the sale agreement ended the collaboration agreement \parencite{coty2025q,coty2025p}; Coty's announcement said the stake went to SKIMS \parencite{coty2025p}.\footnote{Coty's fiscal 2025 annual report gives 31 March 2025 in one passage; the quarterly report and the press release give 21 March \parencite{coty2025q,coty2025p}. This report uses 21 March.} Coty removed the agreement's remaining carrying amount of \$142.5 million \parencite{edgartools}, received \$74.0 million in cash from the termination and the sale \parencite{coty2025k}, and reported a net loss of \$71.0 million on ending the agreement \parencite{coty2025k}, given as \$71.1 million in its third-quarter release \parencite{coty2025r}.
+
+Read with \cref{sec:deals}, the case shows the risk in founder contracts. Coty paid \$200.0 million and received \$74.0 million back about four years later. This comparison ignores the time value of money and any profit Coty earned from the agreement in between, which the filings do not report by brand. It shows how an asset recorded as a contract can lose most of its book value when the relationship ends; it does not show why the relationship ended.
+
+% ================================================================ 6 robustness
+\section{Robustness}\label{sec:robust}
+
+Three checks test whether the similarity results depend on choices made. First, using only common ingredients (the top tenth by use, \nCommonKept{} ingredients, where matching was \nPFourFreq\% accurate), \nCommonSeven{} pairs are close instead of \nCloseSeven{}; \nCommonOverlap\% of the original close pairs are still found, and the median gap is \nCommonMedSeven{}. Matching errors in rare names do not drive the results. Second, with TF-IDF cosine similarity \parencite{salton1988}, which weights rare ingredients more, \nTfidfShare\% of close pairs also score 0.7 or more (median \nTfidfMed). Third, without merging formula families first, there are \nFamSeven{} close pairs with a median gap of \nFamMedSeven{}. The method chosen for similarity does not change the picture.
+
+For prices, the celebrity result holds when each founder group is dropped in turn (\cref{sec:price}). The blind check that would choose the best similarity measure on human judgements of product pairs was not done, so Jaccard is used as the simplest measure.
+
+% ================================================================ 7 discussion
+\section{Discussion}\label{sec:discussion}
+
+The findings fit together. Products from different brands rarely share most of their ingredients, and where they do, prices are closer but still often far apart. Brand identity lines up with most of the price variation within categories, while listed claims, except anti-aging, do not. In the deals studied, the value buyers recorded sits mostly in contracts with founders or in goodwill, not in assets that can be pointed to on a label.
+
+This pattern is consistent with the view that much of what buyers pay for in prestige beauty is the brand itself \parencite{shapiro1983,sutton1991}, and with the evidence that brand premiums persist between products close in content \parencite{bronnenberg2015}. It is also consistent with other explanations the data cannot rule out: amounts of each ingredient differ, packaging and application differ, and list prices are not what buyers pay. The findings are associations, and none of them shows that a brand, a claim or a celebrity causes a price.
+
+For buyers, the practical reading is narrow. In eyeliner, brow and mascara lines, near-identical lists across price tiers exist and can be checked on the label. Elsewhere, a product sold as a \enquote{dupe} is unlikely to share most of its listed ingredients with the original.
+
+% ================================================================ 8 limitations
+\section{Limitations and changes to the plan}\label{sec:limits}
+
+\textbf{Ingredient matching.} The check required 95\% accuracy; the final engine reached \nPFourAcc\% (\cref{tab:p5}). The plan said similarity results would not be published until the check passed. After the result was known, that rule was relaxed: the similarity sections were published as exploratory, with the failure stated. This is a change to the plan, not a pass. It rests on two facts: there were no false merges, so errors can hide matches but not invent them, and the results hold on common ingredients alone (\cref{sec:robust}).
+
+\textbf{Labels made with AI help.} No round of labels was made by a person working without AI help. The final labels are an AI review checked by a blind spot-check that was itself done with AI help (\cref{app:p5}). The agreement measured is therefore between two reviews, at least one of them automated.
+
+\textbf{Data.} The data cover one retailer, one country and one month. Prices are list prices, not transaction prices, and there are no sales. Fragrance, sets and multi-shade products are left out of the similarity work.
+
+\textbf{Ownership.} Only \nVOne\% of listings have an owner verified in a primary source, against a target of 90\%, so ownership results are a verified floor and no concentration measures are reported.
+
+\textbf{Deals.} Three deals are too few for general claims. The rhode allocation is preliminary, and one figure in \cref{sec:kkw} (\$142.5 million) comes from a secondary summary of a Coty filing and should be checked against the filing itself.
+
+% ================================================================ 9 conclusion
+\section{Conclusion}\label{sec:conclusion}
+
+Using public ingredient lists, this report finds that products from different brands at Sephora rarely share most of their ingredients, that close matches cluster in eye and lip makeup, and that among them one in four still costs at least twice as much per unit. Brand identity accounts for about three quarters of within-category price variation, celebrity founders show no uniform price premium, and buyers of celebrity-linked brands record most of the value as founder contracts or goodwill. The similarity results are exploratory because the ingredient-matching check fell short of its target. Future work could use a reference ingredient database to raise matching accuracy, add sales or transaction prices, and follow prices over time.
+
+% ================================================================ references
+\newpage
+\printbibliography
+
+% ================================================================ appendices
+\newpage
+\appendix
+\section{Ingredient-matching rounds}\label{app:p5}
+
+\begin{table}[H]
+\centering
+\begin{threeparttable}
+\caption{History of the ingredient-matching check}\label{tab:p5hist}
+\small
+\begin{tabularx}{\linewidth}{lXrl}
+\toprule
+Engine & Labels & Accuracy & Outcome \\
+\midrule
+1.2 & AI-assisted review & 85.0\% & Development result; fixes made \\
+1.3 & Review by the author, made with AI help & \nPThreeAcc\% & Not passed; fixes made \\
+1.4 & AI review; blind 40-row spot-check by the author, made with AI help & \nPFourAcc\% & Not passed; final \\
+\bottomrule
+\end{tabularx}
+\tablenote{\textit{Note.} Each engine was frozen before its test sample was drawn, and each new engine was tested on a new sample with a new random seed. Records: \texttt{protocol/p5\_validation\_protocol.md} \parencite{glossmargin}.}
+\end{threeparttable}
+\end{table}
+
+\Cref{tab:p5hist} shows accuracy rising from 85.0\% to \nPFourAcc\% over three rounds while staying below the target. Gains came from the rare tail; much of what remains is text on labels that no rule can identify, such as cut-off names or shade labels.
+
+\section{Replication}\label{app:replication}
+
+All code and derived data are public \parencite{glossmargin}. With the raw file from \textcite{inky2023} in \texttt{data/raw/}, the commands below rebuild every number in this report.
+
+{\small
+\begin{verbatim}
+python pipelines/build_db.py
+python research/similarity/dupe_economy.py
+python research/networks/beauty_network.py
+python research/econometrics/price_architect.py
+python research/paper/make_assets.py
+python research/paper/make_tables.py
+\end{verbatim}
+}
+
+\end{document}

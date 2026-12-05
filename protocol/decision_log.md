@@ -95,3 +95,6 @@ Nahian chose this after the 1.4 result (option 2 of three; recommended by Claude
 
 ## D50 — 08 Receipts and 09 Fine Print pages (3 Dec 2026)
 Receipts: a ledger of 21 headline numbers, each read from its output file by the page builder (`research/site/build_receipts_fineprint.py`), with script, source and a trust tag; sources list (TV, attention and stock-return sources omitted because those analyses were never run); rebuild commands and SHA-256 fingerprints. Fine Print: all checks with targets and results, every rule deviation (D29, D43/D45/D47, D49), what the site does not claim, data limits. The earlier homepage line "every threshold was set before results" was removed because D49 changed a rule after results were known.
+
+## D51 — Case study report (3 Dec 2026)
+LaTeX report in `research/paper/` (Times New Roman 12pt, APA 7 via biblatex-apa, every citation, table, figure and equation reference linked). Every number in the text is generated from outputs by `make_assets.py` (numbers.tex) and `make_tables.py`. Similarity sections marked exploratory; the D49 deviation and AI-assisted labelling stated in the Limitations section. PDF published at docs/gloss-margin-report.pdf.

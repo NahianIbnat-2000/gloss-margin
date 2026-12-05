@@ -1,0 +1,34 @@
+\babel@toc {english}{}\relax 
+\contentsline {section}{\numberline {1}Introduction}{3}{section.1}%
+\contentsline {section}{\numberline {2}Literature review}{3}{section.2}%
+\contentsline {subsection}{\numberline {2.1}Product differentiation, hedonic prices and the brand premium}{3}{subsection.2.1}%
+\contentsline {subsection}{\numberline {2.2}Copycats and dupes}{4}{subsection.2.2}%
+\contentsline {subsection}{\numberline {2.3}Measuring product similarity from text and labels}{4}{subsection.2.3}%
+\contentsline {subsection}{\numberline {2.4}Unit prices and pack size}{5}{subsection.2.4}%
+\contentsline {subsection}{\numberline {2.5}Celebrity brands}{5}{subsection.2.5}%
+\contentsline {subsection}{\numberline {2.6}Intangible assets and deal accounting}{5}{subsection.2.6}%
+\contentsline {subsection}{\numberline {2.7}Networks and communities}{5}{subsection.2.7}%
+\contentsline {subsection}{\numberline {2.8}Gap}{6}{subsection.2.8}%
+\contentsline {section}{\numberline {3}Data}{6}{section.3}%
+\contentsline {subsection}{\numberline {3.1}Sources}{6}{subsection.3.1}%
+\contentsline {subsection}{\numberline {3.2}Samples}{6}{subsection.3.2}%
+\contentsline {section}{\numberline {4}Methods}{7}{section.4}%
+\contentsline {subsection}{\numberline {4.1}Matching ingredient names}{7}{subsection.4.1}%
+\contentsline {subsection}{\numberline {4.2}Ingredient similarity and price gaps}{8}{subsection.4.2}%
+\contentsline {subsection}{\numberline {4.3}Price structure}{8}{subsection.4.3}%
+\contentsline {subsection}{\numberline {4.4}Networks}{9}{subsection.4.4}%
+\contentsline {subsection}{\numberline {4.5}Deal accounting}{9}{subsection.4.5}%
+\contentsline {section}{\numberline {5}Results}{10}{section.5}%
+\contentsline {subsection}{\numberline {5.1}Ingredient matching}{10}{subsection.5.1}%
+\contentsline {subsection}{\numberline {5.2}The dupe economy}{10}{subsection.5.2}%
+\contentsline {subsection}{\numberline {5.3}The beauty network}{13}{subsection.5.3}%
+\contentsline {subsection}{\numberline {5.4}Price structure}{15}{subsection.5.4}%
+\contentsline {subsection}{\numberline {5.5}Ownership}{16}{subsection.5.5}%
+\contentsline {subsection}{\numberline {5.6}Buying the brand}{16}{subsection.5.6}%
+\contentsline {subsection}{\numberline {5.7}A case: KKW Beauty and SKKN BY KIM}{18}{subsection.5.7}%
+\contentsline {section}{\numberline {6}Robustness}{18}{section.6}%
+\contentsline {section}{\numberline {7}Discussion}{18}{section.7}%
+\contentsline {section}{\numberline {8}Limitations and changes to the plan}{19}{section.8}%
+\contentsline {section}{\numberline {9}Conclusion}{19}{section.9}%
+\contentsline {section}{\numberline {A}Ingredient-matching rounds}{25}{appendix.A}%
+\contentsline {section}{\numberline {B}Replication}{25}{appendix.B}%

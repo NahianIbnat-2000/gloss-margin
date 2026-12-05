@@ -1,0 +1,3269 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{apa/apasortcite//global/global/global}
+    \entry{bronnenberg2015}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=1a0a16d841db893b94c8027f65e26b22}{%
+           family={Bronnenberg},
+           familyi={B\bibinitperiod},
+           given={Bart\bibnamedelima J.},
+           giveni={B\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+        {{hash=e6df3e1bdc4bf5bcb7a005f3a7f8b607}{%
+           family={Dubé},
+           familyi={D\bibinitperiod},
+           given={Jean-Pierre},
+           giveni={J\bibinithyphendelim P\bibinitperiod}}}%
+        {{hash=7f632dc67b8bd2566eae625ec44fafd0}{%
+           family={Gentzkow},
+           familyi={G\bibinitperiod},
+           given={Matthew},
+           giveni={M\bibinitperiod}}}%
+        {{hash=9c79dd8f85eed6a02cd9ccbc44c47c51}{%
+           family={Shapiro},
+           familyi={S\bibinitperiod},
+           given={Jesse\bibnamedelima M.},
+           giveni={J\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+      }
+      \strng{namehash}{15709f8c62c660615687a9bb74eb2d5d}
+      \strng{fullhash}{bbf793b9844d9538535e3e80917a67c2}
+      \strng{fullhashraw}{bbf793b9844d9538535e3e80917a67c2}
+      \strng{bibnamehash}{bbf793b9844d9538535e3e80917a67c2}
+      \strng{authorbibnamehash}{bbf793b9844d9538535e3e80917a67c2}
+      \strng{authornamehash}{15709f8c62c660615687a9bb74eb2d5d}
+      \strng{authorfullhash}{bbf793b9844d9538535e3e80917a67c2}
+      \strng{authorfullhashraw}{bbf793b9844d9538535e3e80917a67c2}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{The Quarterly Journal of Economics}
+      \field{number}{4}
+      \field{title}{Do pharmacists buy {Bayer}? {Informed} shoppers and the brand premium}
+      \field{volume}{130}
+      \field{year}{2015}
+      \field{dateera}{ce}
+      \field{pages}{1669\bibrangedash 1726}
+      \range{pages}{58}
+      \verb{doi}
+      \verb 10.1093/qje/qjv024
+      \endverb
+    \endentry
+    \entry{cameron2015}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=dab37900e0b3d1bbd6b945d99fef4b06}{%
+           family={Cameron},
+           familyi={C\bibinitperiod},
+           given={A.\bibnamedelimi Colin},
+           giveni={A\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
+        {{hash=666ff5de6a44e31611322ad1b6ddf9d3}{%
+           family={Miller},
+           familyi={M\bibinitperiod},
+           given={Douglas\bibnamedelima L.},
+           giveni={D\bibinitperiod\bibinitdelim L\bibinitperiod}}}%
+      }
+      \strng{namehash}{4812b38c4bb59442f6ac89330a8f3370}
+      \strng{fullhash}{4812b38c4bb59442f6ac89330a8f3370}
+      \strng{fullhashraw}{4812b38c4bb59442f6ac89330a8f3370}
+      \strng{bibnamehash}{4812b38c4bb59442f6ac89330a8f3370}
+      \strng{authorbibnamehash}{4812b38c4bb59442f6ac89330a8f3370}
+      \strng{authornamehash}{4812b38c4bb59442f6ac89330a8f3370}
+      \strng{authorfullhash}{4812b38c4bb59442f6ac89330a8f3370}
+      \strng{authorfullhashraw}{4812b38c4bb59442f6ac89330a8f3370}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Human Resources}
+      \field{number}{2}
+      \field{title}{A practitioner's guide to cluster-robust inference}
+      \field{volume}{50}
+      \field{year}{2015}
+      \field{dateera}{ce}
+      \field{pages}{317\bibrangedash 372}
+      \range{pages}{56}
+      \verb{doi}
+      \verb 10.3368/jhr.50.2.317
+      \endverb
+    \endentry
+    \entry{cohen1960}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=eaad07ee1c6ef93a9308150f12c3c2eb}{%
+           family={Cohen},
+           familyi={C\bibinitperiod},
+           given={Jacob},
+           giveni={J\bibinitperiod}}}%
+      }
+      \strng{namehash}{eaad07ee1c6ef93a9308150f12c3c2eb}
+      \strng{fullhash}{eaad07ee1c6ef93a9308150f12c3c2eb}
+      \strng{fullhashraw}{eaad07ee1c6ef93a9308150f12c3c2eb}
+      \strng{bibnamehash}{eaad07ee1c6ef93a9308150f12c3c2eb}
+      \strng{authorbibnamehash}{eaad07ee1c6ef93a9308150f12c3c2eb}
+      \strng{authornamehash}{eaad07ee1c6ef93a9308150f12c3c2eb}
+      \strng{authorfullhash}{eaad07ee1c6ef93a9308150f12c3c2eb}
+      \strng{authorfullhashraw}{eaad07ee1c6ef93a9308150f12c3c2eb}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Educational and Psychological Measurement}
+      \field{number}{1}
+      \field{title}{A coefficient of agreement for nominal scales}
+      \field{volume}{20}
+      \field{year}{1960}
+      \field{dateera}{ce}
+      \field{pages}{37\bibrangedash 46}
+      \range{pages}{10}
+      \verb{doi}
+      \verb 10.1177/001316446002000104
+      \endverb
+    \endentry
+    \entry{corrado2009}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=9f0b91e94133636949a9f98622de0fbf}{%
+           family={Corrado},
+           familyi={C\bibinitperiod},
+           given={Carol},
+           giveni={C\bibinitperiod}}}%
+        {{hash=6c12050b89b6beb9c654d3c52ea8fff6}{%
+           family={Hulten},
+           familyi={H\bibinitperiod},
+           given={Charles},
+           giveni={C\bibinitperiod}}}%
+        {{hash=e7c5d0a53ff5b3ef31e5f58e6054750e}{%
+           family={Sichel},
+           familyi={S\bibinitperiod},
+           given={Daniel},
+           giveni={D\bibinitperiod}}}%
+      }
+      \strng{namehash}{bba10909146ed42ded3e30095adb8626}
+      \strng{fullhash}{87e2c6e0b0db2cea1915dc85fc843832}
+      \strng{fullhashraw}{87e2c6e0b0db2cea1915dc85fc843832}
+      \strng{bibnamehash}{87e2c6e0b0db2cea1915dc85fc843832}
+      \strng{authorbibnamehash}{87e2c6e0b0db2cea1915dc85fc843832}
+      \strng{authornamehash}{bba10909146ed42ded3e30095adb8626}
+      \strng{authorfullhash}{87e2c6e0b0db2cea1915dc85fc843832}
+      \strng{authorfullhashraw}{87e2c6e0b0db2cea1915dc85fc843832}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Review of Income and Wealth}
+      \field{number}{3}
+      \field{title}{Intangible capital and {U.S.} economic growth}
+      \field{volume}{55}
+      \field{year}{2009}
+      \field{dateera}{ce}
+      \field{pages}{661\bibrangedash 685}
+      \range{pages}{25}
+      \verb{doi}
+      \verb 10.1111/j.1475-4991.2009.00343.x
+      \endverb
+    \endentry
+    \entry{coty2020}{report}{}{}
+      \name{author}{1}{}{%
+        {{hash=b170c51017f673d45c4fd971176eeff5}{%
+           family={{Coty Inc.}},
+           familyi={C\bibinitperiod}}}%
+      }
+      \list{institution}{2}{%
+        {U.S. Securities}%
+        {Exchange Commission}%
+      }
+      \strng{namehash}{b170c51017f673d45c4fd971176eeff5}
+      \strng{fullhash}{b170c51017f673d45c4fd971176eeff5}
+      \strng{fullhashraw}{b170c51017f673d45c4fd971176eeff5}
+      \strng{bibnamehash}{b170c51017f673d45c4fd971176eeff5}
+      \strng{authorbibnamehash}{b170c51017f673d45c4fd971176eeff5}
+      \strng{authornamehash}{b170c51017f673d45c4fd971176eeff5}
+      \strng{authorfullhash}{b170c51017f673d45c4fd971176eeff5}
+      \strng{authorfullhashraw}{b170c51017f673d45c4fd971176eeff5}
+      \field{extraname}{1}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Form 10-{K} for the fiscal year ended {June} 30, 2020}
+      \field{year}{2020}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://www.sec.gov/Archives/edgar/data/1024305/000102430520000084/coty-20200630.htm
+      \endverb
+      \verb{url}
+      \verb https://www.sec.gov/Archives/edgar/data/1024305/000102430520000084/coty-20200630.htm
+      \endverb
+    \endentry
+    \entry{coty2022}{report}{}{}
+      \name{author}{1}{}{%
+        {{hash=b170c51017f673d45c4fd971176eeff5}{%
+           family={{Coty Inc.}},
+           familyi={C\bibinitperiod}}}%
+      }
+      \list{institution}{2}{%
+        {U.S. Securities}%
+        {Exchange Commission}%
+      }
+      \strng{namehash}{b170c51017f673d45c4fd971176eeff5}
+      \strng{fullhash}{b170c51017f673d45c4fd971176eeff5}
+      \strng{fullhashraw}{b170c51017f673d45c4fd971176eeff5}
+      \strng{bibnamehash}{b170c51017f673d45c4fd971176eeff5}
+      \strng{authorbibnamehash}{b170c51017f673d45c4fd971176eeff5}
+      \strng{authornamehash}{b170c51017f673d45c4fd971176eeff5}
+      \strng{authorfullhash}{b170c51017f673d45c4fd971176eeff5}
+      \strng{authorfullhashraw}{b170c51017f673d45c4fd971176eeff5}
+      \field{extraname}{2}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Form 10-{K} for the fiscal year ended {June} 30, 2022}
+      \field{year}{2022}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://www.sec.gov/Archives/edgar/data/1024305/000102430522000053/coty-20220630.htm
+      \endverb
+      \verb{url}
+      \verb https://www.sec.gov/Archives/edgar/data/1024305/000102430522000053/coty-20220630.htm
+      \endverb
+    \endentry
+    \entry{coty2023}{report}{}{}
+      \name{author}{1}{}{%
+        {{hash=b170c51017f673d45c4fd971176eeff5}{%
+           family={{Coty Inc.}},
+           familyi={C\bibinitperiod}}}%
+      }
+      \list{institution}{2}{%
+        {U.S. Securities}%
+        {Exchange Commission}%
+      }
+      \strng{namehash}{b170c51017f673d45c4fd971176eeff5}
+      \strng{fullhash}{b170c51017f673d45c4fd971176eeff5}
+      \strng{fullhashraw}{b170c51017f673d45c4fd971176eeff5}
+      \strng{bibnamehash}{b170c51017f673d45c4fd971176eeff5}
+      \strng{authorbibnamehash}{b170c51017f673d45c4fd971176eeff5}
+      \strng{authornamehash}{b170c51017f673d45c4fd971176eeff5}
+      \strng{authorfullhash}{b170c51017f673d45c4fd971176eeff5}
+      \strng{authorfullhashraw}{b170c51017f673d45c4fd971176eeff5}
+      \field{extraname}{3}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Form 10-{K} for the fiscal year ended {June} 30, 2023}
+      \field{year}{2023}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://www.sec.gov/Archives/edgar/data/1024305/000102430523000060/coty-20230630.htm
+      \endverb
+      \verb{url}
+      \verb https://www.sec.gov/Archives/edgar/data/1024305/000102430523000060/coty-20230630.htm
+      \endverb
+    \endentry
+    \entry{coty2025r}{report}{}{}
+      \name{author}{1}{}{%
+        {{hash=b170c51017f673d45c4fd971176eeff5}{%
+           family={{Coty Inc.}},
+           familyi={C\bibinitperiod}}}%
+      }
+      \list{institution}{2}{%
+        {U.S. Securities}%
+        {Exchange Commission}%
+      }
+      \strng{namehash}{b170c51017f673d45c4fd971176eeff5}
+      \strng{fullhash}{b170c51017f673d45c4fd971176eeff5}
+      \strng{fullhashraw}{b170c51017f673d45c4fd971176eeff5}
+      \strng{bibnamehash}{b170c51017f673d45c4fd971176eeff5}
+      \strng{authorbibnamehash}{b170c51017f673d45c4fd971176eeff5}
+      \strng{authornamehash}{b170c51017f673d45c4fd971176eeff5}
+      \strng{authorfullhash}{b170c51017f673d45c4fd971176eeff5}
+      \strng{authorfullhashraw}{b170c51017f673d45c4fd971176eeff5}
+      \field{extraname}{4}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradate}{1}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Coty reports {Q3} results and shares multi-pronged plan of attack to fuel momentum in {FY26} and beyond ({Exhibit} 99.1 to {Form} 8-{K})}
+      \field{year}{2025}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://www.sec.gov/Archives/edgar/data/1024305/000102430525000015/exhibit991-earningsrelease.htm
+      \endverb
+      \verb{url}
+      \verb https://www.sec.gov/Archives/edgar/data/1024305/000102430525000015/exhibit991-earningsrelease.htm
+      \endverb
+    \endentry
+    \entry{coty2025k}{report}{}{}
+      \name{author}{1}{}{%
+        {{hash=b170c51017f673d45c4fd971176eeff5}{%
+           family={{Coty Inc.}},
+           familyi={C\bibinitperiod}}}%
+      }
+      \list{institution}{2}{%
+        {U.S. Securities}%
+        {Exchange Commission}%
+      }
+      \strng{namehash}{b170c51017f673d45c4fd971176eeff5}
+      \strng{fullhash}{b170c51017f673d45c4fd971176eeff5}
+      \strng{fullhashraw}{b170c51017f673d45c4fd971176eeff5}
+      \strng{bibnamehash}{b170c51017f673d45c4fd971176eeff5}
+      \strng{authorbibnamehash}{b170c51017f673d45c4fd971176eeff5}
+      \strng{authornamehash}{b170c51017f673d45c4fd971176eeff5}
+      \strng{authorfullhash}{b170c51017f673d45c4fd971176eeff5}
+      \strng{authorfullhashraw}{b170c51017f673d45c4fd971176eeff5}
+      \field{extraname}{5}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradate}{2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Form 10-{K} for the fiscal year ended {June} 30, 2025}
+      \field{year}{2025}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://www.sec.gov/Archives/edgar/data/1024305/000102430525000030/coty-20250630.htm
+      \endverb
+      \verb{url}
+      \verb https://www.sec.gov/Archives/edgar/data/1024305/000102430525000030/coty-20250630.htm
+      \endverb
+    \endentry
+    \entry{coty2025q}{report}{}{}
+      \name{author}{1}{}{%
+        {{hash=b170c51017f673d45c4fd971176eeff5}{%
+           family={{Coty Inc.}},
+           familyi={C\bibinitperiod}}}%
+      }
+      \list{institution}{2}{%
+        {U.S. Securities}%
+        {Exchange Commission}%
+      }
+      \strng{namehash}{b170c51017f673d45c4fd971176eeff5}
+      \strng{fullhash}{b170c51017f673d45c4fd971176eeff5}
+      \strng{fullhashraw}{b170c51017f673d45c4fd971176eeff5}
+      \strng{bibnamehash}{b170c51017f673d45c4fd971176eeff5}
+      \strng{authorbibnamehash}{b170c51017f673d45c4fd971176eeff5}
+      \strng{authornamehash}{b170c51017f673d45c4fd971176eeff5}
+      \strng{authorfullhash}{b170c51017f673d45c4fd971176eeff5}
+      \strng{authorfullhashraw}{b170c51017f673d45c4fd971176eeff5}
+      \field{extraname}{6}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradate}{3}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Form 10-{Q} for the quarterly period ended {March} 31, 2025}
+      \field{year}{2025}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://www.sec.gov/Archives/edgar/data/1024305/000102430525000018/coty-20250331.htm
+      \endverb
+      \verb{url}
+      \verb https://www.sec.gov/Archives/edgar/data/1024305/000102430525000018/coty-20250331.htm
+      \endverb
+    \endentry
+    \entry{coty2025p}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=b170c51017f673d45c4fd971176eeff5}{%
+           family={{Coty Inc.}},
+           familyi={C\bibinitperiod}}}%
+      }
+      \strng{namehash}{b170c51017f673d45c4fd971176eeff5}
+      \strng{fullhash}{b170c51017f673d45c4fd971176eeff5}
+      \strng{fullhashraw}{b170c51017f673d45c4fd971176eeff5}
+      \strng{bibnamehash}{b170c51017f673d45c4fd971176eeff5}
+      \strng{authorbibnamehash}{b170c51017f673d45c4fd971176eeff5}
+      \strng{authornamehash}{b170c51017f673d45c4fd971176eeff5}
+      \strng{authorfullhash}{b170c51017f673d45c4fd971176eeff5}
+      \strng{authorfullhashraw}{b170c51017f673d45c4fd971176eeff5}
+      \field{extraname}{7}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradate}{4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{21}
+      \field{month}{3}
+      \field{title}{Coty divests stake in {SKKN BY KIM}}
+      \field{year}{2025}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://coty.com/news/coty-divests-stake-in-skkn-by-kim
+      \endverb
+      \verb{url}
+      \verb https://coty.com/news/coty-divests-stake-in-skkn-by-kim
+      \endverb
+    \endentry
+    \entry{csardi2006}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=3e4d92ed8fce24d205b7f4680b98f81c}{%
+           family={Csárdi},
+           familyi={C\bibinitperiod},
+           given={Gábor},
+           giveni={G\bibinitperiod}}}%
+        {{hash=83e5f0107d170f4cdc9184b9d2c4a52d}{%
+           family={Nepusz},
+           familyi={N\bibinitperiod},
+           given={Tamás},
+           giveni={T\bibinitperiod}}}%
+      }
+      \strng{namehash}{fc4f0b58bcaced4814f08c7000a61c45}
+      \strng{fullhash}{fc4f0b58bcaced4814f08c7000a61c45}
+      \strng{fullhashraw}{fc4f0b58bcaced4814f08c7000a61c45}
+      \strng{bibnamehash}{fc4f0b58bcaced4814f08c7000a61c45}
+      \strng{authorbibnamehash}{fc4f0b58bcaced4814f08c7000a61c45}
+      \strng{authornamehash}{fc4f0b58bcaced4814f08c7000a61c45}
+      \strng{authorfullhash}{fc4f0b58bcaced4814f08c7000a61c45}
+      \strng{authorfullhashraw}{fc4f0b58bcaced4814f08c7000a61c45}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{InterJournal}
+      \field{title}{The igraph software package for complex network research}
+      \field{volume}{Complex Systems}
+      \field{year}{2006}
+      \field{dateera}{ce}
+      \field{pages}{1695}
+      \range{pages}{1}
+      \verb{urlraw}
+      \verb https://igraph.org
+      \endverb
+      \verb{url}
+      \verb https://igraph.org
+      \endverb
+    \endentry
+    \entry{deloitte805}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=370c2482dacb3fffbd4043cfca5674fe}{%
+           family={{Deloitte}},
+           familyi={D\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {Deloitte Accounting Research Tool}%
+      }
+      \strng{namehash}{370c2482dacb3fffbd4043cfca5674fe}
+      \strng{fullhash}{370c2482dacb3fffbd4043cfca5674fe}
+      \strng{fullhashraw}{370c2482dacb3fffbd4043cfca5674fe}
+      \strng{bibnamehash}{370c2482dacb3fffbd4043cfca5674fe}
+      \strng{authorbibnamehash}{370c2482dacb3fffbd4043cfca5674fe}
+      \strng{authornamehash}{370c2482dacb3fffbd4043cfca5674fe}
+      \strng{authorfullhash}{370c2482dacb3fffbd4043cfca5674fe}
+      \strng{authorfullhashraw}{370c2482dacb3fffbd4043cfca5674fe}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{labeldatesource}{nodate}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Business combinations: Recognizing and measuring the identifiable assets acquired and liabilities assumed ({ASC} 805-20)}
+      \verb{urlraw}
+      \verb https://dart.deloitte.com/USDART/home/codification/broad-transactions/asc805-10/roadmap-business-combinations/chapter-4-recognizing-measuring-identifiable-assets/4-10-intangible-assets
+      \endverb
+      \verb{url}
+      \verb https://dart.deloitte.com/USDART/home/codification/broad-transactions/asc805-10/roadmap-business-combinations/chapter-4-recognizing-measuring-identifiable-assets/4-10-intangible-assets
+      \endverb
+    \endentry
+    \entry{edgartools}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=04fa6f8ac7a71a44bb309ba0148ff0d4}{%
+           family={{EdgarTools}},
+           familyi={E\bibinitperiod}}}%
+      }
+      \strng{namehash}{04fa6f8ac7a71a44bb309ba0148ff0d4}
+      \strng{fullhash}{04fa6f8ac7a71a44bb309ba0148ff0d4}
+      \strng{fullhashraw}{04fa6f8ac7a71a44bb309ba0148ff0d4}
+      \strng{bibnamehash}{04fa6f8ac7a71a44bb309ba0148ff0d4}
+      \strng{authorbibnamehash}{04fa6f8ac7a71a44bb309ba0148ff0d4}
+      \strng{authornamehash}{04fa6f8ac7a71a44bb309ba0148ff0d4}
+      \strng{authorfullhash}{04fa6f8ac7a71a44bb309ba0148ff0d4}
+      \strng{authorfullhashraw}{04fa6f8ac7a71a44bb309ba0148ff0d4}
+      \field{sortinit}{E}
+      \field{sortinithash}{8da8a182d344d5b9047633dfc0cc9131}
+      \field{labeldatesource}{nodate}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Coty ({COTY}) goodwill and intangibles (2016--2026 10-{K})}
+      \verb{urlraw}
+      \verb https://app.edgar.tools/companies/COTY/disclosures/goodwill-intangibles
+      \endverb
+      \verb{url}
+      \verb https://app.edgar.tools/companies/COTY/disclosures/goodwill-intangibles
+      \endverb
+    \endentry
+    \entry{efron1979}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=5470455fc7dceb3ccf6db38cb22a113d}{%
+           family={Efron},
+           familyi={E\bibinitperiod},
+           given={Bradley},
+           giveni={B\bibinitperiod}}}%
+      }
+      \strng{namehash}{5470455fc7dceb3ccf6db38cb22a113d}
+      \strng{fullhash}{5470455fc7dceb3ccf6db38cb22a113d}
+      \strng{fullhashraw}{5470455fc7dceb3ccf6db38cb22a113d}
+      \strng{bibnamehash}{5470455fc7dceb3ccf6db38cb22a113d}
+      \strng{authorbibnamehash}{5470455fc7dceb3ccf6db38cb22a113d}
+      \strng{authornamehash}{5470455fc7dceb3ccf6db38cb22a113d}
+      \strng{authorfullhash}{5470455fc7dceb3ccf6db38cb22a113d}
+      \strng{authorfullhashraw}{5470455fc7dceb3ccf6db38cb22a113d}
+      \field{sortinit}{E}
+      \field{sortinithash}{8da8a182d344d5b9047633dfc0cc9131}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{The Annals of Statistics}
+      \field{number}{1}
+      \field{title}{Bootstrap methods: Another look at the jackknife}
+      \field{volume}{7}
+      \field{year}{1979}
+      \field{dateera}{ce}
+      \field{pages}{1\bibrangedash 26}
+      \range{pages}{26}
+      \verb{doi}
+      \verb 10.1214/aos/1176344552
+      \endverb
+    \endentry
+    \entry{elberse2012}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=a2083e649c10a7111a6bd84c89cb6bae}{%
+           family={Elberse},
+           familyi={E\bibinitperiod},
+           given={Anita},
+           giveni={A\bibinitperiod}}}%
+        {{hash=cc9b1ebdd4fd9b06a6fe0b5e61e233ee}{%
+           family={Verleun},
+           familyi={V\bibinitperiod},
+           given={Jeroen},
+           giveni={J\bibinitperiod}}}%
+      }
+      \strng{namehash}{dc62c5676d101ef2b0ffed2a6af7eccc}
+      \strng{fullhash}{dc62c5676d101ef2b0ffed2a6af7eccc}
+      \strng{fullhashraw}{dc62c5676d101ef2b0ffed2a6af7eccc}
+      \strng{bibnamehash}{dc62c5676d101ef2b0ffed2a6af7eccc}
+      \strng{authorbibnamehash}{dc62c5676d101ef2b0ffed2a6af7eccc}
+      \strng{authornamehash}{dc62c5676d101ef2b0ffed2a6af7eccc}
+      \strng{authorfullhash}{dc62c5676d101ef2b0ffed2a6af7eccc}
+      \strng{authorfullhashraw}{dc62c5676d101ef2b0ffed2a6af7eccc}
+      \field{sortinit}{E}
+      \field{sortinithash}{8da8a182d344d5b9047633dfc0cc9131}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Advertising Research}
+      \field{number}{2}
+      \field{title}{The economic value of celebrity endorsements}
+      \field{volume}{52}
+      \field{year}{2012}
+      \field{dateera}{ce}
+      \field{pages}{149\bibrangedash 165}
+      \range{pages}{17}
+      \verb{doi}
+      \verb 10.2501/JAR-52-2-149-165
+      \endverb
+    \endentry
+    \entry{elf2024}{report}{}{}
+      \name{author}{1}{}{%
+        {{hash=3fd3455c3da1f033238d2357f4bdbbb9}{%
+           family={{e.l.f. Beauty, Inc.}},
+           familyi={e\bibinitperiod}}}%
+      }
+      \list{institution}{2}{%
+        {U.S. Securities}%
+        {Exchange Commission}%
+      }
+      \strng{namehash}{3fd3455c3da1f033238d2357f4bdbbb9}
+      \strng{fullhash}{3fd3455c3da1f033238d2357f4bdbbb9}
+      \strng{fullhashraw}{3fd3455c3da1f033238d2357f4bdbbb9}
+      \strng{bibnamehash}{3fd3455c3da1f033238d2357f4bdbbb9}
+      \strng{authorbibnamehash}{3fd3455c3da1f033238d2357f4bdbbb9}
+      \strng{authornamehash}{3fd3455c3da1f033238d2357f4bdbbb9}
+      \strng{authorfullhash}{3fd3455c3da1f033238d2357f4bdbbb9}
+      \strng{authorfullhashraw}{3fd3455c3da1f033238d2357f4bdbbb9}
+      \field{extraname}{1}
+      \field{sortinit}{e}
+      \field{sortinithash}{8da8a182d344d5b9047633dfc0cc9131}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Form 10-{K} for the fiscal year ended {March} 31, 2024}
+      \field{year}{2024}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://www.sec.gov/Archives/edgar/data/1600033/000160003324000020/elf-20240331.htm
+      \endverb
+      \verb{url}
+      \verb https://www.sec.gov/Archives/edgar/data/1600033/000160003324000020/elf-20240331.htm
+      \endverb
+    \endentry
+    \entry{elf2026}{report}{}{}
+      \name{author}{1}{}{%
+        {{hash=3fd3455c3da1f033238d2357f4bdbbb9}{%
+           family={{e.l.f. Beauty, Inc.}},
+           familyi={e\bibinitperiod}}}%
+      }
+      \list{institution}{2}{%
+        {U.S. Securities}%
+        {Exchange Commission}%
+      }
+      \strng{namehash}{3fd3455c3da1f033238d2357f4bdbbb9}
+      \strng{fullhash}{3fd3455c3da1f033238d2357f4bdbbb9}
+      \strng{fullhashraw}{3fd3455c3da1f033238d2357f4bdbbb9}
+      \strng{bibnamehash}{3fd3455c3da1f033238d2357f4bdbbb9}
+      \strng{authorbibnamehash}{3fd3455c3da1f033238d2357f4bdbbb9}
+      \strng{authornamehash}{3fd3455c3da1f033238d2357f4bdbbb9}
+      \strng{authorfullhash}{3fd3455c3da1f033238d2357f4bdbbb9}
+      \strng{authorfullhashraw}{3fd3455c3da1f033238d2357f4bdbbb9}
+      \field{extraname}{2}
+      \field{sortinit}{e}
+      \field{sortinithash}{8da8a182d344d5b9047633dfc0cc9131}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Form 10-{K} for the fiscal year ended {March} 31, 2026}
+      \field{year}{2026}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://www.sec.gov/Archives/edgar/data/1600033/000160003326000020/elf-20260331.htm
+      \endverb
+      \verb{url}
+      \verb https://www.sec.gov/Archives/edgar/data/1600033/000160003326000020/elf-20260331.htm
+      \endverb
+    \endentry
+    \entry{eu2019}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=a1b813a6e85874b4c945aec2cdbea74c}{%
+           family={{European Commission}},
+           familyi={E\bibinitperiod}}}%
+      }
+      \strng{namehash}{a1b813a6e85874b4c945aec2cdbea74c}
+      \strng{fullhash}{a1b813a6e85874b4c945aec2cdbea74c}
+      \strng{fullhashraw}{a1b813a6e85874b4c945aec2cdbea74c}
+      \strng{bibnamehash}{a1b813a6e85874b4c945aec2cdbea74c}
+      \strng{authorbibnamehash}{a1b813a6e85874b4c945aec2cdbea74c}
+      \strng{authornamehash}{a1b813a6e85874b4c945aec2cdbea74c}
+      \strng{authorfullhash}{a1b813a6e85874b4c945aec2cdbea74c}
+      \strng{authorfullhashraw}{a1b813a6e85874b4c945aec2cdbea74c}
+      \field{sortinit}{E}
+      \field{sortinithash}{8da8a182d344d5b9047633dfc0cc9131}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Commission Decision ({EU}) 2019/701 of 5 {April} 2019 establishing a glossary of common ingredient names for use in the labelling of cosmetic products}
+      \field{year}{2019}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://www.legislation.gov.uk/eudn/2019/701
+      \endverb
+      \verb{url}
+      \verb https://www.legislation.gov.uk/eudn/2019/701
+      \endverb
+    \endentry
+    \entry{eu2009}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=d0baa957acb6522d22e3251a428fe067}{%
+           family={{European Parliament and Council of the European Union}},
+           familyi={E\bibinitperiod}}}%
+      }
+      \strng{namehash}{d0baa957acb6522d22e3251a428fe067}
+      \strng{fullhash}{d0baa957acb6522d22e3251a428fe067}
+      \strng{fullhashraw}{d0baa957acb6522d22e3251a428fe067}
+      \strng{bibnamehash}{d0baa957acb6522d22e3251a428fe067}
+      \strng{authorbibnamehash}{d0baa957acb6522d22e3251a428fe067}
+      \strng{authornamehash}{d0baa957acb6522d22e3251a428fe067}
+      \strng{authorfullhash}{d0baa957acb6522d22e3251a428fe067}
+      \strng{authorfullhashraw}{d0baa957acb6522d22e3251a428fe067}
+      \field{sortinit}{E}
+      \field{sortinithash}{8da8a182d344d5b9047633dfc0cc9131}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Article 19}
+      \field{title}{Regulation ({EC}) No 1223/2009 of the {European} {Parliament} and of the {Council} of 30 {November} 2009 on cosmetic products}
+      \field{year}{2009}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://www.legislation.gov.uk/eur/2009/1223/article/19
+      \endverb
+      \verb{url}
+      \verb https://www.legislation.gov.uk/eur/2009/1223/article/19
+      \endverb
+    \endentry
+    \entry{fisher1935}{book}{}{}
+      \name{author}{1}{}{%
+        {{hash=080c7b813993bf6086f25dc255091c25}{%
+           family={Fisher},
+           familyi={F\bibinitperiod},
+           given={Ronald\bibnamedelima A.},
+           giveni={R\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+      }
+      \list{publisher}{2}{%
+        {Oliver}%
+        {Boyd}%
+      }
+      \strng{namehash}{080c7b813993bf6086f25dc255091c25}
+      \strng{fullhash}{080c7b813993bf6086f25dc255091c25}
+      \strng{fullhashraw}{080c7b813993bf6086f25dc255091c25}
+      \strng{bibnamehash}{080c7b813993bf6086f25dc255091c25}
+      \strng{authorbibnamehash}{080c7b813993bf6086f25dc255091c25}
+      \strng{authornamehash}{080c7b813993bf6086f25dc255091c25}
+      \strng{authorfullhash}{080c7b813993bf6086f25dc255091c25}
+      \strng{authorfullhashraw}{080c7b813993bf6086f25dc255091c25}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{The design of experiments}
+      \field{year}{1935}
+      \field{dateera}{ce}
+    \endentry
+    \entry{fruchterman1991}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=a72c875c142170d4c53576d7fc2b25df}{%
+           family={Fruchterman},
+           familyi={F\bibinitperiod},
+           given={Thomas\bibnamedelimb M.\bibnamedelimi J.},
+           giveni={T\bibinitperiod\bibinitdelim M\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+        {{hash=06c53f3845904f305d3403e11f5be10b}{%
+           family={Reingold},
+           familyi={R\bibinitperiod},
+           given={Edward\bibnamedelima M.},
+           giveni={E\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+      }
+      \strng{namehash}{78c144607d6baed0c12772c6ee60d847}
+      \strng{fullhash}{78c144607d6baed0c12772c6ee60d847}
+      \strng{fullhashraw}{78c144607d6baed0c12772c6ee60d847}
+      \strng{bibnamehash}{78c144607d6baed0c12772c6ee60d847}
+      \strng{authorbibnamehash}{78c144607d6baed0c12772c6ee60d847}
+      \strng{authornamehash}{78c144607d6baed0c12772c6ee60d847}
+      \strng{authorfullhash}{78c144607d6baed0c12772c6ee60d847}
+      \strng{authorfullhashraw}{78c144607d6baed0c12772c6ee60d847}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Software: Practice and Experience}
+      \field{number}{11}
+      \field{title}{Graph drawing by force-directed placement}
+      \field{volume}{21}
+      \field{year}{1991}
+      \field{dateera}{ce}
+      \field{pages}{1129\bibrangedash 1164}
+      \range{pages}{36}
+      \verb{doi}
+      \verb 10.1002/spe.4380211102
+      \endverb
+    \endentry
+    \entry{hoberg2016}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=308d431331a128b2d8e25f8c9a22732f}{%
+           family={Hoberg},
+           familyi={H\bibinitperiod},
+           given={Gerard},
+           giveni={G\bibinitperiod}}}%
+        {{hash=69ae15c30b6a8f2c495fc85748d2c9df}{%
+           family={Phillips},
+           familyi={P\bibinitperiod},
+           given={Gordon},
+           giveni={G\bibinitperiod}}}%
+      }
+      \strng{namehash}{db5ba7a8a03b659f30c1ebe6d31688a2}
+      \strng{fullhash}{db5ba7a8a03b659f30c1ebe6d31688a2}
+      \strng{fullhashraw}{db5ba7a8a03b659f30c1ebe6d31688a2}
+      \strng{bibnamehash}{db5ba7a8a03b659f30c1ebe6d31688a2}
+      \strng{authorbibnamehash}{db5ba7a8a03b659f30c1ebe6d31688a2}
+      \strng{authornamehash}{db5ba7a8a03b659f30c1ebe6d31688a2}
+      \strng{authorfullhash}{db5ba7a8a03b659f30c1ebe6d31688a2}
+      \strng{authorfullhashraw}{db5ba7a8a03b659f30c1ebe6d31688a2}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Political Economy}
+      \field{number}{5}
+      \field{title}{Text-based network industries and endogenous product differentiation}
+      \field{volume}{124}
+      \field{year}{2016}
+      \field{dateera}{ce}
+      \field{pages}{1423\bibrangedash 1465}
+      \range{pages}{43}
+      \verb{doi}
+      \verb 10.1086/688176
+      \endverb
+    \endentry
+    \entry{hubert1985}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=d5d1d02dd8d174f83c61ea441c89cba6}{%
+           family={Hubert},
+           familyi={H\bibinitperiod},
+           given={Lawrence},
+           giveni={L\bibinitperiod}}}%
+        {{hash=baebbb2356b9e79fc400b332e197f628}{%
+           family={Arabie},
+           familyi={A\bibinitperiod},
+           given={Phipps},
+           giveni={P\bibinitperiod}}}%
+      }
+      \strng{namehash}{fa62d725515e6d56c25bb670992fc030}
+      \strng{fullhash}{fa62d725515e6d56c25bb670992fc030}
+      \strng{fullhashraw}{fa62d725515e6d56c25bb670992fc030}
+      \strng{bibnamehash}{fa62d725515e6d56c25bb670992fc030}
+      \strng{authorbibnamehash}{fa62d725515e6d56c25bb670992fc030}
+      \strng{authornamehash}{fa62d725515e6d56c25bb670992fc030}
+      \strng{authorfullhash}{fa62d725515e6d56c25bb670992fc030}
+      \strng{authorfullhashraw}{fa62d725515e6d56c25bb670992fc030}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Classification}
+      \field{number}{1}
+      \field{title}{Comparing partitions}
+      \field{volume}{2}
+      \field{year}{1985}
+      \field{dateera}{ce}
+      \field{pages}{193\bibrangedash 218}
+      \range{pages}{26}
+      \verb{doi}
+      \verb 10.1007/BF01908075
+      \endverb
+    \endentry
+    \entry{glossmargin}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=c39c3ce62eada5dafde07fb00e28bfed}{%
+           family={Ibnat},
+           familyi={I\bibinitperiod},
+           given={Nahian},
+           giveni={N\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {GitHub}%
+      }
+      \strng{namehash}{c39c3ce62eada5dafde07fb00e28bfed}
+      \strng{fullhash}{c39c3ce62eada5dafde07fb00e28bfed}
+      \strng{fullhashraw}{c39c3ce62eada5dafde07fb00e28bfed}
+      \strng{bibnamehash}{c39c3ce62eada5dafde07fb00e28bfed}
+      \strng{authorbibnamehash}{c39c3ce62eada5dafde07fb00e28bfed}
+      \strng{authornamehash}{c39c3ce62eada5dafde07fb00e28bfed}
+      \strng{authorfullhash}{c39c3ce62eada5dafde07fb00e28bfed}
+      \strng{authorfullhashraw}{c39c3ce62eada5dafde07fb00e28bfed}
+      \field{sortinit}{I}
+      \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Gloss Margin: Code, data and decision log}
+      \field{year}{2026}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://github.com/nahianibnat-2000/gloss-margin
+      \endverb
+      \verb{url}
+      \verb https://github.com/nahianibnat-2000/gloss-margin
+      \endverb
+    \endentry
+    \entry{inky2023}{dataset}{}{}
+      \name{author}{1}{}{%
+        {{hash=944d674d1c9a11c2d7cd215274e7329f}{%
+           family={Inky},
+           familyi={I\bibinitperiod},
+           given={Nady},
+           giveni={N\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Kaggle}%
+      }
+      \strng{namehash}{944d674d1c9a11c2d7cd215274e7329f}
+      \strng{fullhash}{944d674d1c9a11c2d7cd215274e7329f}
+      \strng{fullhashraw}{944d674d1c9a11c2d7cd215274e7329f}
+      \strng{bibnamehash}{944d674d1c9a11c2d7cd215274e7329f}
+      \strng{authorbibnamehash}{944d674d1c9a11c2d7cd215274e7329f}
+      \strng{authornamehash}{944d674d1c9a11c2d7cd215274e7329f}
+      \strng{authorfullhash}{944d674d1c9a11c2d7cd215274e7329f}
+      \strng{authorfullhashraw}{944d674d1c9a11c2d7cd215274e7329f}
+      \field{sortinit}{I}
+      \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Sephora products and skincare reviews}
+      \field{year}{2023}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://www.kaggle.com/datasets/nadyinky/sephora-products-and-skincare-reviews
+      \endverb
+      \verb{url}
+      \verb https://www.kaggle.com/datasets/nadyinky/sephora-products-and-skincare-reviews
+      \endverb
+    \endentry
+    \entry{jaccard1912}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=c4a98c7a2913792b5501ecdcb067315d}{%
+           family={Jaccard},
+           familyi={J\bibinitperiod},
+           given={Paul},
+           giveni={P\bibinitperiod}}}%
+      }
+      \strng{namehash}{c4a98c7a2913792b5501ecdcb067315d}
+      \strng{fullhash}{c4a98c7a2913792b5501ecdcb067315d}
+      \strng{fullhashraw}{c4a98c7a2913792b5501ecdcb067315d}
+      \strng{bibnamehash}{c4a98c7a2913792b5501ecdcb067315d}
+      \strng{authorbibnamehash}{c4a98c7a2913792b5501ecdcb067315d}
+      \strng{authornamehash}{c4a98c7a2913792b5501ecdcb067315d}
+      \strng{authorfullhash}{c4a98c7a2913792b5501ecdcb067315d}
+      \strng{authorfullhashraw}{c4a98c7a2913792b5501ecdcb067315d}
+      \field{sortinit}{J}
+      \field{sortinithash}{b2f54a9081ace9966a7cb9413811edb4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{New Phytologist}
+      \field{number}{2}
+      \field{title}{The distribution of the flora in the alpine zone}
+      \field{volume}{11}
+      \field{year}{1912}
+      \field{dateera}{ce}
+      \field{pages}{37\bibrangedash 50}
+      \range{pages}{14}
+      \verb{doi}
+      \verb 10.1111/j.1469-8137.1912.tb05611.x
+      \endverb
+    \endentry
+    \entry{kendall1938}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=3e3f1b33a435412f1db707ec82b8ed41}{%
+           family={Kendall},
+           familyi={K\bibinitperiod},
+           given={Maurice\bibnamedelima G.},
+           giveni={M\bibinitperiod\bibinitdelim G\bibinitperiod}}}%
+      }
+      \strng{namehash}{3e3f1b33a435412f1db707ec82b8ed41}
+      \strng{fullhash}{3e3f1b33a435412f1db707ec82b8ed41}
+      \strng{fullhashraw}{3e3f1b33a435412f1db707ec82b8ed41}
+      \strng{bibnamehash}{3e3f1b33a435412f1db707ec82b8ed41}
+      \strng{authorbibnamehash}{3e3f1b33a435412f1db707ec82b8ed41}
+      \strng{authornamehash}{3e3f1b33a435412f1db707ec82b8ed41}
+      \strng{authorfullhash}{3e3f1b33a435412f1db707ec82b8ed41}
+      \strng{authorfullhashraw}{3e3f1b33a435412f1db707ec82b8ed41}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Biometrika}
+      \field{number}{1/2}
+      \field{title}{A new measure of rank correlation}
+      \field{volume}{30}
+      \field{year}{1938}
+      \field{dateera}{ce}
+      \field{pages}{81\bibrangedash 93}
+      \range{pages}{13}
+      \verb{doi}
+      \verb 10.1093/biomet/30.1-2.81
+      \endverb
+    \endentry
+    \entry{knoll2017}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=d70b1aa0cbd8ce12503d603f28710e1c}{%
+           family={Knoll},
+           familyi={K\bibinitperiod},
+           given={Johannes},
+           giveni={J\bibinitperiod}}}%
+        {{hash=6beb97a6390ea9d674183e3f6ca03793}{%
+           family={Matthes},
+           familyi={M\bibinitperiod},
+           given={Jörg},
+           giveni={J\bibinitperiod}}}%
+      }
+      \strng{namehash}{2a8e09c4dfded5dca5defac0a4cae767}
+      \strng{fullhash}{2a8e09c4dfded5dca5defac0a4cae767}
+      \strng{fullhashraw}{2a8e09c4dfded5dca5defac0a4cae767}
+      \strng{bibnamehash}{2a8e09c4dfded5dca5defac0a4cae767}
+      \strng{authorbibnamehash}{2a8e09c4dfded5dca5defac0a4cae767}
+      \strng{authornamehash}{2a8e09c4dfded5dca5defac0a4cae767}
+      \strng{authorfullhash}{2a8e09c4dfded5dca5defac0a4cae767}
+      \strng{authorfullhashraw}{2a8e09c4dfded5dca5defac0a4cae767}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of the Academy of Marketing Science}
+      \field{number}{1}
+      \field{title}{The effectiveness of celebrity endorsements: A meta-analysis}
+      \field{volume}{45}
+      \field{year}{2017}
+      \field{dateera}{ce}
+      \field{pages}{55\bibrangedash 75}
+      \range{pages}{21}
+      \verb{doi}
+      \verb 10.1007/s11747-016-0503-8
+      \endverb
+    \endentry
+    \entry{manning2003}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=c59e0669c6719557bf662a55c3a1a679}{%
+           family={Manning},
+           familyi={M\bibinitperiod},
+           given={Kenneth\bibnamedelima C.},
+           giveni={K\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
+        {{hash=c3c742e56210bbecf98467e7254125f8}{%
+           family={Sprott},
+           familyi={S\bibinitperiod},
+           given={David\bibnamedelima E.},
+           giveni={D\bibinitperiod\bibinitdelim E\bibinitperiod}}}%
+        {{hash=76c8969c47abe353726fceeec1015c0d}{%
+           family={Miyazaki},
+           familyi={M\bibinitperiod},
+           given={Anthony\bibnamedelima D.},
+           giveni={A\bibinitperiod\bibinitdelim D\bibinitperiod}}}%
+      }
+      \strng{namehash}{fa81812876ba70ec9999b353637a2375}
+      \strng{fullhash}{8f07f6c24284e1e9f70d1ec87aab6e0a}
+      \strng{fullhashraw}{8f07f6c24284e1e9f70d1ec87aab6e0a}
+      \strng{bibnamehash}{8f07f6c24284e1e9f70d1ec87aab6e0a}
+      \strng{authorbibnamehash}{8f07f6c24284e1e9f70d1ec87aab6e0a}
+      \strng{authornamehash}{fa81812876ba70ec9999b353637a2375}
+      \strng{authorfullhash}{8f07f6c24284e1e9f70d1ec87aab6e0a}
+      \strng{authorfullhashraw}{8f07f6c24284e1e9f70d1ec87aab6e0a}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Business Research}
+      \field{number}{5}
+      \field{title}{Unit price usage knowledge: Conceptualization and empirical assessment}
+      \field{volume}{56}
+      \field{year}{2003}
+      \field{dateera}{ce}
+      \field{pages}{367\bibrangedash 377}
+      \range{pages}{11}
+      \verb{doi}
+      \verb 10.1016/S0148-2963(01)00226-0
+      \endverb
+    \endentry
+    \entry{peters2017}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=23fc65d0b4511d0eec48370d80069c5c}{%
+           family={Peters},
+           familyi={P\bibinitperiod},
+           given={Ryan\bibnamedelima H.},
+           giveni={R\bibinitperiod\bibinitdelim H\bibinitperiod}}}%
+        {{hash=d190a7a6e74cebaa68a72b0d502cb7b6}{%
+           family={Taylor},
+           familyi={T\bibinitperiod},
+           given={Lucian\bibnamedelima A.},
+           giveni={L\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+      }
+      \strng{namehash}{e7e2e73c5de7674bdba31e191ad3bfdc}
+      \strng{fullhash}{e7e2e73c5de7674bdba31e191ad3bfdc}
+      \strng{fullhashraw}{e7e2e73c5de7674bdba31e191ad3bfdc}
+      \strng{bibnamehash}{e7e2e73c5de7674bdba31e191ad3bfdc}
+      \strng{authorbibnamehash}{e7e2e73c5de7674bdba31e191ad3bfdc}
+      \strng{authornamehash}{e7e2e73c5de7674bdba31e191ad3bfdc}
+      \strng{authorfullhash}{e7e2e73c5de7674bdba31e191ad3bfdc}
+      \strng{authorfullhashraw}{e7e2e73c5de7674bdba31e191ad3bfdc}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Financial Economics}
+      \field{number}{2}
+      \field{title}{Intangible capital and the investment-q relation}
+      \field{volume}{123}
+      \field{year}{2017}
+      \field{dateera}{ce}
+      \field{pages}{251\bibrangedash 272}
+      \range{pages}{22}
+      \verb{doi}
+      \verb 10.1016/j.jfineco.2016.03.011
+      \endverb
+    \endentry
+    \entry{reilly2016}{book}{}{}
+      \name{author}{2}{}{%
+        {{hash=1f1ca9dc96f91cccaa79e88e9f0b7c01}{%
+           family={Reilly},
+           familyi={R\bibinitperiod},
+           given={Robert\bibnamedelima F.},
+           giveni={R\bibinitperiod\bibinitdelim F\bibinitperiod}}}%
+        {{hash=e193badb021b6c0cb36347b423302192}{%
+           family={Schweihs},
+           familyi={S\bibinitperiod},
+           given={Robert\bibnamedelima P.},
+           giveni={R\bibinitperiod\bibinitdelim P\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Wiley}%
+      }
+      \strng{namehash}{c469dfec74237f5a419359ad458567d3}
+      \strng{fullhash}{c469dfec74237f5a419359ad458567d3}
+      \strng{fullhashraw}{c469dfec74237f5a419359ad458567d3}
+      \strng{bibnamehash}{c469dfec74237f5a419359ad458567d3}
+      \strng{authorbibnamehash}{c469dfec74237f5a419359ad458567d3}
+      \strng{authornamehash}{c469dfec74237f5a419359ad458567d3}
+      \strng{authorfullhash}{c469dfec74237f5a419359ad458567d3}
+      \strng{authorfullhashraw}{c469dfec74237f5a419359ad458567d3}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{Rev. ed.}
+      \field{title}{Guide to intangible asset valuation}
+      \field{year}{2016}
+      \field{dateera}{ce}
+    \endentry
+    \entry{rosen1974}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=9ad40576acffeb7d769dc8b41f375d2b}{%
+           family={Rosen},
+           familyi={R\bibinitperiod},
+           given={Sherwin},
+           giveni={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{9ad40576acffeb7d769dc8b41f375d2b}
+      \strng{fullhash}{9ad40576acffeb7d769dc8b41f375d2b}
+      \strng{fullhashraw}{9ad40576acffeb7d769dc8b41f375d2b}
+      \strng{bibnamehash}{9ad40576acffeb7d769dc8b41f375d2b}
+      \strng{authorbibnamehash}{9ad40576acffeb7d769dc8b41f375d2b}
+      \strng{authornamehash}{9ad40576acffeb7d769dc8b41f375d2b}
+      \strng{authorfullhash}{9ad40576acffeb7d769dc8b41f375d2b}
+      \strng{authorfullhashraw}{9ad40576acffeb7d769dc8b41f375d2b}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Political Economy}
+      \field{number}{1}
+      \field{title}{Hedonic prices and implicit markets: Product differentiation in pure competition}
+      \field{volume}{82}
+      \field{year}{1974}
+      \field{dateera}{ce}
+      \field{pages}{34\bibrangedash 55}
+      \range{pages}{22}
+      \verb{doi}
+      \verb 10.1086/260169
+      \endverb
+    \endentry
+    \entry{salton1988}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=7cce77040cccf3822126400b46318ab3}{%
+           family={Salton},
+           familyi={S\bibinitperiod},
+           given={Gerard},
+           giveni={G\bibinitperiod}}}%
+        {{hash=f7a94089d1cd6ebfcb0d920eb84e9778}{%
+           family={Buckley},
+           familyi={B\bibinitperiod},
+           given={Christopher},
+           giveni={C\bibinitperiod}}}%
+      }
+      \strng{namehash}{75a55b37777743097cff63dc3e13508c}
+      \strng{fullhash}{75a55b37777743097cff63dc3e13508c}
+      \strng{fullhashraw}{75a55b37777743097cff63dc3e13508c}
+      \strng{bibnamehash}{75a55b37777743097cff63dc3e13508c}
+      \strng{authorbibnamehash}{75a55b37777743097cff63dc3e13508c}
+      \strng{authornamehash}{75a55b37777743097cff63dc3e13508c}
+      \strng{authorfullhash}{75a55b37777743097cff63dc3e13508c}
+      \strng{authorfullhashraw}{75a55b37777743097cff63dc3e13508c}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Information Processing \& Management}
+      \field{number}{5}
+      \field{title}{Term-weighting approaches in automatic text retrieval}
+      \field{volume}{24}
+      \field{year}{1988}
+      \field{dateera}{ce}
+      \field{pages}{513\bibrangedash 523}
+      \range{pages}{11}
+      \verb{doi}
+      \verb 10.1016/0306-4573(88)90021-0
+      \endverb
+    \endentry
+    \entry{shapiro1983}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=6340b85ec1efcd67833befbb9a1ff577}{%
+           family={Shapiro},
+           familyi={S\bibinitperiod},
+           given={Carl},
+           giveni={C\bibinitperiod}}}%
+      }
+      \strng{namehash}{6340b85ec1efcd67833befbb9a1ff577}
+      \strng{fullhash}{6340b85ec1efcd67833befbb9a1ff577}
+      \strng{fullhashraw}{6340b85ec1efcd67833befbb9a1ff577}
+      \strng{bibnamehash}{6340b85ec1efcd67833befbb9a1ff577}
+      \strng{authorbibnamehash}{6340b85ec1efcd67833befbb9a1ff577}
+      \strng{authornamehash}{6340b85ec1efcd67833befbb9a1ff577}
+      \strng{authorfullhash}{6340b85ec1efcd67833befbb9a1ff577}
+      \strng{authorfullhashraw}{6340b85ec1efcd67833befbb9a1ff577}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{The Quarterly Journal of Economics}
+      \field{number}{4}
+      \field{title}{Premiums for high quality products as returns to reputations}
+      \field{volume}{98}
+      \field{year}{1983}
+      \field{dateera}{ce}
+      \field{pages}{659\bibrangedash 679}
+      \range{pages}{21}
+      \verb{doi}
+      \verb 10.2307/1881782
+      \endverb
+    \endentry
+    \entry{spearman1904}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=ed852c40e9206ab5c99b48c4b9f2ab38}{%
+           family={Spearman},
+           familyi={S\bibinitperiod},
+           given={Charles},
+           giveni={C\bibinitperiod}}}%
+      }
+      \strng{namehash}{ed852c40e9206ab5c99b48c4b9f2ab38}
+      \strng{fullhash}{ed852c40e9206ab5c99b48c4b9f2ab38}
+      \strng{fullhashraw}{ed852c40e9206ab5c99b48c4b9f2ab38}
+      \strng{bibnamehash}{ed852c40e9206ab5c99b48c4b9f2ab38}
+      \strng{authorbibnamehash}{ed852c40e9206ab5c99b48c4b9f2ab38}
+      \strng{authornamehash}{ed852c40e9206ab5c99b48c4b9f2ab38}
+      \strng{authorfullhash}{ed852c40e9206ab5c99b48c4b9f2ab38}
+      \strng{authorfullhashraw}{ed852c40e9206ab5c99b48c4b9f2ab38}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{The American Journal of Psychology}
+      \field{number}{1}
+      \field{title}{The proof and measurement of association between two things}
+      \field{volume}{15}
+      \field{year}{1904}
+      \field{dateera}{ce}
+      \field{pages}{72\bibrangedash 101}
+      \range{pages}{30}
+      \verb{doi}
+      \verb 10.2307/1412159
+      \endverb
+    \endentry
+    \entry{sprott2003}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=c3c742e56210bbecf98467e7254125f8}{%
+           family={Sprott},
+           familyi={S\bibinitperiod},
+           given={David\bibnamedelima E.},
+           giveni={D\bibinitperiod\bibinitdelim E\bibinitperiod}}}%
+        {{hash=c59e0669c6719557bf662a55c3a1a679}{%
+           family={Manning},
+           familyi={M\bibinitperiod},
+           given={Kenneth\bibnamedelima C.},
+           giveni={K\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
+        {{hash=76c8969c47abe353726fceeec1015c0d}{%
+           family={Miyazaki},
+           familyi={M\bibinitperiod},
+           given={Anthony\bibnamedelima D.},
+           giveni={A\bibinitperiod\bibinitdelim D\bibinitperiod}}}%
+      }
+      \strng{namehash}{7e72891a0507613c7edc5aa073d95bd4}
+      \strng{fullhash}{08629d0c8eea1be25efb5d1f3f394e41}
+      \strng{fullhashraw}{08629d0c8eea1be25efb5d1f3f394e41}
+      \strng{bibnamehash}{08629d0c8eea1be25efb5d1f3f394e41}
+      \strng{authorbibnamehash}{08629d0c8eea1be25efb5d1f3f394e41}
+      \strng{authornamehash}{7e72891a0507613c7edc5aa073d95bd4}
+      \strng{authorfullhash}{08629d0c8eea1be25efb5d1f3f394e41}
+      \strng{authorfullhashraw}{08629d0c8eea1be25efb5d1f3f394e41}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Marketing}
+      \field{number}{3}
+      \field{title}{Grocery price setting and quantity surcharges}
+      \field{volume}{67}
+      \field{year}{2003}
+      \field{dateera}{ce}
+      \field{pages}{34\bibrangedash 46}
+      \range{pages}{13}
+      \verb{doi}
+      \verb 10.1509/jmkg.67.3.34.18659
+      \endverb
+    \endentry
+    \entry{sutton1991}{book}{}{}
+      \name{author}{1}{}{%
+        {{hash=b8a77986ccc09698614b35578f1457bd}{%
+           family={Sutton},
+           familyi={S\bibinitperiod},
+           given={John},
+           giveni={J\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {MIT Press}%
+      }
+      \strng{namehash}{b8a77986ccc09698614b35578f1457bd}
+      \strng{fullhash}{b8a77986ccc09698614b35578f1457bd}
+      \strng{fullhashraw}{b8a77986ccc09698614b35578f1457bd}
+      \strng{bibnamehash}{b8a77986ccc09698614b35578f1457bd}
+      \strng{authorbibnamehash}{b8a77986ccc09698614b35578f1457bd}
+      \strng{authornamehash}{b8a77986ccc09698614b35578f1457bd}
+      \strng{authorfullhash}{b8a77986ccc09698614b35578f1457bd}
+      \strng{authorfullhashraw}{b8a77986ccc09698614b35578f1457bd}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Sunk costs and market structure: Price competition, advertising, and the evolution of concentration}
+      \field{year}{1991}
+      \field{dateera}{ce}
+    \endentry
+    \entry{esteelauder2023}{report}{}{}
+      \name{author}{1}{}{%
+        {{hash=70eed089d3c3053bdd34353c3c22cd31}{%
+           family={{The Estée Lauder Companies Inc.}},
+           familyi={T\bibinitperiod}}}%
+      }
+      \list{institution}{2}{%
+        {U.S. Securities}%
+        {Exchange Commission}%
+      }
+      \strng{namehash}{70eed089d3c3053bdd34353c3c22cd31}
+      \strng{fullhash}{70eed089d3c3053bdd34353c3c22cd31}
+      \strng{fullhashraw}{70eed089d3c3053bdd34353c3c22cd31}
+      \strng{bibnamehash}{70eed089d3c3053bdd34353c3c22cd31}
+      \strng{authorbibnamehash}{70eed089d3c3053bdd34353c3c22cd31}
+      \strng{authornamehash}{70eed089d3c3053bdd34353c3c22cd31}
+      \strng{authorfullhash}{70eed089d3c3053bdd34353c3c22cd31}
+      \strng{authorfullhashraw}{70eed089d3c3053bdd34353c3c22cd31}
+      \field{sortinit}{T}
+      \field{sortinithash}{9af77f0292593c26bde9a56e688eaee9}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Form 10-{K} for the fiscal year ended {June} 30, 2023}
+      \field{year}{2023}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://www.sec.gov/Archives/edgar/data/1001250/000100125023000112/el-20230630.htm
+      \endverb
+      \verb{url}
+      \verb https://www.sec.gov/Archives/edgar/data/1001250/000100125023000112/el-20230630.htm
+      \endverb
+    \endentry
+    \entry{traag2019}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=18f2a50c77e449afe5f4860879107330}{%
+           family={Traag},
+           familyi={T\bibinitperiod},
+           given={Vincent\bibnamedelima A.},
+           giveni={V\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+        {{hash=783af1eb97144feb275a9c50368af326}{%
+           family={Waltman},
+           familyi={W\bibinitperiod},
+           given={Ludo},
+           giveni={L\bibinitperiod}}}%
+        {{hash=3c88eb1f960c71b78b8e970b9285c8c7}{%
+           family={{van Eck}},
+           familyi={v\bibinitperiod},
+           given={Nees\bibnamedelima Jan},
+           giveni={N\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+      }
+      \strng{namehash}{bee9ec678cee295e957a97e3104a0dd0}
+      \strng{fullhash}{0423403434ec14fd9dc207c4853b8fc8}
+      \strng{fullhashraw}{0423403434ec14fd9dc207c4853b8fc8}
+      \strng{bibnamehash}{0423403434ec14fd9dc207c4853b8fc8}
+      \strng{authorbibnamehash}{0423403434ec14fd9dc207c4853b8fc8}
+      \strng{authornamehash}{bee9ec678cee295e957a97e3104a0dd0}
+      \strng{authorfullhash}{0423403434ec14fd9dc207c4853b8fc8}
+      \strng{authorfullhashraw}{0423403434ec14fd9dc207c4853b8fc8}
+      \field{sortinit}{T}
+      \field{sortinithash}{9af77f0292593c26bde9a56e688eaee9}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eid}{5233}
+      \field{journaltitle}{Scientific Reports}
+      \field{title}{From {Louvain} to {Leiden}: Guaranteeing well-connected communities}
+      \field{volume}{9}
+      \field{year}{2019}
+      \field{dateera}{ce}
+      \verb{doi}
+      \verb 10.1038/s41598-019-41695-z
+      \endverb
+    \endentry
+    \entry{trustedreviews}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=1b03485b0479d70df7fbab62ad394047}{%
+           family={{Trusted Reviews}},
+           familyi={T\bibinitperiod}}}%
+      }
+      \strng{namehash}{1b03485b0479d70df7fbab62ad394047}
+      \strng{fullhash}{1b03485b0479d70df7fbab62ad394047}
+      \strng{fullhashraw}{1b03485b0479d70df7fbab62ad394047}
+      \strng{bibnamehash}{1b03485b0479d70df7fbab62ad394047}
+      \strng{authorbibnamehash}{1b03485b0479d70df7fbab62ad394047}
+      \strng{authornamehash}{1b03485b0479d70df7fbab62ad394047}
+      \strng{authorfullhash}{1b03485b0479d70df7fbab62ad394047}
+      \strng{authorfullhashraw}{1b03485b0479d70df7fbab62ad394047}
+      \field{sortinit}{T}
+      \field{sortinithash}{9af77f0292593c26bde9a56e688eaee9}
+      \field{labeldatesource}{nodate}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{What are dupes? {The} term for popular product alternatives explained}
+      \verb{urlraw}
+      \verb https://www.trustedreviews.com/explainer/what-are-dupes-4358800
+      \endverb
+      \verb{url}
+      \verb https://www.trustedreviews.com/explainer/what-are-dupes-4358800
+      \endverb
+    \endentry
+    \entry{cfr701}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=2f9a65cc9bb5b4e762ce8af8bb256f98}{%
+           family={{U.S. Food and Drug Administration}},
+           familyi={U\bibinitperiod}}}%
+      }
+      \strng{namehash}{2f9a65cc9bb5b4e762ce8af8bb256f98}
+      \strng{fullhash}{2f9a65cc9bb5b4e762ce8af8bb256f98}
+      \strng{fullhashraw}{2f9a65cc9bb5b4e762ce8af8bb256f98}
+      \strng{bibnamehash}{2f9a65cc9bb5b4e762ce8af8bb256f98}
+      \strng{authorbibnamehash}{2f9a65cc9bb5b4e762ce8af8bb256f98}
+      \strng{authornamehash}{2f9a65cc9bb5b4e762ce8af8bb256f98}
+      \strng{authorfullhash}{2f9a65cc9bb5b4e762ce8af8bb256f98}
+      \strng{authorfullhashraw}{2f9a65cc9bb5b4e762ce8af8bb256f98}
+      \field{sortinit}{U}
+      \field{sortinithash}{6901a00e45705986ee5e7ca9fd39adca}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Designation of ingredients, 21 {C.F.R.} §{} 701.3}
+      \field{year}{2015}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://www.govinfo.gov/content/pkg/CFR-2015-title21-vol7/pdf/CFR-2015-title21-vol7-sec701-3.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.govinfo.gov/content/pkg/CFR-2015-title21-vol7/pdf/CFR-2015-title21-vol7-sec701-3.pdf
+      \endverb
+    \endentry
+    \entry{vanhoren2012}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=31cdc049205fbd6d225830b6c49b075b}{%
+           family={{van Horen}},
+           familyi={v\bibinitperiod},
+           given={Femke},
+           giveni={F\bibinitperiod}}}%
+        {{hash=4db3aca79ead37f269d6ef84e6b988ed}{%
+           family={Pieters},
+           familyi={P\bibinitperiod},
+           given={Rik},
+           giveni={R\bibinitperiod}}}%
+      }
+      \strng{namehash}{e33e2fde2278d986e8c670adfde66f0e}
+      \strng{fullhash}{e33e2fde2278d986e8c670adfde66f0e}
+      \strng{fullhashraw}{e33e2fde2278d986e8c670adfde66f0e}
+      \strng{bibnamehash}{e33e2fde2278d986e8c670adfde66f0e}
+      \strng{authorbibnamehash}{e33e2fde2278d986e8c670adfde66f0e}
+      \strng{authornamehash}{e33e2fde2278d986e8c670adfde66f0e}
+      \strng{authorfullhash}{e33e2fde2278d986e8c670adfde66f0e}
+      \strng{authorfullhashraw}{e33e2fde2278d986e8c670adfde66f0e}
+      \field{sortinit}{v}
+      \field{sortinithash}{afb52128e5b4dc4b843768c0113d673b}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Marketing Research}
+      \field{number}{1}
+      \field{title}{When high-similarity copycats lose and moderate-similarity copycats gain: The impact of comparative evaluation}
+      \field{volume}{49}
+      \field{year}{2012}
+      \field{dateera}{ce}
+      \field{pages}{83\bibrangedash 91}
+      \range{pages}{9}
+      \verb{doi}
+      \verb 10.1509/jmr.08.0405
+      \endverb
+    \endentry
+    \entry{wilson1927}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=97c17720b08538db4ed8190a1c7bee58}{%
+           family={Wilson},
+           familyi={W\bibinitperiod},
+           given={Edwin\bibnamedelima B.},
+           giveni={E\bibinitperiod\bibinitdelim B\bibinitperiod}}}%
+      }
+      \strng{namehash}{97c17720b08538db4ed8190a1c7bee58}
+      \strng{fullhash}{97c17720b08538db4ed8190a1c7bee58}
+      \strng{fullhashraw}{97c17720b08538db4ed8190a1c7bee58}
+      \strng{bibnamehash}{97c17720b08538db4ed8190a1c7bee58}
+      \strng{authorbibnamehash}{97c17720b08538db4ed8190a1c7bee58}
+      \strng{authornamehash}{97c17720b08538db4ed8190a1c7bee58}
+      \strng{authorfullhash}{97c17720b08538db4ed8190a1c7bee58}
+      \strng{authorfullhashraw}{97c17720b08538db4ed8190a1c7bee58}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of the American Statistical Association}
+      \field{number}{158}
+      \field{title}{Probable inference, the law of succession, and statistical inference}
+      \field{volume}{22}
+      \field{year}{1927}
+      \field{dateera}{ce}
+      \field{pages}{209\bibrangedash 212}
+      \range{pages}{4}
+      \verb{doi}
+      \verb 10.1080/01621459.1927.10502953
+      \endverb
+    \endentry
+  \enddatalist
+  \datalist[entry]{apa/global//global/global/global}
+    \entry{bronnenberg2015}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=1a0a16d841db893b94c8027f65e26b22}{%
+           family={Bronnenberg},
+           familyi={B\bibinitperiod},
+           given={Bart\bibnamedelima J.},
+           giveni={B\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+        {{hash=e6df3e1bdc4bf5bcb7a005f3a7f8b607}{%
+           family={Dubé},
+           familyi={D\bibinitperiod},
+           given={Jean-Pierre},
+           giveni={J\bibinithyphendelim P\bibinitperiod}}}%
+        {{hash=7f632dc67b8bd2566eae625ec44fafd0}{%
+           family={Gentzkow},
+           familyi={G\bibinitperiod},
+           given={Matthew},
+           giveni={M\bibinitperiod}}}%
+        {{hash=9c79dd8f85eed6a02cd9ccbc44c47c51}{%
+           family={Shapiro},
+           familyi={S\bibinitperiod},
+           given={Jesse\bibnamedelima M.},
+           giveni={J\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+      }
+      \strng{namehash}{15709f8c62c660615687a9bb74eb2d5d}
+      \strng{fullhash}{bbf793b9844d9538535e3e80917a67c2}
+      \strng{fullhashraw}{bbf793b9844d9538535e3e80917a67c2}
+      \strng{bibnamehash}{bbf793b9844d9538535e3e80917a67c2}
+      \strng{authorbibnamehash}{bbf793b9844d9538535e3e80917a67c2}
+      \strng{authornamehash}{15709f8c62c660615687a9bb74eb2d5d}
+      \strng{authorfullhash}{bbf793b9844d9538535e3e80917a67c2}
+      \strng{authorfullhashraw}{bbf793b9844d9538535e3e80917a67c2}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{The Quarterly Journal of Economics}
+      \field{number}{4}
+      \field{title}{Do pharmacists buy {Bayer}? {Informed} shoppers and the brand premium}
+      \field{volume}{130}
+      \field{year}{2015}
+      \field{dateera}{ce}
+      \field{pages}{1669\bibrangedash 1726}
+      \range{pages}{58}
+      \verb{doi}
+      \verb 10.1093/qje/qjv024
+      \endverb
+    \endentry
+    \entry{cameron2015}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=dab37900e0b3d1bbd6b945d99fef4b06}{%
+           family={Cameron},
+           familyi={C\bibinitperiod},
+           given={A.\bibnamedelimi Colin},
+           giveni={A\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
+        {{hash=666ff5de6a44e31611322ad1b6ddf9d3}{%
+           family={Miller},
+           familyi={M\bibinitperiod},
+           given={Douglas\bibnamedelima L.},
+           giveni={D\bibinitperiod\bibinitdelim L\bibinitperiod}}}%
+      }
+      \strng{namehash}{4812b38c4bb59442f6ac89330a8f3370}
+      \strng{fullhash}{4812b38c4bb59442f6ac89330a8f3370}
+      \strng{fullhashraw}{4812b38c4bb59442f6ac89330a8f3370}
+      \strng{bibnamehash}{4812b38c4bb59442f6ac89330a8f3370}
+      \strng{authorbibnamehash}{4812b38c4bb59442f6ac89330a8f3370}
+      \strng{authornamehash}{4812b38c4bb59442f6ac89330a8f3370}
+      \strng{authorfullhash}{4812b38c4bb59442f6ac89330a8f3370}
+      \strng{authorfullhashraw}{4812b38c4bb59442f6ac89330a8f3370}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Human Resources}
+      \field{number}{2}
+      \field{title}{A practitioner's guide to cluster-robust inference}
+      \field{volume}{50}
+      \field{year}{2015}
+      \field{dateera}{ce}
+      \field{pages}{317\bibrangedash 372}
+      \range{pages}{56}
+      \verb{doi}
+      \verb 10.3368/jhr.50.2.317
+      \endverb
+    \endentry
+    \entry{cohen1960}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=eaad07ee1c6ef93a9308150f12c3c2eb}{%
+           family={Cohen},
+           familyi={C\bibinitperiod},
+           given={Jacob},
+           giveni={J\bibinitperiod}}}%
+      }
+      \strng{namehash}{eaad07ee1c6ef93a9308150f12c3c2eb}
+      \strng{fullhash}{eaad07ee1c6ef93a9308150f12c3c2eb}
+      \strng{fullhashraw}{eaad07ee1c6ef93a9308150f12c3c2eb}
+      \strng{bibnamehash}{eaad07ee1c6ef93a9308150f12c3c2eb}
+      \strng{authorbibnamehash}{eaad07ee1c6ef93a9308150f12c3c2eb}
+      \strng{authornamehash}{eaad07ee1c6ef93a9308150f12c3c2eb}
+      \strng{authorfullhash}{eaad07ee1c6ef93a9308150f12c3c2eb}
+      \strng{authorfullhashraw}{eaad07ee1c6ef93a9308150f12c3c2eb}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Educational and Psychological Measurement}
+      \field{number}{1}
+      \field{title}{A coefficient of agreement for nominal scales}
+      \field{volume}{20}
+      \field{year}{1960}
+      \field{dateera}{ce}
+      \field{pages}{37\bibrangedash 46}
+      \range{pages}{10}
+      \verb{doi}
+      \verb 10.1177/001316446002000104
+      \endverb
+    \endentry
+    \entry{corrado2009}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=9f0b91e94133636949a9f98622de0fbf}{%
+           family={Corrado},
+           familyi={C\bibinitperiod},
+           given={Carol},
+           giveni={C\bibinitperiod}}}%
+        {{hash=6c12050b89b6beb9c654d3c52ea8fff6}{%
+           family={Hulten},
+           familyi={H\bibinitperiod},
+           given={Charles},
+           giveni={C\bibinitperiod}}}%
+        {{hash=e7c5d0a53ff5b3ef31e5f58e6054750e}{%
+           family={Sichel},
+           familyi={S\bibinitperiod},
+           given={Daniel},
+           giveni={D\bibinitperiod}}}%
+      }
+      \strng{namehash}{bba10909146ed42ded3e30095adb8626}
+      \strng{fullhash}{87e2c6e0b0db2cea1915dc85fc843832}
+      \strng{fullhashraw}{87e2c6e0b0db2cea1915dc85fc843832}
+      \strng{bibnamehash}{87e2c6e0b0db2cea1915dc85fc843832}
+      \strng{authorbibnamehash}{87e2c6e0b0db2cea1915dc85fc843832}
+      \strng{authornamehash}{bba10909146ed42ded3e30095adb8626}
+      \strng{authorfullhash}{87e2c6e0b0db2cea1915dc85fc843832}
+      \strng{authorfullhashraw}{87e2c6e0b0db2cea1915dc85fc843832}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Review of Income and Wealth}
+      \field{number}{3}
+      \field{title}{Intangible capital and {U.S.} economic growth}
+      \field{volume}{55}
+      \field{year}{2009}
+      \field{dateera}{ce}
+      \field{pages}{661\bibrangedash 685}
+      \range{pages}{25}
+      \verb{doi}
+      \verb 10.1111/j.1475-4991.2009.00343.x
+      \endverb
+    \endentry
+    \entry{coty2020}{report}{}{}
+      \name{author}{1}{}{%
+        {{hash=b170c51017f673d45c4fd971176eeff5}{%
+           family={{Coty Inc.}},
+           familyi={C\bibinitperiod}}}%
+      }
+      \list{institution}{2}{%
+        {U.S. Securities}%
+        {Exchange Commission}%
+      }
+      \strng{namehash}{b170c51017f673d45c4fd971176eeff5}
+      \strng{fullhash}{b170c51017f673d45c4fd971176eeff5}
+      \strng{fullhashraw}{b170c51017f673d45c4fd971176eeff5}
+      \strng{bibnamehash}{b170c51017f673d45c4fd971176eeff5}
+      \strng{authorbibnamehash}{b170c51017f673d45c4fd971176eeff5}
+      \strng{authornamehash}{b170c51017f673d45c4fd971176eeff5}
+      \strng{authorfullhash}{b170c51017f673d45c4fd971176eeff5}
+      \strng{authorfullhashraw}{b170c51017f673d45c4fd971176eeff5}
+      \field{extraname}{1}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Form 10-{K} for the fiscal year ended {June} 30, 2020}
+      \field{year}{2020}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://www.sec.gov/Archives/edgar/data/1024305/000102430520000084/coty-20200630.htm
+      \endverb
+      \verb{url}
+      \verb https://www.sec.gov/Archives/edgar/data/1024305/000102430520000084/coty-20200630.htm
+      \endverb
+    \endentry
+    \entry{coty2022}{report}{}{}
+      \name{author}{1}{}{%
+        {{hash=b170c51017f673d45c4fd971176eeff5}{%
+           family={{Coty Inc.}},
+           familyi={C\bibinitperiod}}}%
+      }
+      \list{institution}{2}{%
+        {U.S. Securities}%
+        {Exchange Commission}%
+      }
+      \strng{namehash}{b170c51017f673d45c4fd971176eeff5}
+      \strng{fullhash}{b170c51017f673d45c4fd971176eeff5}
+      \strng{fullhashraw}{b170c51017f673d45c4fd971176eeff5}
+      \strng{bibnamehash}{b170c51017f673d45c4fd971176eeff5}
+      \strng{authorbibnamehash}{b170c51017f673d45c4fd971176eeff5}
+      \strng{authornamehash}{b170c51017f673d45c4fd971176eeff5}
+      \strng{authorfullhash}{b170c51017f673d45c4fd971176eeff5}
+      \strng{authorfullhashraw}{b170c51017f673d45c4fd971176eeff5}
+      \field{extraname}{2}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Form 10-{K} for the fiscal year ended {June} 30, 2022}
+      \field{year}{2022}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://www.sec.gov/Archives/edgar/data/1024305/000102430522000053/coty-20220630.htm
+      \endverb
+      \verb{url}
+      \verb https://www.sec.gov/Archives/edgar/data/1024305/000102430522000053/coty-20220630.htm
+      \endverb
+    \endentry
+    \entry{coty2023}{report}{}{}
+      \name{author}{1}{}{%
+        {{hash=b170c51017f673d45c4fd971176eeff5}{%
+           family={{Coty Inc.}},
+           familyi={C\bibinitperiod}}}%
+      }
+      \list{institution}{2}{%
+        {U.S. Securities}%
+        {Exchange Commission}%
+      }
+      \strng{namehash}{b170c51017f673d45c4fd971176eeff5}
+      \strng{fullhash}{b170c51017f673d45c4fd971176eeff5}
+      \strng{fullhashraw}{b170c51017f673d45c4fd971176eeff5}
+      \strng{bibnamehash}{b170c51017f673d45c4fd971176eeff5}
+      \strng{authorbibnamehash}{b170c51017f673d45c4fd971176eeff5}
+      \strng{authornamehash}{b170c51017f673d45c4fd971176eeff5}
+      \strng{authorfullhash}{b170c51017f673d45c4fd971176eeff5}
+      \strng{authorfullhashraw}{b170c51017f673d45c4fd971176eeff5}
+      \field{extraname}{3}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Form 10-{K} for the fiscal year ended {June} 30, 2023}
+      \field{year}{2023}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://www.sec.gov/Archives/edgar/data/1024305/000102430523000060/coty-20230630.htm
+      \endverb
+      \verb{url}
+      \verb https://www.sec.gov/Archives/edgar/data/1024305/000102430523000060/coty-20230630.htm
+      \endverb
+    \endentry
+    \entry{coty2025r}{report}{}{}
+      \name{author}{1}{}{%
+        {{hash=b170c51017f673d45c4fd971176eeff5}{%
+           family={{Coty Inc.}},
+           familyi={C\bibinitperiod}}}%
+      }
+      \list{institution}{2}{%
+        {U.S. Securities}%
+        {Exchange Commission}%
+      }
+      \strng{namehash}{b170c51017f673d45c4fd971176eeff5}
+      \strng{fullhash}{b170c51017f673d45c4fd971176eeff5}
+      \strng{fullhashraw}{b170c51017f673d45c4fd971176eeff5}
+      \strng{bibnamehash}{b170c51017f673d45c4fd971176eeff5}
+      \strng{authorbibnamehash}{b170c51017f673d45c4fd971176eeff5}
+      \strng{authornamehash}{b170c51017f673d45c4fd971176eeff5}
+      \strng{authorfullhash}{b170c51017f673d45c4fd971176eeff5}
+      \strng{authorfullhashraw}{b170c51017f673d45c4fd971176eeff5}
+      \field{extraname}{4}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradate}{1}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Coty reports {Q3} results and shares multi-pronged plan of attack to fuel momentum in {FY26} and beyond ({Exhibit} 99.1 to {Form} 8-{K})}
+      \field{year}{2025}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://www.sec.gov/Archives/edgar/data/1024305/000102430525000015/exhibit991-earningsrelease.htm
+      \endverb
+      \verb{url}
+      \verb https://www.sec.gov/Archives/edgar/data/1024305/000102430525000015/exhibit991-earningsrelease.htm
+      \endverb
+    \endentry
+    \entry{coty2025k}{report}{}{}
+      \name{author}{1}{}{%
+        {{hash=b170c51017f673d45c4fd971176eeff5}{%
+           family={{Coty Inc.}},
+           familyi={C\bibinitperiod}}}%
+      }
+      \list{institution}{2}{%
+        {U.S. Securities}%
+        {Exchange Commission}%
+      }
+      \strng{namehash}{b170c51017f673d45c4fd971176eeff5}
+      \strng{fullhash}{b170c51017f673d45c4fd971176eeff5}
+      \strng{fullhashraw}{b170c51017f673d45c4fd971176eeff5}
+      \strng{bibnamehash}{b170c51017f673d45c4fd971176eeff5}
+      \strng{authorbibnamehash}{b170c51017f673d45c4fd971176eeff5}
+      \strng{authornamehash}{b170c51017f673d45c4fd971176eeff5}
+      \strng{authorfullhash}{b170c51017f673d45c4fd971176eeff5}
+      \strng{authorfullhashraw}{b170c51017f673d45c4fd971176eeff5}
+      \field{extraname}{5}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradate}{2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Form 10-{K} for the fiscal year ended {June} 30, 2025}
+      \field{year}{2025}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://www.sec.gov/Archives/edgar/data/1024305/000102430525000030/coty-20250630.htm
+      \endverb
+      \verb{url}
+      \verb https://www.sec.gov/Archives/edgar/data/1024305/000102430525000030/coty-20250630.htm
+      \endverb
+    \endentry
+    \entry{coty2025q}{report}{}{}
+      \name{author}{1}{}{%
+        {{hash=b170c51017f673d45c4fd971176eeff5}{%
+           family={{Coty Inc.}},
+           familyi={C\bibinitperiod}}}%
+      }
+      \list{institution}{2}{%
+        {U.S. Securities}%
+        {Exchange Commission}%
+      }
+      \strng{namehash}{b170c51017f673d45c4fd971176eeff5}
+      \strng{fullhash}{b170c51017f673d45c4fd971176eeff5}
+      \strng{fullhashraw}{b170c51017f673d45c4fd971176eeff5}
+      \strng{bibnamehash}{b170c51017f673d45c4fd971176eeff5}
+      \strng{authorbibnamehash}{b170c51017f673d45c4fd971176eeff5}
+      \strng{authornamehash}{b170c51017f673d45c4fd971176eeff5}
+      \strng{authorfullhash}{b170c51017f673d45c4fd971176eeff5}
+      \strng{authorfullhashraw}{b170c51017f673d45c4fd971176eeff5}
+      \field{extraname}{6}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradate}{3}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Form 10-{Q} for the quarterly period ended {March} 31, 2025}
+      \field{year}{2025}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://www.sec.gov/Archives/edgar/data/1024305/000102430525000018/coty-20250331.htm
+      \endverb
+      \verb{url}
+      \verb https://www.sec.gov/Archives/edgar/data/1024305/000102430525000018/coty-20250331.htm
+      \endverb
+    \endentry
+    \entry{coty2025p}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=b170c51017f673d45c4fd971176eeff5}{%
+           family={{Coty Inc.}},
+           familyi={C\bibinitperiod}}}%
+      }
+      \strng{namehash}{b170c51017f673d45c4fd971176eeff5}
+      \strng{fullhash}{b170c51017f673d45c4fd971176eeff5}
+      \strng{fullhashraw}{b170c51017f673d45c4fd971176eeff5}
+      \strng{bibnamehash}{b170c51017f673d45c4fd971176eeff5}
+      \strng{authorbibnamehash}{b170c51017f673d45c4fd971176eeff5}
+      \strng{authornamehash}{b170c51017f673d45c4fd971176eeff5}
+      \strng{authorfullhash}{b170c51017f673d45c4fd971176eeff5}
+      \strng{authorfullhashraw}{b170c51017f673d45c4fd971176eeff5}
+      \field{extraname}{7}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradate}{4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{21}
+      \field{month}{3}
+      \field{title}{Coty divests stake in {SKKN BY KIM}}
+      \field{year}{2025}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://coty.com/news/coty-divests-stake-in-skkn-by-kim
+      \endverb
+      \verb{url}
+      \verb https://coty.com/news/coty-divests-stake-in-skkn-by-kim
+      \endverb
+    \endentry
+    \entry{csardi2006}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=3e4d92ed8fce24d205b7f4680b98f81c}{%
+           family={Csárdi},
+           familyi={C\bibinitperiod},
+           given={Gábor},
+           giveni={G\bibinitperiod}}}%
+        {{hash=83e5f0107d170f4cdc9184b9d2c4a52d}{%
+           family={Nepusz},
+           familyi={N\bibinitperiod},
+           given={Tamás},
+           giveni={T\bibinitperiod}}}%
+      }
+      \strng{namehash}{fc4f0b58bcaced4814f08c7000a61c45}
+      \strng{fullhash}{fc4f0b58bcaced4814f08c7000a61c45}
+      \strng{fullhashraw}{fc4f0b58bcaced4814f08c7000a61c45}
+      \strng{bibnamehash}{fc4f0b58bcaced4814f08c7000a61c45}
+      \strng{authorbibnamehash}{fc4f0b58bcaced4814f08c7000a61c45}
+      \strng{authornamehash}{fc4f0b58bcaced4814f08c7000a61c45}
+      \strng{authorfullhash}{fc4f0b58bcaced4814f08c7000a61c45}
+      \strng{authorfullhashraw}{fc4f0b58bcaced4814f08c7000a61c45}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{InterJournal}
+      \field{title}{The igraph software package for complex network research}
+      \field{volume}{Complex Systems}
+      \field{year}{2006}
+      \field{dateera}{ce}
+      \field{pages}{1695}
+      \range{pages}{1}
+      \verb{urlraw}
+      \verb https://igraph.org
+      \endverb
+      \verb{url}
+      \verb https://igraph.org
+      \endverb
+    \endentry
+    \entry{deloitte805}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=370c2482dacb3fffbd4043cfca5674fe}{%
+           family={{Deloitte}},
+           familyi={D\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {Deloitte Accounting Research Tool}%
+      }
+      \strng{namehash}{370c2482dacb3fffbd4043cfca5674fe}
+      \strng{fullhash}{370c2482dacb3fffbd4043cfca5674fe}
+      \strng{fullhashraw}{370c2482dacb3fffbd4043cfca5674fe}
+      \strng{bibnamehash}{370c2482dacb3fffbd4043cfca5674fe}
+      \strng{authorbibnamehash}{370c2482dacb3fffbd4043cfca5674fe}
+      \strng{authornamehash}{370c2482dacb3fffbd4043cfca5674fe}
+      \strng{authorfullhash}{370c2482dacb3fffbd4043cfca5674fe}
+      \strng{authorfullhashraw}{370c2482dacb3fffbd4043cfca5674fe}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{labeldatesource}{nodate}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Business combinations: Recognizing and measuring the identifiable assets acquired and liabilities assumed ({ASC} 805-20)}
+      \verb{urlraw}
+      \verb https://dart.deloitte.com/USDART/home/codification/broad-transactions/asc805-10/roadmap-business-combinations/chapter-4-recognizing-measuring-identifiable-assets/4-10-intangible-assets
+      \endverb
+      \verb{url}
+      \verb https://dart.deloitte.com/USDART/home/codification/broad-transactions/asc805-10/roadmap-business-combinations/chapter-4-recognizing-measuring-identifiable-assets/4-10-intangible-assets
+      \endverb
+    \endentry
+    \entry{edgartools}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=04fa6f8ac7a71a44bb309ba0148ff0d4}{%
+           family={{EdgarTools}},
+           familyi={E\bibinitperiod}}}%
+      }
+      \strng{namehash}{04fa6f8ac7a71a44bb309ba0148ff0d4}
+      \strng{fullhash}{04fa6f8ac7a71a44bb309ba0148ff0d4}
+      \strng{fullhashraw}{04fa6f8ac7a71a44bb309ba0148ff0d4}
+      \strng{bibnamehash}{04fa6f8ac7a71a44bb309ba0148ff0d4}
+      \strng{authorbibnamehash}{04fa6f8ac7a71a44bb309ba0148ff0d4}
+      \strng{authornamehash}{04fa6f8ac7a71a44bb309ba0148ff0d4}
+      \strng{authorfullhash}{04fa6f8ac7a71a44bb309ba0148ff0d4}
+      \strng{authorfullhashraw}{04fa6f8ac7a71a44bb309ba0148ff0d4}
+      \field{sortinit}{E}
+      \field{sortinithash}{8da8a182d344d5b9047633dfc0cc9131}
+      \field{labeldatesource}{nodate}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Coty ({COTY}) goodwill and intangibles (2016--2026 10-{K})}
+      \verb{urlraw}
+      \verb https://app.edgar.tools/companies/COTY/disclosures/goodwill-intangibles
+      \endverb
+      \verb{url}
+      \verb https://app.edgar.tools/companies/COTY/disclosures/goodwill-intangibles
+      \endverb
+    \endentry
+    \entry{efron1979}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=5470455fc7dceb3ccf6db38cb22a113d}{%
+           family={Efron},
+           familyi={E\bibinitperiod},
+           given={Bradley},
+           giveni={B\bibinitperiod}}}%
+      }
+      \strng{namehash}{5470455fc7dceb3ccf6db38cb22a113d}
+      \strng{fullhash}{5470455fc7dceb3ccf6db38cb22a113d}
+      \strng{fullhashraw}{5470455fc7dceb3ccf6db38cb22a113d}
+      \strng{bibnamehash}{5470455fc7dceb3ccf6db38cb22a113d}
+      \strng{authorbibnamehash}{5470455fc7dceb3ccf6db38cb22a113d}
+      \strng{authornamehash}{5470455fc7dceb3ccf6db38cb22a113d}
+      \strng{authorfullhash}{5470455fc7dceb3ccf6db38cb22a113d}
+      \strng{authorfullhashraw}{5470455fc7dceb3ccf6db38cb22a113d}
+      \field{sortinit}{E}
+      \field{sortinithash}{8da8a182d344d5b9047633dfc0cc9131}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{The Annals of Statistics}
+      \field{number}{1}
+      \field{title}{Bootstrap methods: Another look at the jackknife}
+      \field{volume}{7}
+      \field{year}{1979}
+      \field{dateera}{ce}
+      \field{pages}{1\bibrangedash 26}
+      \range{pages}{26}
+      \verb{doi}
+      \verb 10.1214/aos/1176344552
+      \endverb
+    \endentry
+    \entry{elberse2012}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=a2083e649c10a7111a6bd84c89cb6bae}{%
+           family={Elberse},
+           familyi={E\bibinitperiod},
+           given={Anita},
+           giveni={A\bibinitperiod}}}%
+        {{hash=cc9b1ebdd4fd9b06a6fe0b5e61e233ee}{%
+           family={Verleun},
+           familyi={V\bibinitperiod},
+           given={Jeroen},
+           giveni={J\bibinitperiod}}}%
+      }
+      \strng{namehash}{dc62c5676d101ef2b0ffed2a6af7eccc}
+      \strng{fullhash}{dc62c5676d101ef2b0ffed2a6af7eccc}
+      \strng{fullhashraw}{dc62c5676d101ef2b0ffed2a6af7eccc}
+      \strng{bibnamehash}{dc62c5676d101ef2b0ffed2a6af7eccc}
+      \strng{authorbibnamehash}{dc62c5676d101ef2b0ffed2a6af7eccc}
+      \strng{authornamehash}{dc62c5676d101ef2b0ffed2a6af7eccc}
+      \strng{authorfullhash}{dc62c5676d101ef2b0ffed2a6af7eccc}
+      \strng{authorfullhashraw}{dc62c5676d101ef2b0ffed2a6af7eccc}
+      \field{sortinit}{E}
+      \field{sortinithash}{8da8a182d344d5b9047633dfc0cc9131}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Advertising Research}
+      \field{number}{2}
+      \field{title}{The economic value of celebrity endorsements}
+      \field{volume}{52}
+      \field{year}{2012}
+      \field{dateera}{ce}
+      \field{pages}{149\bibrangedash 165}
+      \range{pages}{17}
+      \verb{doi}
+      \verb 10.2501/JAR-52-2-149-165
+      \endverb
+    \endentry
+    \entry{elf2024}{report}{}{}
+      \name{author}{1}{}{%
+        {{hash=3fd3455c3da1f033238d2357f4bdbbb9}{%
+           family={{e.l.f. Beauty, Inc.}},
+           familyi={e\bibinitperiod}}}%
+      }
+      \list{institution}{2}{%
+        {U.S. Securities}%
+        {Exchange Commission}%
+      }
+      \strng{namehash}{3fd3455c3da1f033238d2357f4bdbbb9}
+      \strng{fullhash}{3fd3455c3da1f033238d2357f4bdbbb9}
+      \strng{fullhashraw}{3fd3455c3da1f033238d2357f4bdbbb9}
+      \strng{bibnamehash}{3fd3455c3da1f033238d2357f4bdbbb9}
+      \strng{authorbibnamehash}{3fd3455c3da1f033238d2357f4bdbbb9}
+      \strng{authornamehash}{3fd3455c3da1f033238d2357f4bdbbb9}
+      \strng{authorfullhash}{3fd3455c3da1f033238d2357f4bdbbb9}
+      \strng{authorfullhashraw}{3fd3455c3da1f033238d2357f4bdbbb9}
+      \field{extraname}{1}
+      \field{sortinit}{e}
+      \field{sortinithash}{8da8a182d344d5b9047633dfc0cc9131}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Form 10-{K} for the fiscal year ended {March} 31, 2024}
+      \field{year}{2024}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://www.sec.gov/Archives/edgar/data/1600033/000160003324000020/elf-20240331.htm
+      \endverb
+      \verb{url}
+      \verb https://www.sec.gov/Archives/edgar/data/1600033/000160003324000020/elf-20240331.htm
+      \endverb
+    \endentry
+    \entry{elf2026}{report}{}{}
+      \name{author}{1}{}{%
+        {{hash=3fd3455c3da1f033238d2357f4bdbbb9}{%
+           family={{e.l.f. Beauty, Inc.}},
+           familyi={e\bibinitperiod}}}%
+      }
+      \list{institution}{2}{%
+        {U.S. Securities}%
+        {Exchange Commission}%
+      }
+      \strng{namehash}{3fd3455c3da1f033238d2357f4bdbbb9}
+      \strng{fullhash}{3fd3455c3da1f033238d2357f4bdbbb9}
+      \strng{fullhashraw}{3fd3455c3da1f033238d2357f4bdbbb9}
+      \strng{bibnamehash}{3fd3455c3da1f033238d2357f4bdbbb9}
+      \strng{authorbibnamehash}{3fd3455c3da1f033238d2357f4bdbbb9}
+      \strng{authornamehash}{3fd3455c3da1f033238d2357f4bdbbb9}
+      \strng{authorfullhash}{3fd3455c3da1f033238d2357f4bdbbb9}
+      \strng{authorfullhashraw}{3fd3455c3da1f033238d2357f4bdbbb9}
+      \field{extraname}{2}
+      \field{sortinit}{e}
+      \field{sortinithash}{8da8a182d344d5b9047633dfc0cc9131}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Form 10-{K} for the fiscal year ended {March} 31, 2026}
+      \field{year}{2026}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://www.sec.gov/Archives/edgar/data/1600033/000160003326000020/elf-20260331.htm
+      \endverb
+      \verb{url}
+      \verb https://www.sec.gov/Archives/edgar/data/1600033/000160003326000020/elf-20260331.htm
+      \endverb
+    \endentry
+    \entry{eu2019}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=a1b813a6e85874b4c945aec2cdbea74c}{%
+           family={{European Commission}},
+           familyi={E\bibinitperiod}}}%
+      }
+      \strng{namehash}{a1b813a6e85874b4c945aec2cdbea74c}
+      \strng{fullhash}{a1b813a6e85874b4c945aec2cdbea74c}
+      \strng{fullhashraw}{a1b813a6e85874b4c945aec2cdbea74c}
+      \strng{bibnamehash}{a1b813a6e85874b4c945aec2cdbea74c}
+      \strng{authorbibnamehash}{a1b813a6e85874b4c945aec2cdbea74c}
+      \strng{authornamehash}{a1b813a6e85874b4c945aec2cdbea74c}
+      \strng{authorfullhash}{a1b813a6e85874b4c945aec2cdbea74c}
+      \strng{authorfullhashraw}{a1b813a6e85874b4c945aec2cdbea74c}
+      \field{sortinit}{E}
+      \field{sortinithash}{8da8a182d344d5b9047633dfc0cc9131}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Commission Decision ({EU}) 2019/701 of 5 {April} 2019 establishing a glossary of common ingredient names for use in the labelling of cosmetic products}
+      \field{year}{2019}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://www.legislation.gov.uk/eudn/2019/701
+      \endverb
+      \verb{url}
+      \verb https://www.legislation.gov.uk/eudn/2019/701
+      \endverb
+    \endentry
+    \entry{eu2009}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=d0baa957acb6522d22e3251a428fe067}{%
+           family={{European Parliament and Council of the European Union}},
+           familyi={E\bibinitperiod}}}%
+      }
+      \strng{namehash}{d0baa957acb6522d22e3251a428fe067}
+      \strng{fullhash}{d0baa957acb6522d22e3251a428fe067}
+      \strng{fullhashraw}{d0baa957acb6522d22e3251a428fe067}
+      \strng{bibnamehash}{d0baa957acb6522d22e3251a428fe067}
+      \strng{authorbibnamehash}{d0baa957acb6522d22e3251a428fe067}
+      \strng{authornamehash}{d0baa957acb6522d22e3251a428fe067}
+      \strng{authorfullhash}{d0baa957acb6522d22e3251a428fe067}
+      \strng{authorfullhashraw}{d0baa957acb6522d22e3251a428fe067}
+      \field{sortinit}{E}
+      \field{sortinithash}{8da8a182d344d5b9047633dfc0cc9131}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Article 19}
+      \field{title}{Regulation ({EC}) No 1223/2009 of the {European} {Parliament} and of the {Council} of 30 {November} 2009 on cosmetic products}
+      \field{year}{2009}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://www.legislation.gov.uk/eur/2009/1223/article/19
+      \endverb
+      \verb{url}
+      \verb https://www.legislation.gov.uk/eur/2009/1223/article/19
+      \endverb
+    \endentry
+    \entry{fisher1935}{book}{}{}
+      \name{author}{1}{}{%
+        {{hash=080c7b813993bf6086f25dc255091c25}{%
+           family={Fisher},
+           familyi={F\bibinitperiod},
+           given={Ronald\bibnamedelima A.},
+           giveni={R\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+      }
+      \list{publisher}{2}{%
+        {Oliver}%
+        {Boyd}%
+      }
+      \strng{namehash}{080c7b813993bf6086f25dc255091c25}
+      \strng{fullhash}{080c7b813993bf6086f25dc255091c25}
+      \strng{fullhashraw}{080c7b813993bf6086f25dc255091c25}
+      \strng{bibnamehash}{080c7b813993bf6086f25dc255091c25}
+      \strng{authorbibnamehash}{080c7b813993bf6086f25dc255091c25}
+      \strng{authornamehash}{080c7b813993bf6086f25dc255091c25}
+      \strng{authorfullhash}{080c7b813993bf6086f25dc255091c25}
+      \strng{authorfullhashraw}{080c7b813993bf6086f25dc255091c25}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{The design of experiments}
+      \field{year}{1935}
+      \field{dateera}{ce}
+    \endentry
+    \entry{fruchterman1991}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=a72c875c142170d4c53576d7fc2b25df}{%
+           family={Fruchterman},
+           familyi={F\bibinitperiod},
+           given={Thomas\bibnamedelimb M.\bibnamedelimi J.},
+           giveni={T\bibinitperiod\bibinitdelim M\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+        {{hash=06c53f3845904f305d3403e11f5be10b}{%
+           family={Reingold},
+           familyi={R\bibinitperiod},
+           given={Edward\bibnamedelima M.},
+           giveni={E\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+      }
+      \strng{namehash}{78c144607d6baed0c12772c6ee60d847}
+      \strng{fullhash}{78c144607d6baed0c12772c6ee60d847}
+      \strng{fullhashraw}{78c144607d6baed0c12772c6ee60d847}
+      \strng{bibnamehash}{78c144607d6baed0c12772c6ee60d847}
+      \strng{authorbibnamehash}{78c144607d6baed0c12772c6ee60d847}
+      \strng{authornamehash}{78c144607d6baed0c12772c6ee60d847}
+      \strng{authorfullhash}{78c144607d6baed0c12772c6ee60d847}
+      \strng{authorfullhashraw}{78c144607d6baed0c12772c6ee60d847}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Software: Practice and Experience}
+      \field{number}{11}
+      \field{title}{Graph drawing by force-directed placement}
+      \field{volume}{21}
+      \field{year}{1991}
+      \field{dateera}{ce}
+      \field{pages}{1129\bibrangedash 1164}
+      \range{pages}{36}
+      \verb{doi}
+      \verb 10.1002/spe.4380211102
+      \endverb
+    \endentry
+    \entry{hoberg2016}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=308d431331a128b2d8e25f8c9a22732f}{%
+           family={Hoberg},
+           familyi={H\bibinitperiod},
+           given={Gerard},
+           giveni={G\bibinitperiod}}}%
+        {{hash=69ae15c30b6a8f2c495fc85748d2c9df}{%
+           family={Phillips},
+           familyi={P\bibinitperiod},
+           given={Gordon},
+           giveni={G\bibinitperiod}}}%
+      }
+      \strng{namehash}{db5ba7a8a03b659f30c1ebe6d31688a2}
+      \strng{fullhash}{db5ba7a8a03b659f30c1ebe6d31688a2}
+      \strng{fullhashraw}{db5ba7a8a03b659f30c1ebe6d31688a2}
+      \strng{bibnamehash}{db5ba7a8a03b659f30c1ebe6d31688a2}
+      \strng{authorbibnamehash}{db5ba7a8a03b659f30c1ebe6d31688a2}
+      \strng{authornamehash}{db5ba7a8a03b659f30c1ebe6d31688a2}
+      \strng{authorfullhash}{db5ba7a8a03b659f30c1ebe6d31688a2}
+      \strng{authorfullhashraw}{db5ba7a8a03b659f30c1ebe6d31688a2}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Political Economy}
+      \field{number}{5}
+      \field{title}{Text-based network industries and endogenous product differentiation}
+      \field{volume}{124}
+      \field{year}{2016}
+      \field{dateera}{ce}
+      \field{pages}{1423\bibrangedash 1465}
+      \range{pages}{43}
+      \verb{doi}
+      \verb 10.1086/688176
+      \endverb
+    \endentry
+    \entry{hubert1985}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=d5d1d02dd8d174f83c61ea441c89cba6}{%
+           family={Hubert},
+           familyi={H\bibinitperiod},
+           given={Lawrence},
+           giveni={L\bibinitperiod}}}%
+        {{hash=baebbb2356b9e79fc400b332e197f628}{%
+           family={Arabie},
+           familyi={A\bibinitperiod},
+           given={Phipps},
+           giveni={P\bibinitperiod}}}%
+      }
+      \strng{namehash}{fa62d725515e6d56c25bb670992fc030}
+      \strng{fullhash}{fa62d725515e6d56c25bb670992fc030}
+      \strng{fullhashraw}{fa62d725515e6d56c25bb670992fc030}
+      \strng{bibnamehash}{fa62d725515e6d56c25bb670992fc030}
+      \strng{authorbibnamehash}{fa62d725515e6d56c25bb670992fc030}
+      \strng{authornamehash}{fa62d725515e6d56c25bb670992fc030}
+      \strng{authorfullhash}{fa62d725515e6d56c25bb670992fc030}
+      \strng{authorfullhashraw}{fa62d725515e6d56c25bb670992fc030}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Classification}
+      \field{number}{1}
+      \field{title}{Comparing partitions}
+      \field{volume}{2}
+      \field{year}{1985}
+      \field{dateera}{ce}
+      \field{pages}{193\bibrangedash 218}
+      \range{pages}{26}
+      \verb{doi}
+      \verb 10.1007/BF01908075
+      \endverb
+    \endentry
+    \entry{glossmargin}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=c39c3ce62eada5dafde07fb00e28bfed}{%
+           family={Ibnat},
+           familyi={I\bibinitperiod},
+           given={Nahian},
+           giveni={N\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {GitHub}%
+      }
+      \strng{namehash}{c39c3ce62eada5dafde07fb00e28bfed}
+      \strng{fullhash}{c39c3ce62eada5dafde07fb00e28bfed}
+      \strng{fullhashraw}{c39c3ce62eada5dafde07fb00e28bfed}
+      \strng{bibnamehash}{c39c3ce62eada5dafde07fb00e28bfed}
+      \strng{authorbibnamehash}{c39c3ce62eada5dafde07fb00e28bfed}
+      \strng{authornamehash}{c39c3ce62eada5dafde07fb00e28bfed}
+      \strng{authorfullhash}{c39c3ce62eada5dafde07fb00e28bfed}
+      \strng{authorfullhashraw}{c39c3ce62eada5dafde07fb00e28bfed}
+      \field{sortinit}{I}
+      \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Gloss Margin: Code, data and decision log}
+      \field{year}{2026}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://github.com/nahianibnat-2000/gloss-margin
+      \endverb
+      \verb{url}
+      \verb https://github.com/nahianibnat-2000/gloss-margin
+      \endverb
+    \endentry
+    \entry{inky2023}{dataset}{}{}
+      \name{author}{1}{}{%
+        {{hash=944d674d1c9a11c2d7cd215274e7329f}{%
+           family={Inky},
+           familyi={I\bibinitperiod},
+           given={Nady},
+           giveni={N\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Kaggle}%
+      }
+      \strng{namehash}{944d674d1c9a11c2d7cd215274e7329f}
+      \strng{fullhash}{944d674d1c9a11c2d7cd215274e7329f}
+      \strng{fullhashraw}{944d674d1c9a11c2d7cd215274e7329f}
+      \strng{bibnamehash}{944d674d1c9a11c2d7cd215274e7329f}
+      \strng{authorbibnamehash}{944d674d1c9a11c2d7cd215274e7329f}
+      \strng{authornamehash}{944d674d1c9a11c2d7cd215274e7329f}
+      \strng{authorfullhash}{944d674d1c9a11c2d7cd215274e7329f}
+      \strng{authorfullhashraw}{944d674d1c9a11c2d7cd215274e7329f}
+      \field{sortinit}{I}
+      \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Sephora products and skincare reviews}
+      \field{year}{2023}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://www.kaggle.com/datasets/nadyinky/sephora-products-and-skincare-reviews
+      \endverb
+      \verb{url}
+      \verb https://www.kaggle.com/datasets/nadyinky/sephora-products-and-skincare-reviews
+      \endverb
+    \endentry
+    \entry{jaccard1912}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=c4a98c7a2913792b5501ecdcb067315d}{%
+           family={Jaccard},
+           familyi={J\bibinitperiod},
+           given={Paul},
+           giveni={P\bibinitperiod}}}%
+      }
+      \strng{namehash}{c4a98c7a2913792b5501ecdcb067315d}
+      \strng{fullhash}{c4a98c7a2913792b5501ecdcb067315d}
+      \strng{fullhashraw}{c4a98c7a2913792b5501ecdcb067315d}
+      \strng{bibnamehash}{c4a98c7a2913792b5501ecdcb067315d}
+      \strng{authorbibnamehash}{c4a98c7a2913792b5501ecdcb067315d}
+      \strng{authornamehash}{c4a98c7a2913792b5501ecdcb067315d}
+      \strng{authorfullhash}{c4a98c7a2913792b5501ecdcb067315d}
+      \strng{authorfullhashraw}{c4a98c7a2913792b5501ecdcb067315d}
+      \field{sortinit}{J}
+      \field{sortinithash}{b2f54a9081ace9966a7cb9413811edb4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{New Phytologist}
+      \field{number}{2}
+      \field{title}{The distribution of the flora in the alpine zone}
+      \field{volume}{11}
+      \field{year}{1912}
+      \field{dateera}{ce}
+      \field{pages}{37\bibrangedash 50}
+      \range{pages}{14}
+      \verb{doi}
+      \verb 10.1111/j.1469-8137.1912.tb05611.x
+      \endverb
+    \endentry
+    \entry{kendall1938}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=3e3f1b33a435412f1db707ec82b8ed41}{%
+           family={Kendall},
+           familyi={K\bibinitperiod},
+           given={Maurice\bibnamedelima G.},
+           giveni={M\bibinitperiod\bibinitdelim G\bibinitperiod}}}%
+      }
+      \strng{namehash}{3e3f1b33a435412f1db707ec82b8ed41}
+      \strng{fullhash}{3e3f1b33a435412f1db707ec82b8ed41}
+      \strng{fullhashraw}{3e3f1b33a435412f1db707ec82b8ed41}
+      \strng{bibnamehash}{3e3f1b33a435412f1db707ec82b8ed41}
+      \strng{authorbibnamehash}{3e3f1b33a435412f1db707ec82b8ed41}
+      \strng{authornamehash}{3e3f1b33a435412f1db707ec82b8ed41}
+      \strng{authorfullhash}{3e3f1b33a435412f1db707ec82b8ed41}
+      \strng{authorfullhashraw}{3e3f1b33a435412f1db707ec82b8ed41}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Biometrika}
+      \field{number}{1/2}
+      \field{title}{A new measure of rank correlation}
+      \field{volume}{30}
+      \field{year}{1938}
+      \field{dateera}{ce}
+      \field{pages}{81\bibrangedash 93}
+      \range{pages}{13}
+      \verb{doi}
+      \verb 10.1093/biomet/30.1-2.81
+      \endverb
+    \endentry
+    \entry{knoll2017}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=d70b1aa0cbd8ce12503d603f28710e1c}{%
+           family={Knoll},
+           familyi={K\bibinitperiod},
+           given={Johannes},
+           giveni={J\bibinitperiod}}}%
+        {{hash=6beb97a6390ea9d674183e3f6ca03793}{%
+           family={Matthes},
+           familyi={M\bibinitperiod},
+           given={Jörg},
+           giveni={J\bibinitperiod}}}%
+      }
+      \strng{namehash}{2a8e09c4dfded5dca5defac0a4cae767}
+      \strng{fullhash}{2a8e09c4dfded5dca5defac0a4cae767}
+      \strng{fullhashraw}{2a8e09c4dfded5dca5defac0a4cae767}
+      \strng{bibnamehash}{2a8e09c4dfded5dca5defac0a4cae767}
+      \strng{authorbibnamehash}{2a8e09c4dfded5dca5defac0a4cae767}
+      \strng{authornamehash}{2a8e09c4dfded5dca5defac0a4cae767}
+      \strng{authorfullhash}{2a8e09c4dfded5dca5defac0a4cae767}
+      \strng{authorfullhashraw}{2a8e09c4dfded5dca5defac0a4cae767}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of the Academy of Marketing Science}
+      \field{number}{1}
+      \field{title}{The effectiveness of celebrity endorsements: A meta-analysis}
+      \field{volume}{45}
+      \field{year}{2017}
+      \field{dateera}{ce}
+      \field{pages}{55\bibrangedash 75}
+      \range{pages}{21}
+      \verb{doi}
+      \verb 10.1007/s11747-016-0503-8
+      \endverb
+    \endentry
+    \entry{manning2003}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=c59e0669c6719557bf662a55c3a1a679}{%
+           family={Manning},
+           familyi={M\bibinitperiod},
+           given={Kenneth\bibnamedelima C.},
+           giveni={K\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
+        {{hash=c3c742e56210bbecf98467e7254125f8}{%
+           family={Sprott},
+           familyi={S\bibinitperiod},
+           given={David\bibnamedelima E.},
+           giveni={D\bibinitperiod\bibinitdelim E\bibinitperiod}}}%
+        {{hash=76c8969c47abe353726fceeec1015c0d}{%
+           family={Miyazaki},
+           familyi={M\bibinitperiod},
+           given={Anthony\bibnamedelima D.},
+           giveni={A\bibinitperiod\bibinitdelim D\bibinitperiod}}}%
+      }
+      \strng{namehash}{fa81812876ba70ec9999b353637a2375}
+      \strng{fullhash}{8f07f6c24284e1e9f70d1ec87aab6e0a}
+      \strng{fullhashraw}{8f07f6c24284e1e9f70d1ec87aab6e0a}
+      \strng{bibnamehash}{8f07f6c24284e1e9f70d1ec87aab6e0a}
+      \strng{authorbibnamehash}{8f07f6c24284e1e9f70d1ec87aab6e0a}
+      \strng{authornamehash}{fa81812876ba70ec9999b353637a2375}
+      \strng{authorfullhash}{8f07f6c24284e1e9f70d1ec87aab6e0a}
+      \strng{authorfullhashraw}{8f07f6c24284e1e9f70d1ec87aab6e0a}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Business Research}
+      \field{number}{5}
+      \field{title}{Unit price usage knowledge: Conceptualization and empirical assessment}
+      \field{volume}{56}
+      \field{year}{2003}
+      \field{dateera}{ce}
+      \field{pages}{367\bibrangedash 377}
+      \range{pages}{11}
+      \verb{doi}
+      \verb 10.1016/S0148-2963(01)00226-0
+      \endverb
+    \endentry
+    \entry{peters2017}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=23fc65d0b4511d0eec48370d80069c5c}{%
+           family={Peters},
+           familyi={P\bibinitperiod},
+           given={Ryan\bibnamedelima H.},
+           giveni={R\bibinitperiod\bibinitdelim H\bibinitperiod}}}%
+        {{hash=d190a7a6e74cebaa68a72b0d502cb7b6}{%
+           family={Taylor},
+           familyi={T\bibinitperiod},
+           given={Lucian\bibnamedelima A.},
+           giveni={L\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+      }
+      \strng{namehash}{e7e2e73c5de7674bdba31e191ad3bfdc}
+      \strng{fullhash}{e7e2e73c5de7674bdba31e191ad3bfdc}
+      \strng{fullhashraw}{e7e2e73c5de7674bdba31e191ad3bfdc}
+      \strng{bibnamehash}{e7e2e73c5de7674bdba31e191ad3bfdc}
+      \strng{authorbibnamehash}{e7e2e73c5de7674bdba31e191ad3bfdc}
+      \strng{authornamehash}{e7e2e73c5de7674bdba31e191ad3bfdc}
+      \strng{authorfullhash}{e7e2e73c5de7674bdba31e191ad3bfdc}
+      \strng{authorfullhashraw}{e7e2e73c5de7674bdba31e191ad3bfdc}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Financial Economics}
+      \field{number}{2}
+      \field{title}{Intangible capital and the investment-q relation}
+      \field{volume}{123}
+      \field{year}{2017}
+      \field{dateera}{ce}
+      \field{pages}{251\bibrangedash 272}
+      \range{pages}{22}
+      \verb{doi}
+      \verb 10.1016/j.jfineco.2016.03.011
+      \endverb
+    \endentry
+    \entry{reilly2016}{book}{}{}
+      \name{author}{2}{}{%
+        {{hash=1f1ca9dc96f91cccaa79e88e9f0b7c01}{%
+           family={Reilly},
+           familyi={R\bibinitperiod},
+           given={Robert\bibnamedelima F.},
+           giveni={R\bibinitperiod\bibinitdelim F\bibinitperiod}}}%
+        {{hash=e193badb021b6c0cb36347b423302192}{%
+           family={Schweihs},
+           familyi={S\bibinitperiod},
+           given={Robert\bibnamedelima P.},
+           giveni={R\bibinitperiod\bibinitdelim P\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Wiley}%
+      }
+      \strng{namehash}{c469dfec74237f5a419359ad458567d3}
+      \strng{fullhash}{c469dfec74237f5a419359ad458567d3}
+      \strng{fullhashraw}{c469dfec74237f5a419359ad458567d3}
+      \strng{bibnamehash}{c469dfec74237f5a419359ad458567d3}
+      \strng{authorbibnamehash}{c469dfec74237f5a419359ad458567d3}
+      \strng{authornamehash}{c469dfec74237f5a419359ad458567d3}
+      \strng{authorfullhash}{c469dfec74237f5a419359ad458567d3}
+      \strng{authorfullhashraw}{c469dfec74237f5a419359ad458567d3}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{Rev. ed.}
+      \field{title}{Guide to intangible asset valuation}
+      \field{year}{2016}
+      \field{dateera}{ce}
+    \endentry
+    \entry{rosen1974}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=9ad40576acffeb7d769dc8b41f375d2b}{%
+           family={Rosen},
+           familyi={R\bibinitperiod},
+           given={Sherwin},
+           giveni={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{9ad40576acffeb7d769dc8b41f375d2b}
+      \strng{fullhash}{9ad40576acffeb7d769dc8b41f375d2b}
+      \strng{fullhashraw}{9ad40576acffeb7d769dc8b41f375d2b}
+      \strng{bibnamehash}{9ad40576acffeb7d769dc8b41f375d2b}
+      \strng{authorbibnamehash}{9ad40576acffeb7d769dc8b41f375d2b}
+      \strng{authornamehash}{9ad40576acffeb7d769dc8b41f375d2b}
+      \strng{authorfullhash}{9ad40576acffeb7d769dc8b41f375d2b}
+      \strng{authorfullhashraw}{9ad40576acffeb7d769dc8b41f375d2b}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Political Economy}
+      \field{number}{1}
+      \field{title}{Hedonic prices and implicit markets: Product differentiation in pure competition}
+      \field{volume}{82}
+      \field{year}{1974}
+      \field{dateera}{ce}
+      \field{pages}{34\bibrangedash 55}
+      \range{pages}{22}
+      \verb{doi}
+      \verb 10.1086/260169
+      \endverb
+    \endentry
+    \entry{salton1988}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=7cce77040cccf3822126400b46318ab3}{%
+           family={Salton},
+           familyi={S\bibinitperiod},
+           given={Gerard},
+           giveni={G\bibinitperiod}}}%
+        {{hash=f7a94089d1cd6ebfcb0d920eb84e9778}{%
+           family={Buckley},
+           familyi={B\bibinitperiod},
+           given={Christopher},
+           giveni={C\bibinitperiod}}}%
+      }
+      \strng{namehash}{75a55b37777743097cff63dc3e13508c}
+      \strng{fullhash}{75a55b37777743097cff63dc3e13508c}
+      \strng{fullhashraw}{75a55b37777743097cff63dc3e13508c}
+      \strng{bibnamehash}{75a55b37777743097cff63dc3e13508c}
+      \strng{authorbibnamehash}{75a55b37777743097cff63dc3e13508c}
+      \strng{authornamehash}{75a55b37777743097cff63dc3e13508c}
+      \strng{authorfullhash}{75a55b37777743097cff63dc3e13508c}
+      \strng{authorfullhashraw}{75a55b37777743097cff63dc3e13508c}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Information Processing \& Management}
+      \field{number}{5}
+      \field{title}{Term-weighting approaches in automatic text retrieval}
+      \field{volume}{24}
+      \field{year}{1988}
+      \field{dateera}{ce}
+      \field{pages}{513\bibrangedash 523}
+      \range{pages}{11}
+      \verb{doi}
+      \verb 10.1016/0306-4573(88)90021-0
+      \endverb
+    \endentry
+    \entry{shapiro1983}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=6340b85ec1efcd67833befbb9a1ff577}{%
+           family={Shapiro},
+           familyi={S\bibinitperiod},
+           given={Carl},
+           giveni={C\bibinitperiod}}}%
+      }
+      \strng{namehash}{6340b85ec1efcd67833befbb9a1ff577}
+      \strng{fullhash}{6340b85ec1efcd67833befbb9a1ff577}
+      \strng{fullhashraw}{6340b85ec1efcd67833befbb9a1ff577}
+      \strng{bibnamehash}{6340b85ec1efcd67833befbb9a1ff577}
+      \strng{authorbibnamehash}{6340b85ec1efcd67833befbb9a1ff577}
+      \strng{authornamehash}{6340b85ec1efcd67833befbb9a1ff577}
+      \strng{authorfullhash}{6340b85ec1efcd67833befbb9a1ff577}
+      \strng{authorfullhashraw}{6340b85ec1efcd67833befbb9a1ff577}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{The Quarterly Journal of Economics}
+      \field{number}{4}
+      \field{title}{Premiums for high quality products as returns to reputations}
+      \field{volume}{98}
+      \field{year}{1983}
+      \field{dateera}{ce}
+      \field{pages}{659\bibrangedash 679}
+      \range{pages}{21}
+      \verb{doi}
+      \verb 10.2307/1881782
+      \endverb
+    \endentry
+    \entry{spearman1904}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=ed852c40e9206ab5c99b48c4b9f2ab38}{%
+           family={Spearman},
+           familyi={S\bibinitperiod},
+           given={Charles},
+           giveni={C\bibinitperiod}}}%
+      }
+      \strng{namehash}{ed852c40e9206ab5c99b48c4b9f2ab38}
+      \strng{fullhash}{ed852c40e9206ab5c99b48c4b9f2ab38}
+      \strng{fullhashraw}{ed852c40e9206ab5c99b48c4b9f2ab38}
+      \strng{bibnamehash}{ed852c40e9206ab5c99b48c4b9f2ab38}
+      \strng{authorbibnamehash}{ed852c40e9206ab5c99b48c4b9f2ab38}
+      \strng{authornamehash}{ed852c40e9206ab5c99b48c4b9f2ab38}
+      \strng{authorfullhash}{ed852c40e9206ab5c99b48c4b9f2ab38}
+      \strng{authorfullhashraw}{ed852c40e9206ab5c99b48c4b9f2ab38}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{The American Journal of Psychology}
+      \field{number}{1}
+      \field{title}{The proof and measurement of association between two things}
+      \field{volume}{15}
+      \field{year}{1904}
+      \field{dateera}{ce}
+      \field{pages}{72\bibrangedash 101}
+      \range{pages}{30}
+      \verb{doi}
+      \verb 10.2307/1412159
+      \endverb
+    \endentry
+    \entry{sprott2003}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=c3c742e56210bbecf98467e7254125f8}{%
+           family={Sprott},
+           familyi={S\bibinitperiod},
+           given={David\bibnamedelima E.},
+           giveni={D\bibinitperiod\bibinitdelim E\bibinitperiod}}}%
+        {{hash=c59e0669c6719557bf662a55c3a1a679}{%
+           family={Manning},
+           familyi={M\bibinitperiod},
+           given={Kenneth\bibnamedelima C.},
+           giveni={K\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
+        {{hash=76c8969c47abe353726fceeec1015c0d}{%
+           family={Miyazaki},
+           familyi={M\bibinitperiod},
+           given={Anthony\bibnamedelima D.},
+           giveni={A\bibinitperiod\bibinitdelim D\bibinitperiod}}}%
+      }
+      \strng{namehash}{7e72891a0507613c7edc5aa073d95bd4}
+      \strng{fullhash}{08629d0c8eea1be25efb5d1f3f394e41}
+      \strng{fullhashraw}{08629d0c8eea1be25efb5d1f3f394e41}
+      \strng{bibnamehash}{08629d0c8eea1be25efb5d1f3f394e41}
+      \strng{authorbibnamehash}{08629d0c8eea1be25efb5d1f3f394e41}
+      \strng{authornamehash}{7e72891a0507613c7edc5aa073d95bd4}
+      \strng{authorfullhash}{08629d0c8eea1be25efb5d1f3f394e41}
+      \strng{authorfullhashraw}{08629d0c8eea1be25efb5d1f3f394e41}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Marketing}
+      \field{number}{3}
+      \field{title}{Grocery price setting and quantity surcharges}
+      \field{volume}{67}
+      \field{year}{2003}
+      \field{dateera}{ce}
+      \field{pages}{34\bibrangedash 46}
+      \range{pages}{13}
+      \verb{doi}
+      \verb 10.1509/jmkg.67.3.34.18659
+      \endverb
+    \endentry
+    \entry{sutton1991}{book}{}{}
+      \name{author}{1}{}{%
+        {{hash=b8a77986ccc09698614b35578f1457bd}{%
+           family={Sutton},
+           familyi={S\bibinitperiod},
+           given={John},
+           giveni={J\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {MIT Press}%
+      }
+      \strng{namehash}{b8a77986ccc09698614b35578f1457bd}
+      \strng{fullhash}{b8a77986ccc09698614b35578f1457bd}
+      \strng{fullhashraw}{b8a77986ccc09698614b35578f1457bd}
+      \strng{bibnamehash}{b8a77986ccc09698614b35578f1457bd}
+      \strng{authorbibnamehash}{b8a77986ccc09698614b35578f1457bd}
+      \strng{authornamehash}{b8a77986ccc09698614b35578f1457bd}
+      \strng{authorfullhash}{b8a77986ccc09698614b35578f1457bd}
+      \strng{authorfullhashraw}{b8a77986ccc09698614b35578f1457bd}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Sunk costs and market structure: Price competition, advertising, and the evolution of concentration}
+      \field{year}{1991}
+      \field{dateera}{ce}
+    \endentry
+    \entry{esteelauder2023}{report}{}{}
+      \name{author}{1}{}{%
+        {{hash=70eed089d3c3053bdd34353c3c22cd31}{%
+           family={{The Estée Lauder Companies Inc.}},
+           familyi={T\bibinitperiod}}}%
+      }
+      \list{institution}{2}{%
+        {U.S. Securities}%
+        {Exchange Commission}%
+      }
+      \strng{namehash}{70eed089d3c3053bdd34353c3c22cd31}
+      \strng{fullhash}{70eed089d3c3053bdd34353c3c22cd31}
+      \strng{fullhashraw}{70eed089d3c3053bdd34353c3c22cd31}
+      \strng{bibnamehash}{70eed089d3c3053bdd34353c3c22cd31}
+      \strng{authorbibnamehash}{70eed089d3c3053bdd34353c3c22cd31}
+      \strng{authornamehash}{70eed089d3c3053bdd34353c3c22cd31}
+      \strng{authorfullhash}{70eed089d3c3053bdd34353c3c22cd31}
+      \strng{authorfullhashraw}{70eed089d3c3053bdd34353c3c22cd31}
+      \field{sortinit}{T}
+      \field{sortinithash}{9af77f0292593c26bde9a56e688eaee9}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Form 10-{K} for the fiscal year ended {June} 30, 2023}
+      \field{year}{2023}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://www.sec.gov/Archives/edgar/data/1001250/000100125023000112/el-20230630.htm
+      \endverb
+      \verb{url}
+      \verb https://www.sec.gov/Archives/edgar/data/1001250/000100125023000112/el-20230630.htm
+      \endverb
+    \endentry
+    \entry{traag2019}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=18f2a50c77e449afe5f4860879107330}{%
+           family={Traag},
+           familyi={T\bibinitperiod},
+           given={Vincent\bibnamedelima A.},
+           giveni={V\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+        {{hash=783af1eb97144feb275a9c50368af326}{%
+           family={Waltman},
+           familyi={W\bibinitperiod},
+           given={Ludo},
+           giveni={L\bibinitperiod}}}%
+        {{hash=3c88eb1f960c71b78b8e970b9285c8c7}{%
+           family={{van Eck}},
+           familyi={v\bibinitperiod},
+           given={Nees\bibnamedelima Jan},
+           giveni={N\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+      }
+      \strng{namehash}{bee9ec678cee295e957a97e3104a0dd0}
+      \strng{fullhash}{0423403434ec14fd9dc207c4853b8fc8}
+      \strng{fullhashraw}{0423403434ec14fd9dc207c4853b8fc8}
+      \strng{bibnamehash}{0423403434ec14fd9dc207c4853b8fc8}
+      \strng{authorbibnamehash}{0423403434ec14fd9dc207c4853b8fc8}
+      \strng{authornamehash}{bee9ec678cee295e957a97e3104a0dd0}
+      \strng{authorfullhash}{0423403434ec14fd9dc207c4853b8fc8}
+      \strng{authorfullhashraw}{0423403434ec14fd9dc207c4853b8fc8}
+      \field{sortinit}{T}
+      \field{sortinithash}{9af77f0292593c26bde9a56e688eaee9}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eid}{5233}
+      \field{journaltitle}{Scientific Reports}
+      \field{title}{From {Louvain} to {Leiden}: Guaranteeing well-connected communities}
+      \field{volume}{9}
+      \field{year}{2019}
+      \field{dateera}{ce}
+      \verb{doi}
+      \verb 10.1038/s41598-019-41695-z
+      \endverb
+    \endentry
+    \entry{trustedreviews}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=1b03485b0479d70df7fbab62ad394047}{%
+           family={{Trusted Reviews}},
+           familyi={T\bibinitperiod}}}%
+      }
+      \strng{namehash}{1b03485b0479d70df7fbab62ad394047}
+      \strng{fullhash}{1b03485b0479d70df7fbab62ad394047}
+      \strng{fullhashraw}{1b03485b0479d70df7fbab62ad394047}
+      \strng{bibnamehash}{1b03485b0479d70df7fbab62ad394047}
+      \strng{authorbibnamehash}{1b03485b0479d70df7fbab62ad394047}
+      \strng{authornamehash}{1b03485b0479d70df7fbab62ad394047}
+      \strng{authorfullhash}{1b03485b0479d70df7fbab62ad394047}
+      \strng{authorfullhashraw}{1b03485b0479d70df7fbab62ad394047}
+      \field{sortinit}{T}
+      \field{sortinithash}{9af77f0292593c26bde9a56e688eaee9}
+      \field{labeldatesource}{nodate}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{What are dupes? {The} term for popular product alternatives explained}
+      \verb{urlraw}
+      \verb https://www.trustedreviews.com/explainer/what-are-dupes-4358800
+      \endverb
+      \verb{url}
+      \verb https://www.trustedreviews.com/explainer/what-are-dupes-4358800
+      \endverb
+    \endentry
+    \entry{cfr701}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=2f9a65cc9bb5b4e762ce8af8bb256f98}{%
+           family={{U.S. Food and Drug Administration}},
+           familyi={U\bibinitperiod}}}%
+      }
+      \strng{namehash}{2f9a65cc9bb5b4e762ce8af8bb256f98}
+      \strng{fullhash}{2f9a65cc9bb5b4e762ce8af8bb256f98}
+      \strng{fullhashraw}{2f9a65cc9bb5b4e762ce8af8bb256f98}
+      \strng{bibnamehash}{2f9a65cc9bb5b4e762ce8af8bb256f98}
+      \strng{authorbibnamehash}{2f9a65cc9bb5b4e762ce8af8bb256f98}
+      \strng{authornamehash}{2f9a65cc9bb5b4e762ce8af8bb256f98}
+      \strng{authorfullhash}{2f9a65cc9bb5b4e762ce8af8bb256f98}
+      \strng{authorfullhashraw}{2f9a65cc9bb5b4e762ce8af8bb256f98}
+      \field{sortinit}{U}
+      \field{sortinithash}{6901a00e45705986ee5e7ca9fd39adca}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Designation of ingredients, 21 {C.F.R.} §{} 701.3}
+      \field{year}{2015}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://www.govinfo.gov/content/pkg/CFR-2015-title21-vol7/pdf/CFR-2015-title21-vol7-sec701-3.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.govinfo.gov/content/pkg/CFR-2015-title21-vol7/pdf/CFR-2015-title21-vol7-sec701-3.pdf
+      \endverb
+    \endentry
+    \entry{vanhoren2012}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=31cdc049205fbd6d225830b6c49b075b}{%
+           family={{van Horen}},
+           familyi={v\bibinitperiod},
+           given={Femke},
+           giveni={F\bibinitperiod}}}%
+        {{hash=4db3aca79ead37f269d6ef84e6b988ed}{%
+           family={Pieters},
+           familyi={P\bibinitperiod},
+           given={Rik},
+           giveni={R\bibinitperiod}}}%
+      }
+      \strng{namehash}{e33e2fde2278d986e8c670adfde66f0e}
+      \strng{fullhash}{e33e2fde2278d986e8c670adfde66f0e}
+      \strng{fullhashraw}{e33e2fde2278d986e8c670adfde66f0e}
+      \strng{bibnamehash}{e33e2fde2278d986e8c670adfde66f0e}
+      \strng{authorbibnamehash}{e33e2fde2278d986e8c670adfde66f0e}
+      \strng{authornamehash}{e33e2fde2278d986e8c670adfde66f0e}
+      \strng{authorfullhash}{e33e2fde2278d986e8c670adfde66f0e}
+      \strng{authorfullhashraw}{e33e2fde2278d986e8c670adfde66f0e}
+      \field{sortinit}{v}
+      \field{sortinithash}{afb52128e5b4dc4b843768c0113d673b}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Marketing Research}
+      \field{number}{1}
+      \field{title}{When high-similarity copycats lose and moderate-similarity copycats gain: The impact of comparative evaluation}
+      \field{volume}{49}
+      \field{year}{2012}
+      \field{dateera}{ce}
+      \field{pages}{83\bibrangedash 91}
+      \range{pages}{9}
+      \verb{doi}
+      \verb 10.1509/jmr.08.0405
+      \endverb
+    \endentry
+    \entry{wilson1927}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=97c17720b08538db4ed8190a1c7bee58}{%
+           family={Wilson},
+           familyi={W\bibinitperiod},
+           given={Edwin\bibnamedelima B.},
+           giveni={E\bibinitperiod\bibinitdelim B\bibinitperiod}}}%
+      }
+      \strng{namehash}{97c17720b08538db4ed8190a1c7bee58}
+      \strng{fullhash}{97c17720b08538db4ed8190a1c7bee58}
+      \strng{fullhashraw}{97c17720b08538db4ed8190a1c7bee58}
+      \strng{bibnamehash}{97c17720b08538db4ed8190a1c7bee58}
+      \strng{authorbibnamehash}{97c17720b08538db4ed8190a1c7bee58}
+      \strng{authornamehash}{97c17720b08538db4ed8190a1c7bee58}
+      \strng{authorfullhash}{97c17720b08538db4ed8190a1c7bee58}
+      \strng{authorfullhashraw}{97c17720b08538db4ed8190a1c7bee58}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of the American Statistical Association}
+      \field{number}{158}
+      \field{title}{Probable inference, the law of succession, and statistical inference}
+      \field{volume}{22}
+      \field{year}{1927}
+      \field{dateera}{ce}
+      \field{pages}{209\bibrangedash 212}
+      \range{pages}{4}
+      \verb{doi}
+      \verb 10.1080/01621459.1927.10502953
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+
