@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Gloss Margin: Ingredient Overlap, Price Gaps and Deal Accounting in Prestige Beauty"
+type: software
+authors:
+  - family-names: Ibnat
+    given-names: Nahian
+version: "2.0.0"
+date-released: "2026-12-05"
+url: "https://nahianibnat-2000.github.io/gloss-margin/"
+repository-code: "https://github.com/nahianibnat-2000/gloss-margin"
+license: MIT
+keywords:
+  - product differentiation
+  - hedonic prices
+  - ingredient similarity
+  - purchase price allocation
+abstract: >-
+  Research code, data pipeline, report and website on how similar Sephora products are by disclosed
+  ingredients, how their unit prices differ, who owns the brands, and how acquirers record celebrity-linked
+  brand deals. Similarity results are exploratory; all results are associations.

@@ -8,6 +8,8 @@ Design (fixed before results were viewed):
   relevance check that would choose a method is not done, so TF-IDF agreement is reported alongside).
 - Close match: Jaccard >= 0.7. Near-identical list: Jaccard >= 0.9. Thresholds 0.5 / 0.7 / 0.9 all reported.
 - Price gap: higher / lower unit price per 100 mL or g, both products in the unit-price sample with the same unit.
+- Two denominators (D54): all cross-brand same-category pairs (counts of overlap), and the subset of those pairs where
+  both products have a unit price in the same unit (all price statistics). They must not be mixed in one sentence.
 - Baseline: all cross-brand same-category pairs.
 - Robustness: Jaccard on common ingredients only (top-decile occurrence, where P5 accuracy was 97.9%), and on the
   similarity sample without collapsing families.
@@ -98,6 +100,7 @@ def main():
     d = add_prices(pairs, pr)
     res = {"status": STATUS, "products": int(M.X.shape[0]), "categories": int(M.products.harmonised_category.nunique()),
            "cross_brand_pairs_all": int(len(pairs)), "cross_brand_pairs_with_comparable_unit_price": int(len(d)),
+           "all_pairs_counts": {f"jaccard>={t}": int((pairs.jaccard >= t).sum()) for t in THRESHOLDS},
            "main": summarise(d), "spearman_jaccard_vs_log_ratio": round(float(d.jaccard.corr(np.log(d.ratio), method="spearman")), 3)}
     # robustness 1: common ingredients only
     common = M.df >= np.quantile(M.df[M.df > 0], 0.9)

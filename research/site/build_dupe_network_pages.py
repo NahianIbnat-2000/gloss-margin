@@ -23,7 +23,7 @@ HEAD = """<!DOCTYPE html>
 <style>
 :root{color-scheme:light dark;
 --bg:light-dark(#FFF8EF,#151112);--ink:light-dark(#171717,#FFF8EF);--mute:light-dark(#5b5552,#c9bfbb);
---pink:light-dark(#A8183F,#E0607E);--berry:#7E1734;--tint:#F5B8CB;--chrome:light-dark(#C7CBD1,#4a4446);
+--pink:light-dark(#A8183F,#E0607E);--on-pink:light-dark(#FFF8EF,#151112);--berry:#7E1734;--tint:#F5B8CB;--chrome:light-dark(#C7CBD1,#4a4446);
 --line:light-dark(#e8ddd2,#3a3133);--card:light-dark(#fffdf9,#1f1919);--grid:light-dark(#eee4da,#2c2426)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -64,7 +64,29 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 .key i{display:inline-block;vertical-align:-1px;margin-right:6px}
 .tabs{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
 .tabs button{font:600 14px Inter,sans-serif;min-height:40px;padding:0 16px;border-radius:20px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
-.tabs button[aria-selected=true]{background:var(--pink);border-color:var(--pink);color:#FFF8EF}
+.tabs button[aria-selected=true]{background:var(--pink);border-color:var(--pink);color:var(--on-pink)}
+.ctl{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:end;margin:12px 0}
+.ctl label.chk{flex-direction:row;align-items:center;gap:8px;color:var(--ink);min-height:42px}.ctl label.chk input{width:18px;height:18px;accent-color:var(--pink)}
+details.tbl{margin-top:16px}details.tbl summary{cursor:pointer;font-weight:600;min-height:32px}
+.ctl label{display:flex;flex-direction:column;gap:4px;font-size:13.5px;color:var(--mute);flex:1 1 240px}
+input[type=search],select{font:15px Inter,sans-serif;min-height:42px;padding:0 12px;border-radius:10px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);width:100%}
+input[type=range]{width:100%;accent-color:var(--pink);min-height:28px}
+:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
+.seg{border:0;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:6px;flex:2 1 420px}.seg legend{font-size:13.5px;color:var(--mute);margin-bottom:4px}
+.seg label{flex:0 0 auto;flex-direction:row;color:var(--ink)}.seg input{position:absolute;opacity:0}
+.seg span{display:inline-block;padding:8px 14px;border-radius:20px;border:1.5px solid var(--line);background:var(--card);font-size:13.5px;cursor:pointer}
+.seg input:checked+span{background:var(--pink);border-color:var(--pink);color:var(--on-pink)}.seg input:focus-visible+span{outline:3px solid var(--pink);outline-offset:2px}
+.results{list-style:none;padding:0;margin:0;max-height:260px;overflow:auto;border-radius:10px}.results:not(:empty){border:1px solid var(--line)}
+.results button{all:unset;display:block;width:100%;box-sizing:border-box;padding:8px 12px;cursor:pointer;font-size:14px;border-bottom:1px solid var(--line)}
+.results button:hover,.results button[aria-current=true]{background:var(--grid)}.results button:focus-visible{outline:3px solid var(--pink);outline-offset:-3px}.results li.note{padding:8px 12px}
+.qcard{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--pink);border-radius:12px;padding:12px 16px;margin:14px 0 10px}
+.empty{border:1.5px dashed var(--line);border-radius:12px;padding:14px 16px;margin:10px 0}
+.lnk{font:600 13px Inter,sans-serif;background:none;border:1.5px solid var(--line);border-radius:16px;padding:5px 12px;color:var(--pink);cursor:pointer;white-space:nowrap}
+tr.cmp td{background:var(--card)}.cmpg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.cmpg h4{margin:0 0 4px;font-size:14px}.cmpg ol{margin:0;padding-left:1.4em;font-size:13px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:12px 0}.tiles div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px}
+.tiles b{display:block;font:800 26px/1.1 "Bodoni Moda",Georgia,serif;font-variant-numeric:tabular-nums}.tiles span{font-size:13px;color:var(--mute)}
+@media(max-width:700px){.cmpg{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
 footer{font-size:13px;color:var(--mute)}
 #themeBtn{position:fixed;right:14px;bottom:14px;z-index:50;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:20px;padding:7px 14px;font:500 13px Inter,sans-serif;cursor:pointer}
 @media(max-width:860px){.grid2{grid-template-columns:minmax(0,1fr)}}
@@ -82,10 +104,14 @@ const set=v=>{r.dataset.theme=v;b.textContent=v==='light'?'Dark':'Light';try{loc
 </html>
 """
 
-FLAG = """<div class="flag"><b>EXPLORATORY</b>The ingredient-matching check set before this work began was not passed: 86.7% of sampled names
-were matched correctly against a 95% target. No wrong merges were found; every error splits one ingredient into two names, which can
-only hide a match, never invent one. The check that would pick the best similarity measure has not been run either. Treat these
-results as a first look, not a finding.</div>"""
+FLAG = """<div class="flag"><b>EXPLORATORY</b>The ingredient-name check set before this work began was not passed: 86.7% of sampled
+names were matched correctly against a 95% target. No wrong merges turned up in the 300 names checked, but a sample that size cannot rule
+them out, and other errors (a missed ingredient, label text read as an ingredient) can raise similarity as well as lower it. Under other
+reasonable cleaning choices the number of close pairs moves both up and down, so counts here are estimates, not bounds. A first test of the
+similarity measures used AI labels only; no human labels yet. Treat these results as a first look, not a finding.</div>"""
+
+DUPE_DEF = """<p class="note">"Dupe" here means only this: a product from another brand whose <b>disclosed</b> ingredient list is
+similar. Labels list names, not amounts, so a match says nothing about performance, safety, or the full formula.</p>"""
 
 
 def fmt_money(x):
@@ -100,7 +126,7 @@ def dupe_page():
     info = con.execute("""SELECT p.product_id, p.size, pp.listed_price FROM products p JOIN product_prices pp USING(product_id)""").df()
     con.close()
     info = info.drop_duplicates("product_id").set_index("product_id")
-    top = pairs[pairs.jaccard >= 0.9].copy()
+    top = pairs[pairs.jaccard >= 0.9].sort_values("ratio", ascending=False).copy()
     rows = []
     for r in top.itertuples():
         ia, ib = info.loc[r.a], info.loc[r.b]
@@ -110,20 +136,48 @@ def dupe_page():
     bins = json.dumps(d["bins"])
     cats = json.dumps(d["by_category"])
     allp = m["all_cross_brand_pairs"]
+    ap = d["all_pairs_counts"]
+    ed = json.load(open(T / "error_direction.json"))
+    lab = {"no_optional": "'May contain' ingredients removed", "no_colourants": "All colourants (CI numbers) removed",
+           "unmerged_1_4": "Engine 1.4 name merges undone (engine 1.3 rules)", "raw_strings": "No name matching at all (label text as written)"}
+    err_rows = "".join(f"<tr><td>{lab[k]}</td><td>{v['jaccard>=0.7']['pairs']} close pairs instead of {ed['base']['jaccard>=0.7']['pairs']} "
+                       f"({v['base_close_pairs_lost']} lost, {v['new_close_pairs']} new); typical gap {v['jaccard>=0.7']['median_ratio']}×</td></tr>"
+                       for k, v in ed.items() if k in lab)
+    cnts = [v["jaccard>=0.7"]["pairs"] for v in ed.values() if isinstance(v, dict) and "jaccard>=0.7" in v]
+    lo, hi = min(cnts), max(cnts)
     html = HEAD.replace("__TITLE__", "The Dupe Economy") + f"""
 <header class="band top"><div class="wrap">
 <div class="kick"><a href="index.html">← Gloss Margin</a> · 02 The Dupe Economy</div>
-<h1>Of {d['cross_brand_pairs_all']:,} pairs of products from different brands, {m['jaccard>=0.7']['pairs']} share at least 70% of their ingredients.</h1>
-<p class="lede">True ingredient twins across brands are rare at Sephora. When they do exist, one in four still costs at least twice as much as its twin per millilitre or gram.</p>
+<h1>Of {d['cross_brand_pairs_all']:,} same-category pairs of products from different brands, {ap['jaccard>=0.7']} share at least 70% of their disclosed ingredients.</h1>
+<p class="lede">Close ingredient-list matches across brands are rare at Sephora. Of the {m['jaccard>=0.7']['pairs']} close pairs whose unit prices can be compared, about one in four still has one product costing at least twice the other per millilitre or gram.</p>
 <div class="stats">
-<div><b>{m['jaccard>=0.9']['pairs']}</b><span>pairs with near-identical ingredient lists (90%+ shared)</span></div>
-<div><b>{m['jaccard>=0.7']['share_ratio_ge_2'] * 100:.0f}%</b><span>of close pairs (70%+) where one costs 2× or more per unit</span></div>
+<div><b>{ap['jaccard>=0.9']}</b><span>pairs with near-identical disclosed lists (90%+ shared), {m['jaccard>=0.9']['pairs']} of them with comparable prices</span></div>
+<div><b>{m['jaccard>=0.7']['share_ratio_ge_2'] * 100:.0f}%</b><span>of the {m['jaccard>=0.7']['pairs']} priced close pairs (70%+) where one costs 2× or more per unit</span></div>
 <div><b>{allp['share_ratio_ge_2'] * 100:.0f}%</b><span>of all same-category pairs with a 2× price gap, for comparison</span></div>
 </div>
 {FLAG}
 </div></header>
 
-<section class="band"><div class="wrap">
+<section class="band" id="explorer"><div class="wrap">
+<h2>Find a product's closest matches</h2>
+<p>Search any of the {d['products']:,} products. The list shows the products from other brands in the same category with the most similar disclosed ingredients, under the measure you pick. Below a cut-off you set, the page says there is no suitable match rather than showing a weak one.</p>
+{DUPE_DEF}
+<div id="dx" class="explorer" data-pid="{top.iloc[0].a}" aria-live="polite"><p class="note">Loading product data…</p></div>
+</div></section>
+
+<section class="band sec" id="thresholds"><div class="wrap">
+<h2>Move the cut-off</h2>
+<p>How many pairs count as "close" depends on where the line is drawn. Slide it to see how the count and the price gaps change. Two counts are shown because only some pairs have unit prices that can be compared.</p>
+<div id="tx" class="explorer"><p class="note">Loading…</p></div>
+</div></section>
+
+<section class="band sec" id="inspector"><div class="wrap">
+<h2>Ingredient inspector</h2>
+<p>Every ingredient name on a label is mapped to one standard name before lists are compared. Search a name to see what it was mapped to, by which rule, how sure the rule is, and how many products use it. Most mappings have not been checked by hand; the status column says which.</p>
+<div id="ix" class="explorer"><p class="note">Loading…</p></div>
+</div></section>
+
+<section class="band sec"><div class="wrap">
 <h2>More shared ingredients, smaller price gaps</h2>
 <p>Each bar is a group of product pairs from different brands in the same category, sorted by how many ingredients they share. The bar shows the typical price gap per unit: 1× means the same price. Pairs that share more ingredients are closer in price, but even near-identical lists sit around 1.6×.</p>
 <div class="chart" id="binChart"></div>
@@ -148,17 +202,17 @@ def dupe_page():
 <tr><td>90% or more</td><td class="n">{m['jaccard>=0.9']['pairs']}</td><td class="n">{m['jaccard>=0.9']['median_ratio']}×</td><td class="n">{m['jaccard>=0.9']['share_ratio_ge_2'] * 100:.0f}%</td></tr>
 <tr><td>All pairs</td><td class="n">{allp['pairs']:,}</td><td class="n">{allp['median_ratio']}×</td><td class="n">{allp['share_ratio_ge_2'] * 100:.0f}%</td></tr>
 </tbody></table></div>
-<p class="note">Pairs with comparable unit prices only. Same-brand pairs and same-brand formula families are excluded.</p>
+<p class="note">Pairs with comparable unit prices only ({d['cross_brand_pairs_with_comparable_unit_price']:,} of {d['cross_brand_pairs_all']:,}). Same-brand pairs and same-brand product families are excluded.</p>
 </div>
 </div></section>
 
 <section class="band sec"><div class="wrap">
 <h2>The near-identical pairs</h2>
-<p>These {len(top)} pairs list at least 90% of the same ingredients. In {d['order_of_near_identical_lists']['identical_order']} of them the shared ingredients also appear in exactly the same order. A shared list does not mean a shared formula: labels give names, not amounts, and the same base can be used at different strengths. Nothing here says who makes these products.</p>
+<p>These {len(top)} pairs with comparable prices list at least 90% of the same ingredients. In {d['order_of_near_identical_lists']['identical_order']} of them the shared ingredients also appear in exactly the same order. A shared list does not mean a shared formula: labels give names, not amounts, and the same base can be used at different strengths. Nothing here says who makes these products.</p>
 <div class="scroll"><table class="stack">
 <thead><tr><th>Category</th><th>Product</th><th>Closest match from another brand</th><th class="n">Shared</th><th class="n">Price gap per unit</th></tr></thead>
 <tbody>{''.join(rows)}</tbody></table></div>
-<p class="note">Listed US prices and sizes on Sephora.com in March 2023. All {m['jaccard>=0.7']['pairs']} pairs at 70% or more are in <code>outputs/tables/dupe_close_pairs.csv</code> in the repository.</p>
+<p class="note">Listed US prices and sizes on Sephora.com in March 2023. All {m['jaccard>=0.7']['pairs']} priced pairs at 70% or more are in <code>outputs/tables/dupe_close_pairs.csv</code> in the repository.</p>
 </div></section>
 
 <section class="band sec"><div class="wrap">
@@ -168,10 +222,11 @@ def dupe_page():
 <tbody>
 <tr><td>Only common ingredients (top tenth by use, where name matching was 97.9% right)</td><td>{rc['jaccard>=0.7']['pairs']} close pairs instead of {m['jaccard>=0.7']['pairs']}; {rc['overlap_of_close_pairs_with_main'] * 100:.0f}% of the original close pairs are still found; typical gap {rc['jaccard>=0.7']['median_ratio']}×</td></tr>
 <tr><td>A different similarity measure (TF-IDF cosine, which weights rare ingredients more)</td><td>{d['tfidf_cosine_on_close_pairs']['share_ge_0.7'] * 100:.0f}% of close pairs also score 0.7 or more</td></tr>
-<tr><td>Same-brand formula families not merged first</td><td>{d['robust_families_not_collapsed']['jaccard>=0.7']['pairs']} close pairs, typical gap {d['robust_families_not_collapsed']['jaccard>=0.7']['median_ratio']}×</td></tr>
+<tr><td>Same-brand product families not merged first</td><td>{d['robust_families_not_collapsed']['jaccard>=0.7']['pairs']} close pairs, typical gap {d['robust_families_not_collapsed']['jaccard>=0.7']['median_ratio']}×</td></tr>
+{err_rows}
 </tbody></table></div>
 <h3 style="margin-top:22px">What this cannot show</h3>
-<p>Whether two products perform the same, whether price differences come from ingredients, packaging, brand or size, or what any company pays to make them. Unit prices are list prices on one date, not sales. With failed name matching on rare ingredients, some true twins are missed, so the counts here are a lower bound.</p>
+<p>Whether two products perform the same or are equally safe, whether price differences come from ingredients, packaging, brand or size, or what any company pays to make them. Unit prices are list prices on one date, not sales. Name-matching errors can hide some true matches and create some false ones: under the cleaning choices tested above, the count at 70% ranges from {lo} to {hi}. The counts are estimates, not bounds.</p>
 </div></section>
 
 <footer class="band"><div class="wrap">
@@ -207,6 +262,7 @@ const draw=()=>{{binChart();catChart()}};draw();addEventListener('resize',draw);
 new MutationObserver(draw).observe(document.documentElement,{{attributes:true,attributeFilter:['data-theme']}});
 }}
 </script>
+<script src="assets/dupe-explorer.js" defer></script>
 """ + TAIL
     (ROOT / "docs/dupe-economy.html").write_text(html)
 
@@ -224,24 +280,31 @@ def network_page():
 <header class="band top"><div class="wrap">
 <div class="kick"><a href="index.html">← Gloss Margin</a> · 03 The Beauty Network</div>
 <h1>{bm['brands_linked']} of {bm['brands_total']} brands sell at least one product whose ingredient list is half the same as another brand's.</h1>
-<p class="lede">Linking those brands gives a map of shared formulas. Inside categories, products also fall into a few recurring formula types, but only three categories have types stable enough to describe.</p>
+<p class="lede">Linking those brands gives a map of overlapping ingredient lists. Inside categories, products also fall into a few ingredient-profile communities, but only three categories have communities stable enough to describe.</p>
 <div class="stats">
 <div><b>{bm['links']}</b><span>brand-to-brand links from {bm['pairs']} product pairs sharing 50%+ of ingredients</span></div>
 <div><b>{bm['largest_component']}</b><span>brands in the largest connected group</span></div>
-<div><b>{r['categories_reported']} of {r['categories_tested']}</b><span>categories with formula types stable across 10 runs</span></div>
+<div><b>{r['categories_reported']} of {r['categories_tested']}</b><span>categories with communities stable across 10 runs</span></div>
 </div>
 {FLAG}
 </div></header>
 
 <section class="band"><div class="wrap">
 <h2>The brand overlap map</h2>
-<p>Each dot is a brand; a line joins two brands when they sell products in the same category that share at least half their ingredients. Thicker lines mean more such pairs. Hover or tap a brand to see its links. The most connected brands are {top}. Brands with many products and many makeup lines have more chances to link, so a central position reflects range as much as anything else.</p>
-<div class="chart" id="map"></div>
+<p>Each dot is a brand; a line joins two brands when they sell products in the same category that share at least half their disclosed ingredients. Thicker lines mean more such pairs. Click a brand for its neighbours, or a line to see the exact product pairs behind it. Raise the sliders to keep only stronger links. The most connected brands are {top}. Brands with many products have more chances to link, so the table also gives links per 10 products.</p>
+<p class="note">The ownership colours show who controlled each brand in March 2023 where that is verified from filings. They are there to check one question: do linked brands tend to share an owner? A shared owner is not evidence of a shared maker, and most linked brands have no verified owner in this data.</p>
+<div id="bx" class="explorer"><p class="note">Loading network…</p></div>
 <p class="note">Layout by a force-directed algorithm with a fixed seed: closeness on the page follows the links, the axes mean nothing. {bm['brands_total'] - bm['brands_linked']} brands have no link and are not drawn.</p>
 </div></section>
 
 <section class="band sec"><div class="wrap">
-<h2>Formula types inside a category</h2>
+<h2>Inside one category: product neighbourhoods</h2>
+<p>Pick a category to see every product linked to its ten closest products by ingredients. Communities are coloured only where they pass the stability bar; elsewhere the page says so and shows the links alone.</p>
+<div id="px" class="explorer"><p class="note">Loading…</p></div>
+</div></section>
+
+<section class="band sec"><div class="wrap">
+<h2>Ingredient-profile communities inside a category</h2>
 <p>For each category, every product is linked to its ten closest products by ingredients, and a clustering method (Leiden) splits the network into groups. A group is described only if the split comes out nearly the same in ten runs with different random seeds (average agreement, ARI, of 0.8 or more; rule set in advance). {r['categories_reported']} categories pass: {', '.join(rep)}.</p>
 <div class="tabs" role="tablist" id="tabs"></div>
 <div class="cards" id="cards"></div>
@@ -252,14 +315,14 @@ def network_page():
 <section class="band sec"><div class="wrap grid2">
 <div>
 <h2>Why most categories are left out</h2>
-<p>In skincare categories such as serums and moisturisers, the groups change from run to run. That means there is no clear set of formula types there, or the data cannot show one. Either way, describing them would be reading patterns into noise.</p>
+<p>In skincare categories such as serums and moisturisers, the groups change from run to run. That means there is no clear set of ingredient-profile communities there, or the data cannot show one. Either way, describing them would be reading patterns into noise.</p>
 <p class="note">Agreement between runs (ARI): 1 means identical groups in every run, 0 means no more alike than chance.</p>
 </div>
 <div class="chart" id="stab"></div>
 </div></section>
 
 <footer class="band"><div class="wrap">
-<p><b>Data.</b> Sephora product listings, March 2023 (Kaggle, CC BY 4.0); same-brand formula families merged first. Method and tests: <code>research/networks/beauty_network.py</code>; decision D49.</p>
+<p><b>Data.</b> Sephora product listings, March 2023 (Kaggle, CC BY 4.0); same-brand product families merged first. Method and tests: <code>research/networks/beauty_network.py</code>; decision D49.</p>
 <p>Gloss Margin · Research by Nahian Ibnat · Not gossip. Econometrics.</p>
 </div></footer>
 
@@ -304,10 +367,11 @@ function cards(){{
  document.getElementById('cards').innerHTML=D.clusters.filter(c=>c.category===cur).sort((a,b)=>b.products-a.products).map((c,i)=>`<div class="card"><h3>Group ${{i+1}}</h3><p class="note">${{c.products}} products from ${{c.brands}} brands, including ${{c.top_brands.slice(0,3).join(', ')}}</p>`+
   c.defining_ingredients.map(g=>`<div class="ing"><span>${{g.name}}</span><span class="t" title="${{Math.round(g.share_in_cluster*100)}}% in group, ${{Math.round(g.share_in_category*100)}}% in category"><span style="width:${{g.share_in_cluster*100}}%"></span><i style="left:calc(${{g.share_in_category*100}}% - 1px)"></i></span><em>${{Math.round(g.share_in_cluster*100)}}% / ${{Math.round(g.share_in_category*100)}}%</em></div>`).join('')+'</div>').join('');
 }}
-const draw=()=>{{map();stab();cards()}};draw();addEventListener('resize',()=>{{map();stab()}});
-new MutationObserver(()=>{{map();stab()}}).observe(document.documentElement,{{attributes:true,attributeFilter:['data-theme']}});
+const draw=()=>{{stab();cards()}};draw();addEventListener('resize',stab);
+new MutationObserver(stab).observe(document.documentElement,{{attributes:true,attributeFilter:['data-theme']}});
 }}
 </script>
+<script src="assets/network-explorer.js" defer></script>
 """ + TAIL
     (ROOT / "docs/beauty-network.html").write_text(html)
 

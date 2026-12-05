@@ -84,6 +84,7 @@ def brand_map(M: S.IngredientMatrix) -> dict:
     g.add_vertices(nodes)
     g.add_edges(list(zip(e.u, e.v)))
     g.es["weight"] = e.w.tolist()
+    import random; random.seed(7); ig.set_random_number_generator(random)  # deterministic layout
     lay = g.layout_fruchterman_reingold(weights="weight", niter=2000, seed=np.random.default_rng(7).random((len(nodes), 2)).tolist())
     xy = np.array(lay.coords)
     xy = (xy - xy.min(0)) / np.maximum(np.ptp(xy, axis=0), 1e-9)

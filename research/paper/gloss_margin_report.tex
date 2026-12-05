@@ -32,6 +32,7 @@
 \titlespacing*{\section}{0pt}{14pt}{6pt}
 \titlespacing*{\subsection}{0pt}{10pt}{4pt}
 \usepackage{fancyhdr}
+\setlength{\headheight}{14.5pt}
 \pagestyle{fancy}
 \fancyhf{}
 \renewcommand{\headrulewidth}{0pt}
@@ -73,10 +74,12 @@
 {\large Nahian Ibnat\par}
 \vspace{0.4cm}
 {\large December 2026\par}
+\vspace{0.2cm}
+{\normalsize Version 2.0 (corrections and added checks; see \cref{app:changes})\par}
 \vfill
 \begin{minipage}{0.88\linewidth}
 \small
-\textbf{Abstract.} This report studies \nRawProducts{} beauty products listed by Sephora in the United States in March 2023, together with the company filings behind three celebrity-linked brand deals. It asks three questions. How alike are products from different brands, judged by their ingredient lists? How far apart are their prices? And when large firms buy celebrity-linked brands, what do their accountants say they bought? Products from different brands rarely share most of their ingredients: of \nPairsAll{} cross-brand pairs in the same category, \nCloseSeven{} share at least 70\%. Among those close pairs, \nTwoSeven\% still differ in unit price by a factor of two or more, against \nTwoAll\% of all pairs. Brand identity accounts for \nBetweenShare\% of the variation in unit prices within categories, and celebrity-founded brands are priced close to a typical brand. In the three acquisitions, most of the value was recorded either as contracts with the founder (79.8\% for Kylie Cosmetics) or as goodwill (50.7\% and 57.1\% for Naturium and rhode). All results are associations in one cross-section. The ingredient-matching check set before the work began was not passed (\nPFourAcc\% against a 95\% target), so the similarity results are reported as exploratory.
+\textbf{Abstract.} This report studies \nRawProducts{} beauty products listed by Sephora in the United States in March 2023, together with the company filings behind three celebrity-linked brand deals. It asks three questions. How alike are products from different brands, judged by their ingredient lists? How far apart are their prices? And when large firms buy celebrity-linked brands, what do their accountants say they bought? Products from different brands rarely share most of their ingredients: of \nPairsAll{} cross-brand pairs in the same category, \nCloseSevenAll{} share at least 70\% of their disclosed ingredients. Of the \nCloseSeven{} such pairs whose unit prices can be compared, \nTwoSeven\% still differ in unit price by a factor of two or more, against \nTwoAll\% of all \nPairsPriced{} pairs with comparable prices. Brand identity accounts for \nBetweenShare\% of the variation in unit prices within categories, and the price level of celebrity-founded brands cannot be told apart from that of a typical brand; with nine founder groups, this result is inconclusive. In the three acquisitions, most of the value was recorded either as contracts with the founder (79.8\% for Kylie Cosmetics) or as goodwill (50.7\% and 57.1\% for Naturium and rhode). All results are associations in one cross-section. The ingredient-matching check set before the work began was not passed (\nPFourAcc\% against a 95\% target), so the similarity results are reported as exploratory, and counts of close matches are estimates that move in both directions under other reasonable cleaning choices.
 
 \medskip
 \textbf{Keywords:} product differentiation, hedonic prices, ingredient similarity, brand premium, purchase price allocation, intangible assets
@@ -92,7 +95,7 @@
 % ================================================================ 1 introduction
 \section{Introduction}\label{sec:intro}
 
-A \enquote{dupe} is a cheaper product sold as an alternative to a better-known one, a word taken from \enquote{duplicate} in online shopping talk \parencite{trustedreviews}. The idea rests on an economic claim: that two products can be close substitutes in what they contain while their prices differ a great deal. Beauty products make this claim testable, because sellers in the United States and the European Union must print a full list of ingredients on the pack \parencite{cfr701,eu2009}. If two products list the same ingredients, a buyer can see it.
+A \enquote{dupe} is a cheaper product sold as an alternative to a better-known one, a word taken from \enquote{duplicate} in online shopping talk \parencite{trustedreviews}. The idea rests on an economic claim: that two products can be close substitutes in what they contain while their prices differ a great deal. Beauty products make this claim testable, because sellers in the United States must print a full list of ingredients on the pack \parencite{cfr701}, as must sellers in the European Union \parencite{eu2009}. If two products list the same ingredients, a buyer can see it. In this report, a \emph{dupe} or \emph{close match} means only a product from another brand whose disclosed ingredient list is similar. Labels give names, not amounts, so a close match says nothing about efficacy, safety or the full formulation.
 
 This report uses that disclosure to look at three linked questions. The first is about product markets: how alike are products from different brands, and how far apart are their prices? The second is about pricing: which observable features move with price, and do brands founded by celebrities charge more? The third is about corporate finance: when a large firm buys a brand linked to a famous founder, how does it record what it paid? The data are \nRawProducts{} products listed on Sephora's United States website in March 2023 \parencite{inky2023} and the annual reports of the buyers \parencite{coty2020,coty2023,elf2024,elf2026}.
 
@@ -121,7 +124,7 @@ A \emph{copycat} imitates features of a leading brand to benefit from its standi
 
 Two standard measures are used here. The \emph{Jaccard index} is the number of items two sets share divided by the number of items in either set \parencite{jaccard1912}. \emph{Term frequency--inverse document frequency} (TF-IDF) weighting gives each word a weight that rises with its count in a document and falls with the number of documents that contain it, so rare words count more \parencite{salton1988}.
 
-Ingredient lists follow legal rules that shape what similarity can mean. In the European Union, ingredients are listed in descending order of weight, but those below 1\% may be listed in any order after those above 1\% \parencite{eu2009}. The United States rule also lists ingredients in descending order of predominance, with a similar exception below 1\% \parencite{cfr701}. Ingredient names follow a common glossary based on the \emph{International Nomenclature of Cosmetic Ingredients} (INCI), and colourants are named by their \emph{Colour Index} (CI) numbers \parencite{eu2019}. Two consequences follow. A shared list does not mean a shared formula, because amounts are not disclosed. And list order carries information only above roughly 1\%.
+Ingredient lists follow legal rules that shape what similarity can mean. The data come from a United States retailer, so the United States rule is the relevant one: ingredients are listed in descending order of predominance, and those at 1\% or less may follow in any order \parencite{cfr701}. The European Union rule is similar \parencite{eu2009}. Ingredient names follow a common glossary based on the \emph{International Nomenclature of Cosmetic Ingredients} (INCI), and colourants are named by their \emph{Colour Index} (CI) numbers \parencite{eu2019}. Two consequences follow. A shared list does not mean a shared formula, because amounts are not disclosed. And list order carries information only above roughly 1\%.
 
 \subsection{Unit prices and pack size}
 
@@ -194,7 +197,7 @@ Accuracy was checked on a random sample of 300 strings (150 drawn evenly from di
 \begin{equation}\label{eq:wilson}
 \frac{\hat{p} + \frac{z^2}{2n} \pm z\sqrt{\frac{\hat{p}(1-\hat{p})}{n} + \frac{z^2}{4n^2}}}{1 + \frac{z^2}{n}}, \qquad z = 1.96 .
 \end{equation}
-The pass rule was $\hat{p} \geq 0.95$. A \emph{false merge} joins two different ingredients and can create a false match between products; a \emph{false split} gives one ingredient two names and can only hide a match. Accuracy weighted by how often each string is used was also reported, with a bootstrap interval \parencite{efron1979}. Agreement between the AI review and the human spot-check was measured with Cohen's kappa \parencite{cohen1960},
+The pass rule was $\hat{p} \geq 0.95$. A \emph{false merge} joins two different ingredients and can create a false match between products; a \emph{false split} gives one ingredient two names and usually lowers measured overlap. These are not the only errors: an ingredient missed on one label, label text read as an ingredient, or a shared \enquote{may contain} list can raise or lower similarity (\cref{sec:robust}). Accuracy weighted by how often each string is used was also reported, with a bootstrap interval \parencite{efron1979}. Agreement between the AI review and the human spot-check was measured with Cohen's kappa \parencite{cohen1960},
 \begin{equation}\label{eq:kappa}
 \kappa = \frac{p_o - p_e}{1 - p_e},
 \end{equation}
@@ -283,11 +286,11 @@ Spot-check: disagreements in 40, Cohen's $\kappa$ & \nSpotDis, \nSpotKappa & \\
 \end{threeparttable}
 \end{table}
 
-In economic terms, \cref{tab:p5} says the matching is reliable for the ingredients that make up most of what is sold and weak for the long tail of rare names. Because every error is a false split, errors push measured similarity down: products can look less alike than they are, never more. Counts of close pairs below are therefore lower bounds.
+In economic terms, \cref{tab:p5} says the matching is reliable for the ingredients that make up most of what is sold and weak for the long tail of rare names. No false merges were found in the sample, but with 300 strings the one-sided 95\% upper bound on the false-merge rate is about 1\%, so they cannot be ruled out. Version 1 of this report said that errors could only hide matches and that counts were lower bounds; that claim was wrong and is withdrawn. Other error types and cleaning choices move counts in both directions (\cref{sec:robust}), so the counts below are estimates, not bounds.
 
 \subsection{The dupe economy}\label{sec:dupe}
 
-\textit{Exploratory (\cref{sec:limits}).} Close ingredient matches across brands are rare. Of \nPairsAll{} cross-brand pairs in the same category, \nCloseFive{} share at least half their ingredients, \nCloseSeven{} at least 70\% and \nCloseNine{} at least 90\% (\cref{tab:dupe}). The close pairs fall in \nCatsSeven{} categories, all of them makeup and mostly eye and lip products.
+\textit{Exploratory (\cref{sec:limits}).} Close ingredient matches across brands are rare. Of \nPairsAll{} cross-brand pairs in the same category, \nCloseFiveAll{} share at least half their disclosed ingredients, \nCloseSevenAll{} at least 70\% and \nCloseNineAll{} at least 90\%. Price comparisons need both products' unit prices in the same unit, which holds for \nPairsPriced{} pairs; among these, \nCloseFive{}, \nCloseSeven{} and \nCloseNine{} pass the same three cut-offs (\cref{tab:dupe}). Pairs are not independent observations: one product can appear in many pairs, so these counts and shares are descriptive, and no test here treats pairs as independent. The close pairs fall in \nCatsSeven{} categories, all of them makeup and mostly eye and lip products.
 
 \begin{table}[H]
 \centering
@@ -296,7 +299,7 @@ In economic terms, \cref{tab:p5} says the matching is reliable for the ingredien
 \small
 \begin{tabularx}{\linewidth}{Xrrr}
 \toprule
-Ingredient overlap ($J_{ij}$) & Pairs & Median price gap ($R_{ij}$) & Share with $R_{ij} \geq 2$ \\
+Ingredient overlap ($J_{ij}$) & Priced pairs & Median price gap ($R_{ij}$) & Share with $R_{ij} \geq 2$ \\
 \midrule
 50\% or more & \nCloseFive & \nMedFive & \nTwoFive\% \\
 70\% or more & \nCloseSeven & \nMedSeven & \nTwoSeven\% \\
@@ -304,7 +307,7 @@ Ingredient overlap ($J_{ij}$) & Pairs & Median price gap ($R_{ij}$) & Share with
 All pairs with comparable units & \nPairsPriced & \nMedAll & \nTwoAll\% \\
 \bottomrule
 \end{tabularx}
-\tablenote{\textit{Note.} $J_{ij}$ from \cref{eq:jaccard}, $R_{ij}$ from \cref{eq:ratio}. Pairs where both products have a unit price in the same unit. Same-brand pairs and formula families excluded. Source: \textcite{inky2023}; calculations in \texttt{research/similarity/dupe\_economy.py} \parencite{glossmargin}.}
+\tablenote{\textit{Note.} $J_{ij}$ from \cref{eq:jaccard}, $R_{ij}$ from \cref{eq:ratio}. Priced pairs: both products have a unit price in the same unit (\nPairsPriced{} of \nPairsAll{} pairs). Same-brand pairs and same-brand product families excluded. Source: \textcite{inky2023}; calculations in \texttt{research/similarity/dupe\_economy.py} \parencite{glossmargin}.}
 \end{threeparttable}
 \end{table}
 
@@ -342,22 +345,22 @@ Close pairs also have shorter lists, a median of \nLenClose{} ingredients agains
 
 \subsection{The beauty network}\label{sec:network}
 
-\textit{Exploratory (\cref{sec:limits}).} Linking brands with at least one pair sharing half its ingredients joins \nBrandsLinked{} of \nBrandsTotal{} brands through \nBrandLinks{} links, built from \nBrandPairs{} product pairs; \nBrandGiant{} brands form one connected group. The most linked brands are ONE/SIZE by Patrick Starrr, Charlotte Tilbury and SEPHORA COLLECTION. A central position reflects range as much as shared formulas: a brand with more products has more chances to match one.
+\textit{Exploratory (\cref{sec:limits}).} Linking brands with at least one pair sharing half its ingredients joins \nBrandsLinked{} of \nBrandsTotal{} brands through \nBrandLinks{} links, built from \nBrandPairs{} product pairs; \nBrandGiant{} brands form one connected group. The most linked brands are ONE/SIZE by Patrick Starrr, Charlotte Tilbury and SEPHORA COLLECTION. A central position reflects range as much as overlapping ingredient lists: a brand with more products has more chances to match one.
 
 Within categories, Leiden groups were stable enough to describe in only \nCatsReported{} of \nCatsTested{} tested categories (\cref{fig:ari}).
 
 \begin{figure}[H]
 \centering
 \includegraphics[width=\linewidth]{figures/fig_cluster_stability.pdf}
-\caption{Run-to-run stability of formula groups by category (number of products in brackets). Filled points pass the 0.8 rule and are described in \cref{tab:clusters}. Source: \textcite{inky2023}; author's calculations with the Leiden algorithm \parencite{traag2019}.}\label{fig:ari}
+\caption{Run-to-run stability of ingredient-profile communities by category (number of products in brackets). Filled points pass the 0.8 rule and are described in \cref{tab:clusters}. Source: \textcite{inky2023}; author's calculations with the Leiden algorithm \parencite{traag2019}.}\label{fig:ari}
 \end{figure}
 
-\Cref{fig:ari} shows that stable groups exist in foundation, eyebrow products and body lotions, while skincare categories such as serums and moisturisers fall well short of the rule. Economically, this suggests that foundations and brow products come in a few distinct formula types (a buyer choosing among brands is often choosing within one type), while serums vary along too many ingredients to fall into stable types. It may also mean the data cannot show the types; the two readings cannot be told apart here.
+\Cref{fig:ari} shows that stable groups exist in foundation, eyebrow products and body lotions, while skincare categories such as serums and moisturisers fall well short of the rule. Economically, this suggests that the disclosed ingredient lists of foundations and brow products fall into a few distinct profiles (a buyer choosing among brands is often choosing within one profile), while serums vary along too many ingredients to form stable communities. These are communities of disclosed ingredient sets, not formula types, since amounts are not known. It may also mean the data cannot show such communities; the two readings cannot be told apart here.
 
 \begin{table}[H]
 \centering
 \begin{threeparttable}
-\caption{Formula groups in the three stable categories}\label{tab:clusters}
+\caption{Ingredient-profile communities in the three stable categories}\label{tab:clusters}
 \footnotesize
 \begin{tabularx}{\linewidth}{lrrX}
 \toprule
@@ -386,7 +389,7 @@ The price model covers \nPriceN{} products from \nPriceBrands{} brands in \nPric
 
 Pack size has an elasticity of $\beta = \nSizeB$ (95\% interval \nSizeLo{} to \nSizeHi). A 10\% larger pack has a unit price about 8\% lower, so the listed price rises by only about 1\% for each 10\% of extra product: strong quantity discounts, the opposite of a quantity surcharge \parencite{sprott2003}. Comparing products without adjusting for size would therefore confuse pack size with price level.
 
-Celebrity-founded brands (\nCelebBrands{} brands, \nCelebGroups{} founder groups, \nCelebProducts{} products) are priced at \nCelebIndex{} times a typical brand on the brand index, with permutation $p = \nCelebP$ by \cref{eq:perm}; dropping one founder group at a time gives a range of \nLooLo{} to \nLooHi. The hedonic coefficient is \nCelebPct\% (95\% interval \nCelebLo{} to \nCelebHi\%). Both say the same thing: there is no sign that celebrity founders, as a group, price above brands with similar products. Their indices spread widely, from well below to well above typical, so whatever fame adds is not a uniform premium. This is a statement about prices, not about sales, for which \textcite{elberse2012} find positive endorsement associations.
+Celebrity-founded brands (\nCelebBrands{} brands, \nCelebGroups{} founder groups, \nCelebProducts{} products) are priced at \nCelebIndex{} times a typical brand on the brand index, with permutation $p = \nCelebP$ by \cref{eq:perm}; dropping one founder group at a time gives a range of \nLooLo{} to \nLooHi. The hedonic coefficient is \nCelebPct\% (95\% interval \nCelebLo{} to \nCelebHi\%). Both estimates are close to zero and both are imprecise: the interval runs from a sizeable discount to a sizeable premium, and with \nCelebGroups{} founder groups the test has little power. The result is inconclusive. It does not show that celebrity founders price like other brands, only that these data cannot tell. Their indices also spread widely, from well below to well above typical. This is a statement about prices, not about sales, for which \textcite{elberse2012} find positive endorsement associations.
 
 \subsection{Ownership}\label{sec:owner}
 
@@ -449,14 +452,18 @@ Coty's second Kardashian-Jenner deal shows how such a contract can end. On 4 Jan
 
 By 30 June 2024 the stake was carried at \$5.6 million \parencite{coty2025q}. On 21 March 2025 the collaboration agreement was terminated under a sale agreement with New KKW Holdings, and Coty derecognised the agreement's remaining carrying amount of \$142.5 million \parencite{coty2025q}. Coty's annual report dates the sale of the 20\% stake to 31 March 2025 \parencite{coty2025k}; Coty's announcement said the stake went to SKIMS \parencite{coty2025p}. The total consideration received for ending the agreement and selling the stake was \$74.0 million, and Coty recognised a loss of \$71.0 million on ending the agreement and \$1.5 million on selling the stake \parencite{coty2025k}. Its third-quarter release gives the first of these losses as \$71.1 million \parencite{coty2025r}.
 
-Read with \cref{sec:deals}, the case shows the risk in founder contracts. Coty paid \$200.0 million and received \$74.0 million in consideration about four years later. This comparison ignores the time value of money and any profit Coty earned from the agreement in between, which the filings do not report by brand. It shows how an asset recorded as a contract can lose most of its book value when the relationship ends; it does not show why the relationship ended.
+Read with \cref{sec:deals}, the case shows the risk in founder contracts. Coty paid \$200.0 million and received \$74.0 million in consideration about four years later. This comparison ignores the time value of money and any profit Coty earned from the agreement in between, which the filings do not report by brand, so the two figures are not a measure of return or of a realised loss on the deal. The case shows how an asset recorded as a contract can lose most of its book value when the relationship ends; it does not show why the relationship ended.
 
 % ================================================================ 6 robustness
 \section{Robustness}\label{sec:robust}
 
-Three checks test whether the similarity results depend on choices made. First, using only common ingredients (the top tenth by use, \nCommonKept{} ingredients, where matching was \nPFourFreq\% accurate), \nCommonSeven{} pairs are close instead of \nCloseSeven{}; \nCommonOverlap\% of the original close pairs are still found, and the median gap is \nCommonMedSeven{}. Matching errors in rare names do not drive the results. Second, with TF-IDF cosine similarity \parencite{salton1988}, which weights rare ingredients more, \nTfidfShare\% of close pairs also score 0.7 or more (median \nTfidfMed). Third, without merging formula families first, there are \nFamSeven{} close pairs with a median gap of \nFamMedSeven{}. The method chosen for similarity does not change the picture.
+Three checks test whether the similarity results depend on choices made. First, using only common ingredients (the top tenth by use, \nCommonKept{} ingredients, where matching was \nPFourFreq\% accurate), \nCommonSeven{} pairs are close instead of \nCloseSeven{}; \nCommonOverlap\% of the original close pairs are still found, and the median gap is \nCommonMedSeven{}. Matching errors in rare names do not drive the results. Second, with TF-IDF cosine similarity \parencite{salton1988}, which weights rare ingredients more, \nTfidfShare\% of close pairs also score 0.7 or more (median \nTfidfMed). Third, without merging formula families first, there are \nFamSeven{} close pairs with a median gap of \nFamMedSeven{}. The broad picture holds under these choices, but the exact counts do not, as the next checks show.
 
-For prices, the celebrity result holds when each founder group is dropped in turn (\cref{sec:price}). The blind check that would choose the best similarity measure on human judgements of product pairs was not done, so Jaccard is used as the simplest measure.
+\textbf{Direction of cleaning errors.} Version 1 claimed that matching errors could only lower similarity. A direct test refutes this. Removing ingredients marked \enquote{may contain} moves the count of close priced pairs from \nCloseSeven{} to \nErrOpt{} (\nErrOptLost{} lost, \nErrOptNew{} new); removing colourants gives \nErrCol{} (\nErrColNew{} new); undoing the engine 1.4 merges gives \nErrUnmerged{}; and comparing raw label strings with no matching gives \nErrRaw{}. Across these choices the count ranges from \nErrLo{} to \nErrHi{}, while the median price gap among close pairs stays between about 1.3 and 1.6. The count is sensitive to cleaning; the price pattern is less so.
+
+\textbf{Choice of similarity measure.} A relevance check compared five measures: Jaccard, TF-IDF cosine, IDF-weighted Jaccard, a rank-weighted cosine that gives more weight to ingredients early on the label, and their average. For \nRelQueries{} randomly drawn products, the top five matches of every measure were pooled (\nRelPairs{} pairs) and graded 0, 1 or 2 for comparability. Precision at 5, the share of the top five graded 1 or 2, was \nRelJac\% for Jaccard, \nRelTfidf\% for TF-IDF, \nRelWJ\% for weighted Jaccard, \nRelRank\% for the rank-weighted measure and \nRelComp\% for the average; normalised discounted cumulative gain \parencite{jarvelin2002} was \nRelNdcgJac{} for Jaccard and \nRelNdcgRank{} for the rank-weighted measure. The 95\% bootstrap interval for the difference in precision between the rank-weighted measure and Jaccard runs from \nRelDiffLo{} to \nRelDiffHi{} points, so no measure is shown to be better, and Jaccard is kept. \textbf{The grades were made by an AI model (Claude), not by a person.} They test the measures against one consistent judge, not against human judgement, and the grading sheet showed ingredients in label order, which may favour the rank-weighted measure. A blind sheet for human grading exists but has not been completed, so agreement between graders is not reported. Top-five lists also shift when ingredients are dropped at random: with 10\% of ingredients removed, \nRelStabJac\% of Jaccard's top five stay the same.
+
+\textbf{Price model.} The celebrity result holds when each founder group is dropped in turn (\cref{sec:price}). Six further versions of \cref{eq:hedonic}, added after the main results were known, leave out fragrance, keep only products with listed highlights, trim the top and bottom 1\% of prices, weight brands equally, add ratings and reviews, or use errors that are not clustered. The anti-aging difference stays between +\nAntiMin\% and +\nAntiMax\% with every clustered interval above zero; the celebrity difference stays between \nCelebSpecMin\% and \nCelebSpecMax\% with every clustered interval spanning zero widely. Unclustered intervals are much narrower, which shows why errors are clustered by brand \parencite{cameron2015}.
 
 % ================================================================ 7 discussion
 \section{Discussion}\label{sec:discussion}
@@ -470,20 +477,22 @@ For buyers, the practical reading is narrow. In eyeliner, brow and mascara lines
 % ================================================================ 8 limitations
 \section{Limitations and changes to the plan}\label{sec:limits}
 
-\textbf{Ingredient matching.} The check required 95\% accuracy; the final engine reached \nPFourAcc\% (\cref{tab:p5}). The plan said similarity results would not be published until the check passed. After the result was known, that rule was relaxed: the similarity sections were published as exploratory, with the failure stated. This is a change to the plan, not a pass. It rests on two facts: there were no false merges, so errors can hide matches but not invent them, and the results hold on common ingredients alone (\cref{sec:robust}).
+\textbf{Ingredient matching.} The check required 95\% accuracy; the final engine reached \nPFourAcc\% (\cref{tab:p5}). The plan said similarity results would not be published until the check passed. After the result was known, that rule was relaxed: the similarity sections were published as exploratory, with the failure stated. This is a change to the plan, not a pass. Version 1 justified this partly by saying that errors could only hide matches; that reasoning was wrong (\cref{sec:robust}). What remains is that the price pattern among close pairs is stable across cleaning choices, while the counts are not, so the similarity results stay exploratory.
 
 \textbf{Labels made with AI help.} No round of labels was made by a person working without AI help. The final labels are an AI review checked by a blind spot-check that was itself done with AI help (\cref{app:p5}). The agreement measured is therefore between two reviews, at least one of them automated.
 
 \textbf{Data.} The data cover one retailer, one country and one month. Prices are list prices, not transaction prices, and there are no sales. Fragrance, sets and multi-shade products are left out of the similarity work.
 
-\textbf{Ownership.} Only \nVOne\% of listings have an owner verified in a primary source, against a target of 90\%, so ownership results are a verified floor and no concentration measures are reported.
+\textbf{Ownership.} Two shares answer different questions. The operating group is known for brands behind \nGroupKnown\% of listings; for \nVOne\%, both the owner and the type of relationship (control or licence) are verified in a document dated near March 2023. The gap comes from brands known only through an official announcement and from brands that appear in a group's reporting without the type of tie being disclosed. The target was 90\% on the stricter measure, so ownership results are a verified floor and no concentration measures are reported. All shares are of listings, not of sales.
 
-\textbf{Deals.} Three deals are too few for general claims. The deal figures were checked against the filings themselves on 5 December 2026 \parencite{glossmargin}.
+\textbf{Similarity labels.} The relevance grades in \cref{sec:robust} were made by an AI model, not by a person, and are disclosed as such. They are not independent human validation.
+
+\textbf{Deals.} Three deals are too few for general claims. They were chosen because their allocations are public and the brands are linked to a founder with a large public following; that classification is the author's, not the filers'. The useful lives of founder contracts are accounting estimates made at closing, and later impairments or terminations, as in the KKW case, can change what was recorded. The deal figures were checked against the filings themselves on 5 December 2026 \parencite{glossmargin}.
 
 % ================================================================ 9 conclusion
 \section{Conclusion}\label{sec:conclusion}
 
-Using public ingredient lists, this report finds that products from different brands at Sephora rarely share most of their ingredients, that close matches cluster in eye and lip makeup, and that among them one in four still costs at least twice as much per unit. Brand identity accounts for about three quarters of within-category price variation, celebrity founders show no uniform price premium, and buyers of celebrity-linked brands record most of the value as founder contracts or goodwill. The similarity results are exploratory because the ingredient-matching check fell short of its target. Future work could use a reference ingredient database to raise matching accuracy, add sales or transaction prices, and follow prices over time.
+Using public ingredient lists, this report finds that products from different brands at Sephora rarely share most of their ingredients, that close matches cluster in eye and lip makeup, and that among them one in four still costs at least twice as much per unit. Brand identity accounts for about three quarters of within-category price variation, the price level of celebrity-founded brands is inconclusive (close to typical, but imprecise), and buyers of celebrity-linked brands record most of the value as founder contracts or goodwill. The similarity results are exploratory because the ingredient-matching check fell short of its target. Future work could use a reference ingredient database to raise matching accuracy, add sales or transaction prices, and follow prices over time.
 
 % ================================================================ references
 \newpage
@@ -514,6 +523,10 @@ Engine & Labels & Accuracy & Outcome \\
 
 \Cref{tab:p5hist} shows accuracy rising from 85.0\% to \nPFourAcc\% over three rounds while staying below the target. Gains came from the rare tail; much of what remains is text on labels that no rule can identify, such as cut-off names or shade labels.
 
+\section{Changes from version 1}\label{app:changes}
+
+Version 2.0 (December 2026) corrects four statements in version 1 and adds checks. (1) Version 1 said matching errors could only hide matches and that counts of close pairs were lower bounds. A direct test shows counts move in both directions under other cleaning choices (\cref{sec:robust}); the claim is withdrawn. (2) Version 1 gave the count of close pairs among priced pairs (\nCloseSeven{}) next to the number of all pairs (\nPairsAll{}). Both denominators are now stated: \nCloseSevenAll{} of all \nPairsAll{} pairs, \nCloseSeven{} of \nPairsPriced{} priced pairs. (3) \enquote{Formula types} and \enquote{formula groups} are renamed ingredient-profile communities, since amounts are not disclosed. (4) The celebrity result is described as inconclusive rather than as showing no premium. Added: the cleaning-error test, the AI-graded relevance check of five similarity measures, six further price specifications, the ownership definitions, and the Coty and KKW comparison stated as book values rather than a return. Decisions D54 to D57 in the project's decision log record these changes \parencite{glossmargin}.
+
 \section{Replication}\label{app:replication}
 
 All code and derived data are public \parencite{glossmargin}. With the raw file from \textcite{inky2023} in \texttt{data/raw/}, the commands below rebuild every number in this report.
@@ -522,8 +535,11 @@ All code and derived data are public \parencite{glossmargin}. With the raw file 
 \begin{verbatim}
 python pipelines/build_db.py
 python research/similarity/dupe_economy.py
+python research/similarity/error_direction.py
+python research/similarity/relevance_eval.py score
 python research/networks/beauty_network.py
 python research/econometrics/price_architect.py
+python research/econometrics/price_specs.py
 python research/paper/make_assets.py
 python research/paper/make_tables.py
 \end{verbatim}

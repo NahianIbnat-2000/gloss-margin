@@ -1,0 +1,27 @@
+name: ci
+on:
+  push: { branches: [master] }
+  pull_request:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13", cache: pip }
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - name: Install
+        run: |
+          pip install -r requirements-lock.txt
+          python -m playwright install --with-deps chromium
+      - name: Rebuild everything from the raw file
+        run: bash scripts/rebuild.sh
+      - name: Check the rebuild changed no committed numbers
+        run: git diff --stat --exit-code -- outputs/tables docs/data ':!outputs/tables/relevance_eval_results_AI.json' ':!outputs/tables/beauty_network.json' ':!docs/data/network.json'  # latency and layout coordinates can differ by machine
+      - name: Python tests
+        run: python -m pytest -q tests --ignore=tests/browser
+      - name: Valuation maths tests
+        run: node --test tests/js/valuation.test.js
+      - name: Browser tests (desktop, mobile, light, dark, keyboard, contrast)
+        run: python -m pytest -q tests/browser

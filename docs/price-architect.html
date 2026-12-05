@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Price Architect</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,600;6..96,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#FFF8EF,#151112);--ink:light-dark(#171717,#FFF8EF);--mute:light-dark(#5b5552,#c9bfbb);
+--pink:light-dark(#A8183F,#E0607E);--on-pink:light-dark(#FFF8EF,#151112);--berry:#7E1734;--tint:#F5B8CB;--chrome:light-dark(#C7CBD1,#4a4446);
+--line:light-dark(#e8ddd2,#3a3133);--card:light-dark(#fffdf9,#1f1919);--grid:light-dark(#eee4da,#2c2426)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Bodoni Moda",Georgia,serif;font-weight:800;line-height:1.05;text-wrap:balance;margin:0 0 .4em}
+h1{font-size:clamp(30px,4.6vw,50px)}h2{font-size:clamp(24px,3.2vw,36px)}
+h3{font:600 17px/1.3 Inter,sans-serif;margin:0 0 .4em}
+p{max-width:70ch;margin:.5em 0}a{color:var(--pink)}
+.band{padding:clamp(28px,4vw,60px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+.top{background:var(--berry);color:#FFF8EF}.top a{color:#FFF8EF}
+.kick{font-size:14px;opacity:.85;margin-bottom:10px}.lede{font-size:18px;max-width:64ch}
+.flag{margin-top:22px;border:1.5px dashed #F5B8CB;border-radius:14px;padding:14px 18px;max-width:860px;font-size:15px}
+.flag b{display:block;font-size:13px;letter-spacing:.04em;margin-bottom:4px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:24px;max-width:960px}
+.stats div{background:rgba(255,248,239,.1);border-radius:14px;padding:12px 16px}
+.stats b{display:block;font:800 30px/1.1 "Bodoni Moda",Georgia,serif;font-variant-numeric:tabular-nums}
+.stats span{font-size:14px;color:#f3d3dc}
+.note{font-size:13px;color:var(--mute)}
+.sec{border-top:1px solid var(--line)}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{font-weight:600;color:var(--mute);font-size:12.5px}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.scroll{overflow-x:auto}
+.chart{position:relative;margin-top:12px}
+.chart svg{display:block;width:100%;height:auto;overflow:visible}
+.tip{position:absolute;pointer-events:none;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 11px;font-size:13px;box-shadow:0 4px 18px rgba(0,0,0,.12);opacity:0;transition:opacity .12s;max-width:260px;z-index:5}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,3vw,44px);align-items:start}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px;margin-top:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.card h3{margin-bottom:2px}.card .note{margin:0 0 8px}
+.ing{display:grid;grid-template-columns:minmax(0,1fr) 92px 4.2em;gap:8px;align-items:center;font-size:13px;margin:5px 0}
+.ing .t{position:relative;height:10px;background:var(--grid);border-radius:5px}
+.ing .t span{position:absolute;left:0;top:0;bottom:0;border-radius:5px;background:var(--pink)}
+.ing .t i{position:absolute;top:-3px;bottom:-3px;width:2px;background:var(--ink)}
+.ing em{font-style:normal;text-align:right;font-variant-numeric:tabular-nums;color:var(--mute)}
+.key{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--mute);margin-top:6px}
+.key i{display:inline-block;vertical-align:-1px;margin-right:6px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.tabs button{font:600 14px Inter,sans-serif;min-height:40px;padding:0 16px;border-radius:20px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--pink);border-color:var(--pink);color:var(--on-pink)}
+.ctl{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:end;margin:12px 0}
+.ctl label.chk{flex-direction:row;align-items:center;gap:8px;color:var(--ink);min-height:42px}.ctl label.chk input{width:18px;height:18px;accent-color:var(--pink)}
+details.tbl{margin-top:16px}details.tbl summary{cursor:pointer;font-weight:600;min-height:32px}
+.ctl label{display:flex;flex-direction:column;gap:4px;font-size:13.5px;color:var(--mute);flex:1 1 240px}
+input[type=search],select{font:15px Inter,sans-serif;min-height:42px;padding:0 12px;border-radius:10px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);width:100%}
+input[type=range]{width:100%;accent-color:var(--pink);min-height:28px}
+:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
+.seg{border:0;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:6px;flex:2 1 420px}.seg legend{font-size:13.5px;color:var(--mute);margin-bottom:4px}
+.seg label{flex:0 0 auto;flex-direction:row;color:var(--ink)}.seg input{position:absolute;opacity:0}
+.seg span{display:inline-block;padding:8px 14px;border-radius:20px;border:1.5px solid var(--line);background:var(--card);font-size:13.5px;cursor:pointer}
+.seg input:checked+span{background:var(--pink);border-color:var(--pink);color:var(--on-pink)}.seg input:focus-visible+span{outline:3px solid var(--pink);outline-offset:2px}
+.results{list-style:none;padding:0;margin:0;max-height:260px;overflow:auto;border-radius:10px}.results:not(:empty){border:1px solid var(--line)}
+.results button{all:unset;display:block;width:100%;box-sizing:border-box;padding:8px 12px;cursor:pointer;font-size:14px;border-bottom:1px solid var(--line)}
+.results button:hover,.results button[aria-current=true]{background:var(--grid)}.results button:focus-visible{outline:3px solid var(--pink);outline-offset:-3px}.results li.note{padding:8px 12px}
+.qcard{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--pink);border-radius:12px;padding:12px 16px;margin:14px 0 10px}
+.empty{border:1.5px dashed var(--line);border-radius:12px;padding:14px 16px;margin:10px 0}
+.lnk{font:600 13px Inter,sans-serif;background:none;border:1.5px solid var(--line);border-radius:16px;padding:5px 12px;color:var(--pink);cursor:pointer;white-space:nowrap}
+tr.cmp td{background:var(--card)}.cmpg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.cmpg h4{margin:0 0 4px;font-size:14px}.cmpg ol{margin:0;padding-left:1.4em;font-size:13px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:12px 0}.tiles div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px}
+.tiles b{display:block;font:800 26px/1.1 "Bodoni Moda",Georgia,serif;font-variant-numeric:tabular-nums}.tiles span{font-size:13px;color:var(--mute)}
+@media(max-width:700px){.cmpg{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+footer{font-size:13px;color:var(--mute)}
+#themeBtn{position:fixed;right:14px;bottom:14px;z-index:50;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:20px;padding:7px 14px;font:500 13px Inter,sans-serif;cursor:pointer}
+@media(max-width:860px){.grid2{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;color:var(--mute);font-size:12.5px}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<style>
+.chip{display:inline-block;font:600 12.5px Inter,sans-serif;padding:3px 10px;border-radius:12px;border:1.5px solid #F5B8CB;margin-left:8px;vertical-align:middle}
+.hypo{border:2px dashed var(--pink);border-radius:14px;padding:16px 18px;background:var(--card)}
+.hypo .tag{display:inline-block;font:700 12px Inter,sans-serif;letter-spacing:.05em;color:var(--pink);margin-bottom:6px}
+.big{font:800 34px/1.1 "Bodoni Moda",Georgia,serif;font-variant-numeric:tabular-nums}
+.dl a{display:inline-block;margin:4px 10px 4px 0;font-size:14px}
+</style>
+<header class="band top"><div class="wrap">
+<div class="kick"><a href="index.html">← Gloss Margin</a> · 05 The Price Architect <span class="chip">Associations, not causes</span></div>
+<h1>Within a category, most of the gap in price per 100 mL or g lies between brands.</h1>
+<p class="lede">A model of listed unit prices for 4,546 Sephora products from 261 brands, holding category and size fixed. Change the model below and see which results hold.</p>
+<div class="stats">
+<div><b>76%</b><span>of within-category unit price variance lies between brands</span></div>
+<div><b>-0.90</b><span>size elasticity: a 10% larger pack is listed about 9% cheaper per unit</span></div>
+<div><b>+31%</b><span>unit price with an "anti-aging" tag (95% CI +18% to +46%)</span></div>
+<div><b>Inconclusive</b><span>celebrity-founded brands: 0.904× a typical brand, p = 0.49, only 9 founder groups</span></div>
+</div>
+</div></header>
+
+<section class="band" id="specs"><div class="wrap">
+<h2>Specification explorer</h2>
+<p>Pick a result and see it under seven versions of the model. If a result is real in these data, it should not depend on one choice. The first row is the main model; the others were added later as checks (decision D56).</p>
+<div id="sx" class="explorer"><p class="note">Loading…</p></div>
+</div></section>
+
+<section class="band sec"><div class="wrap">
+<h2>All results in one model</h2>
+<p>Each row is the difference in unit price linked with a tag, holding category, size and the other tags fixed. Bars are 95% confidence intervals clustered by brand. Grey rows cannot be told apart from zero.</p>
+<div id="fx" class="explorer"></div>
+</div></section>
+
+<section class="band sec" id="diagnostics"><div class="wrap">
+<h2>Diagnostics</h2>
+<p>Checks on the main model's leftovers (residuals): what the model does not explain.</p>
+<div class="grid2"><div><h3>Residual distribution</h3><div class="chart" id="dh"></div><p class="note" id="dhn"></p></div>
+<div><h3>Residuals against a normal curve</h3><div class="chart" id="dq"></div><p class="note">Points on the diagonal would mean normal residuals. The tails bend away: a few products are priced far from the model, which is why the trimmed version is in the explorer.</p></div></div>
+<h3 style="margin-top:20px">Overlap between explanatory variables</h3><div id="dv"></div>
+</div></section>
+
+<section class="band sec"><div class="wrap">
+<h2>How spread out prices are</h2>
+<p>Listed price per 100 mL or 100 g in the 16 largest category-unit cells. The bar runs from the 5th to the 95th percentile; the darker part is the middle half; the line is the median. Log scale.</p>
+<div class="chart" id="bx"></div>
+</div></section>
+
+<section class="band sec" id="brands"><div class="wrap">
+<h2>Brand price index</h2>
+<p>Each brand's price level relative to a typical brand, after allowing for category and size. 1.00× is typical; 2.00× means twice the unit price of a typical brand for a similar product type and size. Brands with fewer than 5 products are estimated from very little data.</p>
+<div id="ix" class="explorer"></div>
+</div></section>
+
+<section class="band sec" id="benchmark"><div class="wrap">
+<h2>Price benchmark</h2>
+<div class="hypo"><span class="tag">MODEL OUTPUT, NOT A FAIR PRICE</span>
+<p>What the main model would predict for a product from a typical brand in a chosen category, size and set of tags, with a 95% prediction interval. It describes listed prices in March 2023. It does not say what a product should cost, and it leaves brand out on purpose: brand is most of the story.</p>
+<div id="bm"></div></div>
+</div></section>
+
+<section class="band sec"><div class="wrap">
+<h2>Downloads</h2>
+<p class="dl"><a href="data/downloads/hedonic_coefficients.csv" download>Main model coefficients (CSV)</a><a href="data/downloads/price_specs_coefficients.csv" download>All specifications (CSV)</a><a href="data/downloads/brand_price_index.csv" download>Brand price index (CSV)</a><a href="data/downloads/price_variance_by_category.csv" download>Variance by category (CSV)</a></p>
+<h3 style="margin-top:18px">What this cannot show</h3>
+<p>Why prices differ. Tags are Sephora's highlights, chosen by brands; a tag moving with price does not show it sets the price. Prices are list prices on one date, not what buyers paid. Products of one brand are alike, so standard errors are clustered by brand (261 clusters); the unclustered version in the explorer shows how much narrower intervals would wrongly look. The celebrity test rests on 9 founder groups, so it can neither show nor rule out a premium of plausible size.</p>
+<p class="note">Model: ln(price per 100) = category-unit effect + b·ln(size) + tags + error (eq. 1 in the report). Script: <code>research/econometrics/price_architect.py</code>, checks in <code>price_specs.py</code>.</p>
+</div></section>
+
+<footer class="band"><div class="wrap"><p>Data: Sephora US listings, March 2023 (Kaggle, CC BY 4.0). Gloss Margin · Research by Nahian Ibnat · Not gossip. Econometrics.</p></div></footer>
+<script src="assets/price-architect.js" defer></script>
+<button id="themeBtn" aria-label="Switch light or dark">Dark</button>
+<script>(()=>{const r=document.documentElement,b=document.getElementById('themeBtn');let t='light';try{t=localStorage.getItem('gm-theme')||'light'}catch(e){}
+const set=v=>{r.dataset.theme=v;b.textContent=v==='light'?'Dark':'Light';try{localStorage.setItem('gm-theme',v)}catch(e){}};set(t);b.onclick=()=>set(r.dataset.theme==='light'?'dark':'light')})()</script>
+</body>
+</html>

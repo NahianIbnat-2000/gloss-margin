@@ -113,6 +113,10 @@ def numbers():
     from evaluate_p5 import score
     p14 = score(pd.read_csv(A / "P5_fresh_sample_engine_1_4_AI_REVIEW_by_Claude.csv"))
     m, rc = de["main"], de["robust_common_ingredients_only"]
+    ed, rel, ps = j(T / "error_direction.json"), j(T / "relevance_eval_results_AI.json"), j(T / "price_specs.json")
+    cl = [v["jaccard>=0.7"]["pairs"] for v in ed.values() if isinstance(v, dict) and "jaccard>=0.7" in v]
+    sp_anti = [(np.exp(x["coefs"]["anti_aging"]["b"]) - 1) * 100 for x in ps["specs"]]
+    sp_cel = [(np.exp(x["coefs"]["celebrity"]["b"]) - 1) * 100 for x in ps["specs"]]
     coef = {c["term"]: c for c in pa["hedonic"]["coefficients"]}
     pct = lambda x, d=1: f"{round(x * 100 + 1e-9, d):.{d}f}"
     N = dict(
@@ -152,6 +156,17 @@ def numbers():
         PFourW=pct(p14["frequency_weighted_accuracy"]["rate"]), PFourSplit=str(p14["false_split_rate"]["k"]),
         PFourFreq=pct(p14["by_stratum"]["frequent (top decile)"]["rate"]), PFourMid=pct(p14["by_stratum"]["middle"]["rate"]),
         PFourRare=pct(p14["by_stratum"]["rare (appears once)"]["rate"]),
+        CloseFiveAll=str(de["all_pairs_counts"]["jaccard>=0.5"]), CloseSevenAll=str(de["all_pairs_counts"]["jaccard>=0.7"]),
+        CloseNineAll=str(de["all_pairs_counts"]["jaccard>=0.9"]),
+        ErrLo=str(min(cl)), ErrHi=str(max(cl)), ErrOpt=str(ed["no_optional"]["jaccard>=0.7"]["pairs"]), ErrOptLost=str(ed["no_optional"]["base_close_pairs_lost"]),
+        ErrOptNew=str(ed["no_optional"]["new_close_pairs"]), ErrCol=str(ed["no_colourants"]["jaccard>=0.7"]["pairs"]), ErrColNew=str(ed["no_colourants"]["new_close_pairs"]),
+        ErrRaw=str(ed["raw_strings"]["jaccard>=0.7"]["pairs"]), ErrUnmerged=str(ed["unmerged_1_4"]["jaccard>=0.7"]["pairs"]),
+        RelQueries=str(rel["queries"]), RelPairs=str(rel["pairs"]), RelJac=pct(rel["main"]["jaccard"]["p_any"], 0), RelRank=pct(rel["main"]["rank_cosine"]["p_any"], 0),
+        RelTfidf=pct(rel["main"]["tfidf_cosine"]["p_any"], 0), RelWJ=pct(rel["main"]["weighted_jaccard"]["p_any"], 0), RelComp=pct(rel["main"]["composite"]["p_any"], 0),
+        RelNdcgJac=f"{rel['main']['jaccard']['ndcg']:.2f}", RelNdcgRank=f"{rel['main']['rank_cosine']['ndcg']:.2f}",
+        RelDiffLo=f"{rel['p_any_diff_vs_jaccard_95ci']['rank_cosine'][0] * 100:+.0f}".replace("-", "−"), RelDiffHi=f"{rel['p_any_diff_vs_jaccard_95ci']['rank_cosine'][1] * 100:+.0f}",
+        RelStabJac=pct(rel["stability_top5_jaccard_overlap"]["jaccard"], 0),
+        AntiMin=f"{min(sp_anti):.0f}", AntiMax=f"{max(sp_anti):.0f}", CelebSpecMin=f"{min(sp_cel):+.1f}", CelebSpecMax=f"{max(sp_cel):+.1f}",
         SpotDis=str(sp["disagreements"]), SpotAgree=pct(sp["agreement_raw"], 0), SpotW=pct(sp["agreement_weighted_to_sample"]), SpotKappa=f"{sp['cohens_kappa']:.2f}",
     )
     with open(ROOT / "research/paper/numbers.tex", "w") as f:

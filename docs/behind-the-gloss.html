@@ -10,12 +10,12 @@
 <style>
 /* VOICE: a business dossier, cool and exact; no gossip, every fact tagged with where it comes from.
    IDEA: a press kit folder: each brand is a file with a money-in / money-out ledger and a dated timeline.
-   PICTURE: the KKW ledger (USD 200m in, USD 74m back) as two bars; the Kylie allocation strip.
+   PICTURE: the KKW ledger (USD 200m in, USD 74m received) as two bars; the Kylie allocation strip.
    COLOUR and TYPE: berry #7E1734 cover, accent #A8183F, ivory, ink, lip tint, chrome, capital green; Bodoni Moda + Inter.
    LAYOUT: finding first, comparison table of Coty's two deals, then one band per dossier with timeline. */
 :root{color-scheme:light dark;
 --bg:light-dark(#FFF8EF,#151112);--ink:light-dark(#171717,#FFF8EF);--mute:light-dark(#5b5552,#c9bfbb);
---pink:#A8183F;--berry:#7E1734;--tint:#F5B8CB;--chrome:#C7CBD1;--green:light-dark(#28543C,#6fb08c);
+--pink:light-dark(#A8183F,#E0607E);--on-pink:light-dark(#FFF8EF,#151112);--berry:#7E1734;--tint:#F5B8CB;--chrome:#C7CBD1;--green:light-dark(#28543C,#6fb08c);
 --line:light-dark(#e8ddd2,#3a3133);--card:light-dark(#fffdf9,#1f1919)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -57,19 +57,19 @@ footer{font-size:13px;color:var(--mute)}
 @media(max-width:860px){.dg{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){.ledger .r{grid-template-columns:minmax(0,1fr) 5em}.ledger .r .t{grid-column:1/-1;grid-row:2}
 table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;color:var(--mute)}.stack td:empty{display:none}}
-</style>
+details.terms{margin-top:16px}details.terms summary{cursor:pointer;font-weight:600;min-height:32px}</style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body>
 <header class="band top"><div class="wrap">
 <div class="kick"><a href="index.html">← Gloss Margin</a> · 07 Behind the Gloss</div>
-<h1>Coty paid $200m to work with Kim Kardashian's beauty brand. Four years later it took $74m back and closed the deal.</h1>
-<p class="lede">Both of Coty's Kardashian-Jenner deals were mostly paid for contracts with the founder, not for brands Coty would own. The filings show how that bet was recorded, and how one of them ended.</p>
+<h1>Coty paid $200m in 2021 for a 20% stake in Kim Kardashian's beauty brand and a contract with her. When both ended in 2025, its filings report $74m received.</h1>
+<p class="lede">Both of Coty's Kardashian-Jenner deals were mostly paid for contracts with the founder, not for brands Coty would own. The filings show how those payments were recorded, and how one deal ended.</p>
 <div class="ledger" role="img" aria-label="Coty and KKW Beauty: USD 200m paid in 2021, USD 74m received in fiscal 2025">
 <div class="r"><span>Paid, January 2021</span><span class="t"><span style="width:100%;background:#FFF8EF"></span></span><b>$200.0m</b></div>
 <div class="r"><span>Received, fiscal 2025</span><span class="t"><span style="width:37%;background:#F5B8CB"></span></span><b>$74.0m</b></div>
 </div>
-<p class="note">Received: Coty's cash proceeds from ending the KKW Collaboration Agreement and selling its 20% stake: total consideration received, as reported in its fiscal 2025 annual report. Coty also recorded a loss of $71.0m on ending the agreement and $1.5m on selling the stake. Not adjusted for interest or for any profit Coty earned from the agreement in between.</p>
+<p class="note">Received: total consideration for ending the KKW Collaboration Agreement and selling the 20% stake, as reported in Coty's fiscal 2025 annual report. Coty recorded accounting losses of $71.0m on ending the agreement and $1.5m on the stake, against carrying values already written down. The two bars are not a return or a realised loss on the deal: they are four years apart, are not adjusted for the time value of money, and leave out whatever Coty earned under the agreement, which it does not report.</p>
 </div></header>
 
 <section class="band"><div class="wrap">
@@ -85,6 +85,24 @@ table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-bl
 <tr><td>Where it stands</td><td>Still in Coty's brand chart (fiscal 2023 10-K)</td><td>Ended March 2025: agreement terminated 21 March, $142.5m of remaining contract value derecognised; stake sold 31 March</td></tr>
 </tbody></table></div>
 <p class="note">All amounts as disclosed by Coty, USD. "Booked as" refers to Coty's purchase price allocations, which record accounting values on the deal date, not market values.</p>
+</div></section>
+
+<section class="band doss" id="bridge"><div class="wrap">
+<h2>The KKW figures, step by step</h2>
+<p>How the $200m moved through Coty's accounts, using only figures Coty filed. One row is a subtraction of two filed numbers and is marked as computed. The filings do not report what Coty earned under the agreement, so this is a ledger of book values, not a profit or return.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Date</th><th>Step</th><th class="n">USD m</th><th>Basis</th></tr></thead><tbody>
+<tr><td>4 Jan 2021</td><td>Paid for a 20% stake and a collaboration agreement</td><td class="n">200.0</td><td>Filing (10-K FY2023)</td></tr>
+<tr><td>4 Jan 2021</td><td>of which booked as the KKW Collaboration Agreement (20-year life)</td><td class="n">180.6</td><td>Filing</td></tr>
+<tr><td>4 Jan 2021</td><td>of which booked as the 20% equity investment</td><td class="n">19.4</td><td>Filing</td></tr>
+<tr><td>30 Jun 2024</td><td>Equity investment carrying value</td><td class="n">5.6</td><td>Filing (10-Q Mar 2025)</td></tr>
+<tr><td>21 Mar 2025</td><td>Collaboration agreement carrying amount removed on termination</td><td class="n">142.5</td><td>Filing (10-Q Q3 FY2025, 10-K FY2025)</td></tr>
+<tr><td>2021–2025</td><td>Reduction in the agreement's book value before termination (180.6 − 142.5)</td><td class="n">38.1</td><td><b>Computed</b>; mainly amortisation, not split in the filings reviewed</td></tr>
+<tr><td>FY2025</td><td>Total consideration received for ending the agreement and selling the stake</td><td class="n">74.0</td><td>Filing (10-K FY2025)</td></tr>
+<tr><td>FY2025</td><td>Loss recorded on ending the agreement</td><td class="n">71.0</td><td>Filing</td></tr>
+<tr><td>31 Mar 2025</td><td>Loss recorded on selling the 20% stake</td><td class="n">1.5</td><td>Filing</td></tr>
+</tbody></table></div>
+<details class="terms"><summary>What the accounting terms mean</summary>
+<p><b>Purchase price allocation.</b> On a deal date, the buyer splits what it paid across the assets it got, at fair value. <b>Intangible asset.</b> Something without physical form that the buyer can identify and value, such as a trademark or a contract. <b>Amortisation.</b> Spreading an intangible's cost as an expense over its useful life, here 20 years. <b>Carrying value.</b> What an asset is worth on the balance sheet today: cost less amortisation and write-downs. <b>Derecognised.</b> Removed from the balance sheet, here because the contract ended. <b>Equity method.</b> A way to account for a stake of about 20% to 50%: the buyer records its share of the investee's profit or loss, not dividends alone. <b>Consideration.</b> What is paid or received in a deal, in cash or other forms. <b>Goodwill.</b> The part of a price that cannot be tied to an identified asset.</p></details>
 </div></section>
 
 <section class="band doss"><div class="wrap">

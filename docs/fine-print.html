@@ -10,7 +10,7 @@
 <style>
 :root{color-scheme:light dark;
 --bg:light-dark(#FFF8EF,#151112);--ink:light-dark(#171717,#FFF8EF);--mute:light-dark(#5b5552,#c9bfbb);
---pink:light-dark(#A8183F,#E0607E);--berry:#7E1734;--tint:#F5B8CB;--chrome:light-dark(#C7CBD1,#4a4446);
+--pink:light-dark(#A8183F,#E0607E);--on-pink:light-dark(#FFF8EF,#151112);--berry:#7E1734;--tint:#F5B8CB;--chrome:light-dark(#C7CBD1,#4a4446);
 --line:light-dark(#e8ddd2,#3a3133);--card:light-dark(#fffdf9,#1f1919);--grid:light-dark(#eee4da,#2c2426)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -51,7 +51,29 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 .key i{display:inline-block;vertical-align:-1px;margin-right:6px}
 .tabs{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
 .tabs button{font:600 14px Inter,sans-serif;min-height:40px;padding:0 16px;border-radius:20px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
-.tabs button[aria-selected=true]{background:var(--pink);border-color:var(--pink);color:#FFF8EF}
+.tabs button[aria-selected=true]{background:var(--pink);border-color:var(--pink);color:var(--on-pink)}
+.ctl{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:end;margin:12px 0}
+.ctl label.chk{flex-direction:row;align-items:center;gap:8px;color:var(--ink);min-height:42px}.ctl label.chk input{width:18px;height:18px;accent-color:var(--pink)}
+details.tbl{margin-top:16px}details.tbl summary{cursor:pointer;font-weight:600;min-height:32px}
+.ctl label{display:flex;flex-direction:column;gap:4px;font-size:13.5px;color:var(--mute);flex:1 1 240px}
+input[type=search],select{font:15px Inter,sans-serif;min-height:42px;padding:0 12px;border-radius:10px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);width:100%}
+input[type=range]{width:100%;accent-color:var(--pink);min-height:28px}
+:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
+.seg{border:0;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:6px;flex:2 1 420px}.seg legend{font-size:13.5px;color:var(--mute);margin-bottom:4px}
+.seg label{flex:0 0 auto;flex-direction:row;color:var(--ink)}.seg input{position:absolute;opacity:0}
+.seg span{display:inline-block;padding:8px 14px;border-radius:20px;border:1.5px solid var(--line);background:var(--card);font-size:13.5px;cursor:pointer}
+.seg input:checked+span{background:var(--pink);border-color:var(--pink);color:var(--on-pink)}.seg input:focus-visible+span{outline:3px solid var(--pink);outline-offset:2px}
+.results{list-style:none;padding:0;margin:0;max-height:260px;overflow:auto;border-radius:10px}.results:not(:empty){border:1px solid var(--line)}
+.results button{all:unset;display:block;width:100%;box-sizing:border-box;padding:8px 12px;cursor:pointer;font-size:14px;border-bottom:1px solid var(--line)}
+.results button:hover,.results button[aria-current=true]{background:var(--grid)}.results button:focus-visible{outline:3px solid var(--pink);outline-offset:-3px}.results li.note{padding:8px 12px}
+.qcard{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--pink);border-radius:12px;padding:12px 16px;margin:14px 0 10px}
+.empty{border:1.5px dashed var(--line);border-radius:12px;padding:14px 16px;margin:10px 0}
+.lnk{font:600 13px Inter,sans-serif;background:none;border:1.5px solid var(--line);border-radius:16px;padding:5px 12px;color:var(--pink);cursor:pointer;white-space:nowrap}
+tr.cmp td{background:var(--card)}.cmpg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.cmpg h4{margin:0 0 4px;font-size:14px}.cmpg ol{margin:0;padding-left:1.4em;font-size:13px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:12px 0}.tiles div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px}
+.tiles b{display:block;font:800 26px/1.1 "Bodoni Moda",Georgia,serif;font-variant-numeric:tabular-nums}.tiles span{font-size:13px;color:var(--mute)}
+@media(max-width:700px){.cmpg{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
 footer{font-size:13px;color:var(--mute)}
 #themeBtn{position:fixed;right:14px;bottom:14px;z-index:50;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:20px;padding:7px 14px;font:500 13px Inter,sans-serif;cursor:pointer}
 @media(max-width:860px){.grid2{grid-template-columns:minmax(0,1fr)}}
@@ -75,11 +97,11 @@ footer{font-size:13px;color:var(--mute)}
 <tbody>
 <tr><td>P5 ingredient matching, engine 1.4</td><td>95% of sampled names right</td><td class="n">86.7%</td><td class="no">Not passed</td><td>02 Dupe Economy, 03 Beauty Network (published as exploratory)</td></tr>
 <tr><td>P5, weighted by how often a name is used</td><td>reported, not a gate</td><td class="n">99.7%</td><td class="ok">Reported</td><td>Shows errors sit in rare names</td></tr>
-<tr><td>P5 false merges (two ingredients joined)</td><td>reported, not a gate</td><td class="n">0 of 300</td><td class="ok">Reported</td><td>Matches can be missed, not invented</td></tr>
+<tr><td>P5 false merges (two ingredients joined)</td><td>reported, not a gate</td><td class="n">0 of 300</td><td class="ok">Reported</td><td>Does not rule out wrong merges (a 95% upper bound of about 1% of names). Other errors can raise or lower similarity, so counts in 02 are estimates, not bounds (D54).</td></tr>
 <tr><td>P6 ownership coverage</td><td>90% of listings</td><td class="n">39.1%</td><td class="no">Not passed</td><td>04 narrowed to a verified map; no concentration claims</td></tr>
 <tr><td>P8 price sample size</td><td>3,000 products</td><td class="n">4,546</td><td class="ok">Passed</td><td>05 Price Architect</td></tr>
-<tr><td>Formula groups stable across 10 runs</td><td>ARI 0.8 or more</td><td class="n">3 of 25 categories</td><td class="ok">Applied</td><td>Only those 3 are described in 03</td></tr>
-<tr><td>Similarity method chosen on a blind relevance check</td><td>300 labelled pairs</td><td class="n">not done</td><td class="no">Open</td><td>02 uses Jaccard, the simplest measure</td></tr>
+<tr><td>Ingredient-profile communities stable across 10 runs</td><td>ARI 0.8 or more</td><td class="n">3 of 25 categories</td><td class="ok">Applied</td><td>Only those 3 are described in 03</td></tr>
+<tr><td>Similarity measure chosen on a relevance check</td><td>human labels on pooled matches</td><td class="n">AI labels only</td><td class="no">Open</td><td>02 keeps Jaccard; the AI-labelled test found no clear winner (D55). Human labels pending.</td></tr>
 </tbody></table></div>
 <h3 style="margin-top:22px">How the ingredient check went</h3>
 <div class="scroll"><table class="stack"><thead><tr><th>Engine</th><th>Labels</th><th class="n">Accuracy</th><th>Outcome</th></tr></thead><tbody>
@@ -90,6 +112,13 @@ footer{font-size:13px;color:var(--mute)}
 <p class="note">No round of labels was done by a person working without AI help. Each engine was frozen before its test sample was drawn.</p>
 </div></section>
 
+<section class="band sec" id="validation"><div class="wrap">
+<h2>Validation explorer</h2>
+<p>Three tests of the ingredient comparisons, with every result shown. <b>Labels in the relevance test were made by an AI model (Claude), not by a person</b>, so they test the measures against one consistent judge, not against human judgement.</p>
+<div class="tabs" role="tablist" id="vt"><button role="tab" aria-selected="true" data-v="rel">Which measure finds comparable products?</button><button role="tab" aria-selected="false" data-v="err">Do cleaning choices change the count?</button><button role="tab" aria-selected="false" data-v="p5">Where do name errors sit?</button></div>
+<div id="vx"></div>
+</div></section>
+
 <section class="band sec"><div class="wrap">
 <h2>Where the rules were bent</h2>
 <ul class="plain">
@@ -97,6 +126,7 @@ footer{font-size:13px;color:var(--mute)}
 <li><b>Labels were made with AI help.</b> The human role was confirming and spot-checking, not labelling from scratch (D43, D45, D47).</li>
 <li><b>The ingredient engine was revised three times</b> after seeing errors. Each revision was frozen and tested on a fresh sample before any result was used (D26, D33, D46).</li>
 <li><b>Ownership was narrowed</b> to brands verified in primary sources after coverage fell short (D29).</li>
+<li><b>A claim was withdrawn.</b> Earlier versions said matching errors could only hide matches, so counts in 02 were a lower bound. A direct test showed counts move both ways under other cleaning choices; the claim was removed everywhere (D54). The 02 headline also mixed two denominators; it now states both.</li>
 </ul>
 </div></section>
 
@@ -120,9 +150,29 @@ footer{font-size:13px;color:var(--mute)}
 </div></section>
 
 <footer class="band"><div class="wrap">
-<p><b>Full report.</b> <a href="gloss-margin-report.pdf">Gloss Margin: Ingredient Overlap, Price Gaps and Deal Accounting in Prestige Beauty</a> (PDF, December 2026).</p>
+<p><b>Full report.</b> <a href="gloss-margin-report.pdf">Gloss Margin: Ingredient Overlap, Price Gaps and Deal Accounting in Prestige Beauty</a> (PDF, version 2.0, December 2026). <a href="gloss-margin-report-v1.pdf">Version 1</a> is kept for the record; Appendix B of version 2 lists what changed.</p>
 <p><b>Licence.</b> Sephora data: CC BY 4.0 (Nady Inky, Kaggle). Filings: public record. Code: see the repository. Research and writing by Nahian Ibnat.</p>
 <p>Gloss Margin · Not gossip. Econometrics.</p></div></footer>
+<script>
+{const R={"label_source": "AI review by Claude (not human)", "pairs": 282, "queries": 30, "grade_counts": {"0": 80, "1": 133, "2": 69}, "main": {"jaccard": {"p_any": 0.773, "p_strict": 0.267, "ndcg": 0.673, "recall": 0.582, "queries": 30}, "tfidf_cosine": {"p_any": 0.74, "p_strict": 0.287, "ndcg": 0.668, "recall": 0.548, "queries": 30}, "weighted_jaccard": {"p_any": 0.753, "p_strict": 0.267, "ndcg": 0.675, "recall": 0.569, "queries": 30}, "rank_cosine": {"p_any": 0.82, "p_strict": 0.4, "ndcg": 0.826, "recall": 0.655, "queries": 30}, "composite": {"p_any": 0.733, "p_strict": 0.26, "ndcg": 0.621, "recall": 0.547, "queries": 30}}, "p_any_diff_vs_jaccard_95ci": {"tfidf_cosine": [-0.094, 0.033], "weighted_jaccard": [-0.067, 0.02], "rank_cosine": [-0.02, 0.12], "composite": [-0.113, 0.033]}, "stability_top5_jaccard_overlap": {"jaccard": 0.699, "tfidf_cosine": 0.757, "weighted_jaccard": 0.768, "rank_cosine": 0.728, "composite": 0.767}, "latency_ms_per_query": {"jaccard": 1.18, "tfidf_cosine": 4.8, "weighted_jaccard": 6.39, "rank_cosine": 5.96, "composite": 5.22}, "list_length_tertiles": {"cutpoints": [21.666666666666664, 38.666666666666664]}, "by_list_length": {"short": {"jaccard": 0.82, "tfidf_cosine": 0.74, "weighted_jaccard": 0.78, "rank_cosine": 0.84, "composite": 0.74}, "medium": {"jaccard": 0.68, "tfidf_cosine": 0.64, "weighted_jaccard": 0.66, "rank_cosine": 0.7, "composite": 0.64}, "long": {"jaccard": 0.82, "tfidf_cosine": 0.84, "weighted_jaccard": 0.82, "rank_cosine": 0.92, "composite": 0.82}}, "ubiquitous_removed": {"ingredients_removed": 9, "metrics": {"jaccard": 0.68, "tfidf_cosine": 0.713, "weighted_jaccard": 0.7, "rank_cosine": 0.747, "composite": 0.713}}, "notes": "Grades from the named label source only. Pooled recall counts relevant items found by any method, so it overstates true recall. Under perturbations, candidates outside the pool count as not relevant."},E={"base": {"ingredients": 7384, "jaccard>=0.5": {"pairs": 189, "median_ratio": 1.43, "share_ratio_ge_2": 0.265, "share_ratio_ge_3": 0.101, "categories": 25}, "jaccard>=0.7": {"pairs": 45, "median_ratio": 1.33, "share_ratio_ge_2": 0.267, "share_ratio_ge_3": 0.067, "categories": 8}, "jaccard>=0.9": {"pairs": 15, "median_ratio": 1.6, "share_ratio_ge_2": 0.267, "share_ratio_ge_3": 0.067, "categories": 6}, "close_pairs_also_in_base": 45, "base_close_pairs_lost": 0, "new_close_pairs": 0}, "no_optional": {"ingredients": 7343, "jaccard>=0.5": {"pairs": 167, "median_ratio": 1.42, "share_ratio_ge_2": 0.246, "share_ratio_ge_3": 0.114, "categories": 24}, "jaccard>=0.7": {"pairs": 49, "median_ratio": 1.45, "share_ratio_ge_2": 0.327, "share_ratio_ge_3": 0.122, "categories": 8}, "jaccard>=0.9": {"pairs": 15, "median_ratio": 1.88, "share_ratio_ge_2": 0.4, "share_ratio_ge_3": 0.067, "categories": 6}, "close_pairs_also_in_base": 37, "base_close_pairs_lost": 8, "new_close_pairs": 12}, "no_colourants": {"ingredients": 7325, "jaccard>=0.5": {"pairs": 181, "median_ratio": 1.42, "share_ratio_ge_2": 0.265, "share_ratio_ge_3": 0.122, "categories": 28}, "jaccard>=0.7": {"pairs": 58, "median_ratio": 1.48, "share_ratio_ge_2": 0.328, "share_ratio_ge_3": 0.155, "categories": 10}, "jaccard>=0.9": {"pairs": 22, "median_ratio": 1.44, "share_ratio_ge_2": 0.227, "share_ratio_ge_3": 0.0, "categories": 6}, "close_pairs_also_in_base": 41, "base_close_pairs_lost": 4, "new_close_pairs": 17}, "unmerged_1_4": {"ingredients": 8273, "jaccard>=0.5": {"pairs": 185, "median_ratio": 1.43, "share_ratio_ge_2": 0.27, "share_ratio_ge_3": 0.103, "categories": 24}, "jaccard>=0.7": {"pairs": 42, "median_ratio": 1.33, "share_ratio_ge_2": 0.286, "share_ratio_ge_3": 0.071, "categories": 8}, "jaccard>=0.9": {"pairs": 13, "median_ratio": 1.42, "share_ratio_ge_2": 0.231, "share_ratio_ge_3": 0.0, "categories": 6}, "close_pairs_also_in_base": 42, "base_close_pairs_lost": 3, "new_close_pairs": 0}, "raw_strings": {"ingredients": 9806, "jaccard>=0.5": {"pairs": 116, "median_ratio": 1.46, "share_ratio_ge_2": 0.259, "share_ratio_ge_3": 0.078, "categories": 18}, "jaccard>=0.7": {"pairs": 20, "median_ratio": 1.59, "share_ratio_ge_2": 0.25, "share_ratio_ge_3": 0.0, "categories": 6}, "jaccard>=0.9": {"pairs": 5, "median_ratio": 1.18, "share_ratio_ge_2": 0.2, "share_ratio_ge_3": 0.0, "categories": 5}, "close_pairs_also_in_base": 20, "base_close_pairs_lost": 25, "new_close_pairs": 0}, "common_only": {"ingredients": 751, "jaccard>=0.5": {"pairs": 294, "median_ratio": 1.42, "share_ratio_ge_2": 0.276, "share_ratio_ge_3": 0.109, "categories": 32}, "jaccard>=0.7": {"pairs": 61, "median_ratio": 1.33, "share_ratio_ge_2": 0.262, "share_ratio_ge_3": 0.082, "categories": 12}, "jaccard>=0.9": {"pairs": 19, "median_ratio": 1.42, "share_ratio_ge_2": 0.158, "share_ratio_ge_3": 0.053, "categories": 7}, "close_pairs_also_in_base": 44, "base_close_pairs_lost": 1, "new_close_pairs": 17}, "close_pair_shared_sets": {"median_share_colourants": 0.078, "median_share_optional": 0.071, "pairs_where_half_or_more_shared_are_colourants": 0}, "false_merge_upper_95_strings": 0.0099},P=[{"name": "Frequent (top tenth by use)", "n": 3146, "rate": "97.9%"}, {"name": "Middle", "n": 1936, "rate": "80.7%"}, {"name": "Rare (used once)", "n": 1518, "rate": "71.0%"}];
+const NM={jaccard:'Jaccard (main)',tfidf_cosine:'TF-IDF cosine',weighted_jaccard:'Weighted Jaccard',rank_cosine:'Rank-weighted cosine',composite:'Composite (average)'};
+const pc=x=>x==null?'n/a':Math.round(x*100)+'%',el=document.getElementById('vx');let sub='all';
+function rel(){const ms=Object.keys(NM);const col=sub==='all'?null:sub;
+ let h=`<div class="ctl"><label>Show precision for<select id="vs"><option value="all">All 30 queries</option><option value="short">Short lists (under ${Math.round(R.list_length_tertiles.cutpoints[0])} ingredients)</option><option value="medium">Medium lists</option><option value="long">Long lists (over ${Math.round(R.list_length_tertiles.cutpoints[1])})</option><option value="ubq">Very common ingredients removed</option></select></label></div>`;
+ h+=`<div class="scroll"><table class="stack"><thead><tr><th>Measure</th><th class="n">Precision at 5</th><th class="n">Strict precision at 5</th><th class="n">nDCG at 5</th><th class="n">Pooled recall at 5</th><th class="n">Top 5 kept when 10% of ingredients drop</th><th class="n">Time per query</th><th class="n">Difference from Jaccard, 95% CI</th></tr></thead><tbody>`;
+ for(const m of ms){const a=R.main[m],p=col==='ubq'?R.ubiquitous_removed.metrics[m]:col?R.by_list_length[col][m]:a.p_any,d=R.p_any_diff_vs_jaccard_95ci[m];
+  h+=`<tr><td>${NM[m]}</td><td class="n"><b>${pc(p)}</b></td><td class="n">${pc(a.p_strict)}</td><td class="n">${a.ndcg.toFixed(2)}</td><td class="n">${pc(a.recall)}</td><td class="n">${pc(R.stability_top5_jaccard_overlap[m])}</td><td class="n">${R.latency_ms_per_query[m]} ms</td><td class="n">${d?(d[0]>0?'+':'')+Math.round(d[0]*100)+' to '+(d[1]>0?'+':'')+Math.round(d[1]*100)+' pts':'reference'}</td></tr>`}
+ h+=`</tbody></table></div><p class="note">${R.queries} query products drawn at random (seed 20261205), ${R.pairs} pooled candidate pairs, graded 0 (not comparable), 1 (same type, partly similar) or 2 (same type, most main ingredients shared). Precision counts grade 1 or 2; strict counts grade 2. Label source: ${R.label_source}. Every confidence interval for a difference from Jaccard includes zero, so no measure is shown to be better. The label sheet showed ingredients in label order, which may favour the rank-weighted measure. Reviewer agreement cannot be computed until a person labels the blind sheet. Only the precision-at-5 column changes with the filter.</p>`;
+ el.innerHTML=h;const s=document.getElementById('vs');s.value=sub;s.onchange=()=>{sub=s.value;rel()}}
+function err(){const L={base:'Published version (engine 1.4)',no_optional:"'May contain' ingredients removed",no_colourants:'Colourants (CI numbers) removed',unmerged_1_4:'Engine 1.4 merges undone',raw_strings:'No name matching (label text as written)',common_only:'Common ingredients only'};
+ let h=`<div class="scroll"><table class="stack"><thead><tr><th>Cleaning choice</th><th class="n">Pairs 70%+ (priced)</th><th class="n">Lost from published set</th><th class="n">New</th><th class="n">Typical gap</th><th class="n">Gap 2×+</th></tr></thead><tbody>`;
+ for(const k in L){const v=E[k];if(!v)continue;const c=v['jaccard>=0.7'];h+=`<tr><td>${L[k]}</td><td class="n"><b>${c.pairs}</b></td><td class="n">${v.base_close_pairs_lost??'n/a'}</td><td class="n">${v.new_close_pairs??'n/a'}</td><td class="n">${c.median_ratio}×</td><td class="n">${pc(c.share_ratio_ge_2)}</td></tr>`}
+ el.innerHTML=h+`</tbody></table></div><p class="note">Counts go both up and down, so the published count is one estimate among reasonable ones. Script: research/similarity/error_direction.py.</p>`}
+function p5(){let h=`<div class="scroll"><table class="stack"><thead><tr><th>Group of label names (by how often used)</th><th class="n">Names checked</th><th class="n">Matched correctly</th></tr></thead><tbody>`;
+ for(const s of P)h+=`<tr><td>${s.name}</td><td class="n">${s.n}</td><td class="n">${s.rate}</td></tr>`;
+ el.innerHTML=h+`</tbody></table></div><p class="note">Engine 1.4, 300 names; 6 could not be verified and count as not correct. Errors sit in rarely used names, which is why accuracy weighted by use is 99.7%. Labels: AI review with a 40-row blind spot-check by Nahian (AI-assisted).</p>`}
+const V={rel,err,p5};document.querySelectorAll('#vt button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#vt button').forEach(x=>x.setAttribute('aria-selected',x===b));V[b.dataset.v]()});rel()}
+</script>
 <button id="themeBtn" aria-label="Switch light or dark">Dark</button>
 <script>(()=>{const r=document.documentElement,b=document.getElementById('themeBtn');let t='light';try{t=localStorage.getItem('gm-theme')||'light'}catch(e){}
 const set=v=>{r.dataset.theme=v;b.textContent=v==='light'?'Dark':'Light';try{localStorage.setItem('gm-theme',v)}catch(e){}};set(t);b.onclick=()=>set(r.dataset.theme==='light'?'dark':'light')})()</script>

@@ -16,7 +16,7 @@
    LAYOUT: pink cover with finding and chart, section index, then one band per section, status first. */
 :root{color-scheme:light dark;
 --bg:light-dark(#FFF8EF,#151112);--ink:light-dark(#171717,#FFF8EF);--mute:light-dark(#5b5552,#c9bfbb);
---pink:#A8183F;--berry:#7E1734;--tint:#F5B8CB;--chrome:#C7CBD1;--green:light-dark(#28543C,#6fb08c);
+--pink:light-dark(#A8183F,#E0607E);--on-pink:light-dark(#FFF8EF,#151112);--berry:#7E1734;--tint:#F5B8CB;--chrome:#C7CBD1;--green:light-dark(#28543C,#6fb08c);
 --line:light-dark(#e8ddd2,#3a3133);--card:light-dark(#fffdf9,#1f1919)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -61,7 +61,7 @@ nav.idx a:hover,nav.idx a:focus-visible{background:var(--line);outline:none}
 .stat div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
 .stat b{display:block;font:800 clamp(26px,3.4vw,36px)/1.05 "Bodoni Moda",Georgia,serif;color:var(--pink);font-variant-numeric:tabular-nums}
 .stat span{font-size:13px;color:var(--mute)}
-.cta{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:22px;background:var(--pink);color:#FFF8EF;text-decoration:none;font-weight:600;margin-top:14px}
+.cta{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:22px;background:var(--pink);color:var(--on-pink);text-decoration:none;font-weight:600;margin-top:14px}
 .locked{background:var(--card);border:1.5px dashed var(--chrome);border-radius:16px;padding:18px 20px}
 ul.plain{padding-left:1.1em;margin:.4em 0}ul.plain li{margin:.25em 0}
 footer{background:#171717;color:#FFF8EF}footer a{color:var(--tint)}
@@ -85,6 +85,11 @@ footer{background:#171717;color:#FFF8EF}footer a{color:var(--tint)}
 @media(max-width:860px){.coverg,.grid2{grid-template-columns:minmax(0,1fr)}.stat{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){.sw .r,.axis{grid-template-columns:7em minmax(0,1fr)}.own .r{grid-template-columns:minmax(0,1fr) 4em}.own .r .t{grid-column:1/-1;grid-row:2}}
 @media(prefers-reduced-motion:no-preference){.rng{transition:width .5s ease}}
+.status{font-size:14px;border-left:3px solid #F5B8CB;padding-left:10px;max-width:62ch}
+.quick{display:flex;flex-wrap:wrap;gap:8px}.quick a{font:600 14px Inter,sans-serif;padding:7px 14px;border-radius:18px;border:1.5px solid currentColor;text-decoration:none}
+.feat{margin-top:18px;border:1.5px solid rgba(255,248,239,.35);border-radius:14px;padding:14px 16px;max-width:620px}.kick2{font-size:12.5px;letter-spacing:.05em;text-transform:uppercase;opacity:.8}
+.fp{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;align-items:center;margin:8px 0}.fp b,.fp span,.fp em{display:block}.fp em{font-style:normal;font-size:13px;opacity:.85}.fp .vs{font-size:12.5px;text-align:center;opacity:.85;max-width:8em}
+@media(max-width:600px){.fp{grid-template-columns:1fr}.fp .vs{text-align:left;max-width:none}}
 </style>
 </head>
 <body>
@@ -95,6 +100,12 @@ footer{background:#171717;color:#FFF8EF}footer a{color:var(--tint)}
 <h1>Similar ingredients. Different prices. Why?</h1>
 <p class="sub">Behind every gloss is a bottom line.</p>
 <p class="lede">A research site on the economics of beauty: how similar products really are, how they are priced, who owns the brands, and what companies pay when they buy one. Built from 8,494 Sephora product listings (March 2023) and SEC filings.</p>
+<p class="status"><b>Status:</b> research in progress. Sections 02 and 03 are exploratory (a pre-set ingredient check was not passed); 04 has narrowed scope; all results are associations, not causes.</p>
+<p class="quick"><a href="dupe-economy.html">Dupe Economy</a><a href="price-architect.html">Price Architect</a><a href="buying-the-brand.html">Buying the Brand</a><a href="gloss-margin-report.pdf">Report (PDF)</a><a href="fine-print.html">Methods and checks</a><a href="https://github.com/nahianibnat-2000/gloss-margin">GitHub</a></p>
+<div class="feat"><div class="kick2">A real pair from the data</div>
+<div class="fp"><div><b>Urban Decay</b><span>Perversion Waterproof Liquid Eyeliner</span><em>$25.00 · 0.55 ml/ 0.018 fl oz</em></div><div class="vs">same 14 disclosed ingredients</div><div><b>HUDA BEAUTY</b><span>Quick ’N Easy Precision Liquid Liner</span><em>$21.00 · 0.03 oz/ 1 mL</em></div></div>
+<p>Urban Decay lists at 2.2× the price per unit. The labels match; they do not say amounts, so this is not proof of the same formula.</p>
+<a href="dupe-economy.html#p=P445424">Compare the lists</a></div>
 </div>
 <div>
 <div class="sw" id="sw" role="img" aria-label="Price per 100 mL or g by category: 10th to 90th percentile range with median"></div>
@@ -109,14 +120,14 @@ footer{background:#171717;color:#FFF8EF}footer a{color:var(--tint)}
 <main>
 <section class="band sec" id="dupe-economy"><div class="wrap">
 <div class="head"><span class="num">02</span><h2>The Dupe Economy</h2><span class="chip wait">Exploratory</span></div>
-<p>Of 326,346 pairs of products from different brands in the same category, 45 share at least 70% of their ingredients. Among those close pairs, 27% still differ in price by 2× or more per unit, against 43% of all pairs.</p>
-<p class="note">Exploratory: the ingredient-matching check was not passed (86.7% against a 95% target, no wrong merges), so matches can be missed but not invented.</p>
+<p>Of 326,346 pairs of products from different brands in the same category, 71 share at least 70% of their disclosed ingredients. Of the 45 close pairs whose unit prices can be compared, 27% still differ by 2× or more per unit, against 43% of all 234,263 priced pairs. Search any product for its closest matches.</p>
+<p class="note">Exploratory: the ingredient-name check was not passed (86.7% against a 95% target). Errors can hide some matches and create others, so counts are estimates. A match means similar disclosed lists, not the same formula, performance or safety.</p>
 <a class="cta" href="dupe-economy.html">Open The Dupe Economy</a>
 </div></section>
 
 <section class="band sec" id="beauty-network"><div class="wrap">
 <div class="head"><span class="num">03</span><h2>The Beauty Network</h2><span class="chip wait">Exploratory</span></div>
-<p>80 of 237 brands are linked to another brand by at least one product pair sharing half its ingredients. Inside categories, formula types are stable enough to describe in only 3 of 25: foundation, eyebrow and body lotions.</p>
+<p>80 of 237 brands are linked to another brand by at least one product pair sharing half its ingredients. Inside categories, ingredient-profile communities are stable enough to describe in only 3 of 25: foundation, eyebrow and body lotions.</p>
 <p class="note">Exploratory, for the same reason as 02.</p>
 <a class="cta" href="beauty-network.html">Open The Beauty Network</a>
 </div></section>
@@ -125,18 +136,19 @@ footer{background:#171717;color:#FFF8EF}footer a{color:var(--tint)}
 <div class="head"><span class="num">04</span><h2>The Ownership Empire</h2><span class="chip narrow">Narrowed scope</span></div>
 <div class="grid2">
 <div>
-<p>Ten groups run the brands behind 44.7% of the listings, each relationship checked against an official source dated to March 2023. Owned and licensed brands are kept apart: Coty sells Gucci and Burberry fragrances under licence, it does not own those houses.</p>
-<p>The rest, 227 mostly small brands, could not be verified from official sources. They are shown as "not verified", never assumed independent, and because they are 55% of listings, no claim about market concentration is made.</p>
+<p>The operating group is known for brands behind 44.7% of listings. For 39.1%, the relationship itself (control or licence) is verified in a primary source dated to March 2023; the other 5.6 points have a known group but an unverified or undisclosed type. The pre-set check (90% verified) is not passed. Owned and licensed brands are kept apart: Coty sells Gucci and Burberry fragrances under licence, it does not own those houses.</p>
+<p>The 235 brands whose ownership is unresolved (4,940 listings) are shown as "not verified", never assumed independent. All figures are shares of listings, not of sales, so no claim about market concentration is made.</p>
 </div>
 <div><div class="own" id="own"></div>
 <div class="key"><span><i style="background:var(--pink)"></i>Owned or controlled</span><span><i style="background:var(--tint)"></i>Licensed</span><span><i style="background:var(--chrome)"></i>Group known, type not disclosed / not verified</span></div>
 <p class="note">Products listed at Sephora US, March 2023. Sources: annual reports and filings of each group; see Fine Print.</p></div>
 </div>
+<a class="cta" href="ownership.html">Open The Ownership Empire</a>
 </div></section>
 
 <section class="band sec" id="price-architect"><div class="wrap">
 <div class="head"><span class="num">05</span><h2>The Price Architect</h2><span class="chip live">Live</span></div>
-<p class="lead2">Within a category, the brand on the label lines up with most of the price gap. Celebrity brands do not sit above the rest.</p>
+<p class="lead2">Within a category, the brand on the label lines up with most of the price gap. Whether celebrity brands are priced higher is inconclusive: the estimate is close to zero but too imprecise to rule out a premium or a discount.</p>
 <div class="stat">
 <div><b>76%</b><span>of price-per-100 mL differences within a category lie between brands rather than among one brand's products</span></div>
 <div><b>+31%</b><span>higher unit price for products tagged "anti-aging", same category and size (95% CI +19% to +46%)</span></div>
@@ -148,7 +160,7 @@ footer{background:#171717;color:#FFF8EF}footer a{color:var(--tint)}
 <div class="strip2" id="bstrip" role="img" aria-label="Brand price index for 216 brands, celebrity brands highlighted"></div>
 <div class="axis2" id="bax"></div>
 <div class="celeb" id="celeb"></div>
-<p class="note">Brand price index: each brand's listed price per 100 mL or g relative to a typical brand, after allowing for category and size (brand fixed effects). 216 brands with 5+ products; pink marks are the 10 celebrity-founded brands. Fenty Beauty and Fenty Skin count as one founder in the test. The 0.90× is before allowing for tags; with tags, category and size held fixed, celebrity-founded products sit +2% from others (95% CI −16% to +22%). Neither shows a premium.</p>
+<p class="note">Brand price index: each brand's listed price per 100 mL or g relative to a typical brand, after allowing for category and size (brand fixed effects). 216 brands with 5+ products; pink marks are the 10 celebrity-founded brands. Fenty Beauty and Fenty Skin count as one founder in the test. The 0.90× is before allowing for tags; with tags, category and size held fixed, celebrity-founded products sit +2% from others (95% CI −16% to +22%). With only 9 founder groups, both results are inconclusive: they neither show a premium nor rule one out.</p>
 <h3 style="margin-top:22px">Brand share of price differences, by category</h3>
 <div class="vc" id="vc"></div>
 <p class="note">Share of the within-category variance in log price per 100 mL or g that lies between brands. 14 largest categories.</p>
@@ -160,6 +172,7 @@ footer{background:#171717;color:#FFF8EF}footer a{color:var(--tint)}
 </div>
 </div>
 <p class="note" style="margin-top:18px">4,546 products, 261 brands, 43 categories; listed prices on one date (March 2023); fragrance included with its own categories. These are associations: a tag or a brand moving with price does not show it sets the price.</p>
+<a class="cta" href="price-architect.html">Open the Price Architect lab</a>
 </div></section>
 
 <section class="band sec" id="buying-the-brand"><div class="wrap">
@@ -170,7 +183,7 @@ footer{background:#171717;color:#FFF8EF}footer a{color:var(--tint)}
 
 <section class="band sec" id="behind-the-gloss"><div class="wrap">
 <div class="head"><span class="num">07</span><h2>Behind the Gloss</h2><span class="chip live">Live</span></div>
-<p>Coty paid $200m in 2021 to work with Kim Kardashian's beauty brand and took $74m back when it exited in 2025. Dossiers on Kylie Cosmetics, KKW Beauty to SKKN BY KIM, and SKIMS, built from Coty's filings, with every event marked as filing, company release or press report.</p>
+<p>Coty paid $200m in 2021 for a 20% stake in KKW Beauty and a contract with Kim Kardashian; when both ended in 2025, its filings report $74m received. Not a return figure: the two amounts are four years apart and Coty does not report what it earned in between. Dossiers on Kylie Cosmetics, KKW Beauty to SKKN BY KIM, and SKIMS, built from Coty's filings, with every event marked as filing, company release or press report.</p>
 <a class="cta" href="behind-the-gloss.html">Open Behind the Gloss</a>
 </div></section>
 

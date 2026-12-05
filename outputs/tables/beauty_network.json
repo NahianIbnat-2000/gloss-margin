@@ -906,287 +906,287 @@
   "nodes": [
    {
     "name": "ALTERNA Haircare",
-    "x": 0.0933,
-    "y": 0.7367,
+    "x": 0.1278,
+    "y": 0.7351,
     "degree": 1,
     "pairs": 1,
     "products": 42
    },
    {
     "name": "Acqua di Parma",
-    "x": 0.2169,
-    "y": 0.3644,
+    "x": 0.224,
+    "y": 0.3433,
     "degree": 1,
     "pairs": 1,
     "products": 1
    },
    {
     "name": "Anastasia Beverly Hills",
-    "x": 0.5843,
-    "y": 0.2765,
+    "x": 0.6133,
+    "y": 0.2966,
     "degree": 10,
     "pairs": 14,
     "products": 39
    },
    {
     "name": "Armani Beauty",
-    "x": 0.3395,
-    "y": 0.2427,
+    "x": 0.3532,
+    "y": 0.2359,
     "degree": 3,
     "pairs": 7,
     "products": 16
    },
    {
     "name": "Artist Couture",
-    "x": 0.527,
-    "y": 0.0127,
+    "x": 0.5516,
+    "y": 0.0077,
     "degree": 1,
     "pairs": 1,
     "products": 7
    },
    {
     "name": "Benefit Cosmetics",
-    "x": 0.451,
-    "y": 0.3467,
+    "x": 0.4698,
+    "y": 0.3375,
     "degree": 12,
     "pairs": 15,
     "products": 39
    },
    {
     "name": "Blinc",
-    "x": 0.7102,
-    "y": 0.4949,
+    "x": 0.7489,
+    "y": 0.4717,
     "degree": 1,
     "pairs": 1,
     "products": 5
    },
    {
     "name": "Bobbi Brown",
-    "x": 0.5858,
-    "y": 0.2004,
+    "x": 0.6145,
+    "y": 0.2054,
     "degree": 9,
     "pairs": 15,
     "products": 39
    },
    {
     "name": "Bumble and bumble",
-    "x": 0.2508,
-    "y": 0.8409,
+    "x": 0.258,
+    "y": 0.8351,
     "degree": 1,
     "pairs": 1,
     "products": 85
    },
    {
     "name": "CHANEL",
-    "x": 0.2615,
-    "y": 0.3156,
+    "x": 0.2731,
+    "y": 0.3018,
     "degree": 1,
     "pairs": 2,
     "products": 6
    },
    {
     "name": "CLINIQUE",
-    "x": 0.5587,
-    "y": 0.2192,
+    "x": 0.5857,
+    "y": 0.2213,
     "degree": 5,
     "pairs": 12,
     "products": 134
    },
    {
     "name": "Charlotte Tilbury",
-    "x": 0.4973,
-    "y": 0.2872,
+    "x": 0.5168,
+    "y": 0.2795,
     "degree": 18,
     "pairs": 24,
     "products": 58
    },
    {
     "name": "Curlsmith",
-    "x": 0.9083,
-    "y": 0.7333,
+    "x": 0.873,
+    "y": 0.8156,
     "degree": 1,
     "pairs": 1,
     "products": 31
    },
    {
     "name": "Danessa Myricks Beauty",
-    "x": 0.8069,
-    "y": 0.2343,
+    "x": 0.8532,
+    "y": 0.3304,
     "degree": 1,
     "pairs": 1,
     "products": 16
    },
    {
     "name": "Dior",
-    "x": 0.385,
-    "y": 0.3159,
+    "x": 0.4012,
+    "y": 0.3041,
     "degree": 13,
     "pairs": 21,
     "products": 75
    },
    {
     "name": "Est\u00e9e Lauder",
-    "x": 0.6564,
-    "y": 0.2052,
+    "x": 0.6891,
+    "y": 0.2135,
     "degree": 3,
     "pairs": 6,
     "products": 35
    },
    {
     "name": "Fashion Fair",
-    "x": 0.6906,
-    "y": 0.3398,
+    "x": 0.7163,
+    "y": 0.366,
     "degree": 3,
     "pairs": 5,
     "products": 8
    },
    {
     "name": "Fenty Beauty by Rihanna",
-    "x": 0.5522,
-    "y": 0.4505,
+    "x": 0.5741,
+    "y": 0.441,
     "degree": 9,
     "pairs": 13,
     "products": 42
    },
    {
     "name": "GUERLAIN",
-    "x": 0.4811,
-    "y": 0.2015,
+    "x": 0.5062,
+    "y": 0.1916,
     "degree": 5,
     "pairs": 5,
     "products": 24
    },
    {
     "name": "GXVE BY GWEN STEFANI",
-    "x": 0.5354,
-    "y": 0.3909,
+    "x": 0.5552,
+    "y": 0.3887,
     "degree": 9,
     "pairs": 12,
     "products": 13
    },
    {
     "name": "Givenchy",
-    "x": 0.4367,
-    "y": 0.3969,
+    "x": 0.4531,
+    "y": 0.3884,
     "degree": 7,
     "pairs": 8,
     "products": 18
    },
    {
     "name": "Glossier",
-    "x": 0.419,
-    "y": 0.1841,
+    "x": 0.4354,
+    "y": 0.1737,
     "degree": 3,
     "pairs": 4,
     "products": 30
    },
    {
     "name": "Grande Cosmetics",
-    "x": 0.7356,
-    "y": 0.4082,
+    "x": 0.7728,
+    "y": 0.2953,
     "degree": 2,
     "pairs": 2,
     "products": 6
    },
    {
     "name": "Gucci",
-    "x": 0.4016,
-    "y": 0.4306,
+    "x": 0.4163,
+    "y": 0.4194,
     "degree": 7,
     "pairs": 8,
     "products": 17
    },
    {
     "name": "HAUS LABS BY LADY GAGA",
-    "x": 0.6107,
-    "y": 0.4327,
+    "x": 0.6322,
+    "y": 0.414,
     "degree": 7,
     "pairs": 8,
     "products": 11
    },
    {
     "name": "HUDA BEAUTY",
-    "x": 0.4661,
-    "y": 0.371,
+    "x": 0.4835,
+    "y": 0.3626,
     "degree": 10,
     "pairs": 15,
     "products": 32
    },
    {
     "name": "Hourglass",
-    "x": 0.5167,
-    "y": 0.4286,
+    "x": 0.5345,
+    "y": 0.4226,
     "degree": 10,
     "pairs": 11,
     "products": 46
    },
    {
     "name": "IGK",
-    "x": 0.3139,
-    "y": 0.9527,
+    "x": 0.3009,
+    "y": 0.9518,
     "degree": 1,
     "pairs": 1,
     "products": 35
    },
    {
     "name": "ILIA",
-    "x": 0.0185,
-    "y": 0.2427,
+    "x": 0.0038,
+    "y": 0.3116,
     "degree": 1,
     "pairs": 1,
     "products": 26
    },
    {
     "name": "IT Cosmetics",
-    "x": 0.4155,
-    "y": 0.1092,
+    "x": 0.4343,
+    "y": 0.1062,
     "degree": 4,
     "pairs": 6,
     "products": 34
    },
    {
     "name": "Iconic London",
-    "x": 0.4463,
-    "y": 0.4619,
+    "x": 0.4624,
+    "y": 0.455,
     "degree": 4,
     "pairs": 4,
     "products": 13
    },
    {
     "name": "Isle of Paradise",
-    "x": 0.9921,
-    "y": 0.2813,
+    "x": 1.0,
+    "y": 0.5929,
     "degree": 1,
     "pairs": 1,
     "products": 13
    },
    {
     "name": "KVD Beauty",
-    "x": 0.6291,
-    "y": 0.3677,
+    "x": 0.6549,
+    "y": 0.3546,
     "degree": 8,
     "pairs": 14,
     "products": 23
    },
    {
     "name": "Kaja",
-    "x": 0.6159,
-    "y": 0.6343,
+    "x": 0.6421,
+    "y": 0.6225,
     "degree": 1,
     "pairs": 1,
     "products": 15
    },
    {
     "name": "Kate Somerville",
-    "x": 0.0228,
-    "y": 0.5722,
+    "x": 0.0301,
+    "y": 0.5951,
     "degree": 1,
     "pairs": 1,
     "products": 37
    },
    {
     "name": "Kiehl's Since 1851",
-    "x": 0.3606,
+    "x": 0.3729,
     "y": 0.0,
     "degree": 1,
     "pairs": 2,
@@ -1194,72 +1194,72 @@
    },
    {
     "name": "K\u00e9rastase",
-    "x": 0.459,
-    "y": 0.9918,
+    "x": 0.4446,
+    "y": 0.9897,
     "degree": 3,
     "pairs": 11,
     "products": 91
    },
    {
     "name": "LAWLESS",
-    "x": 0.4875,
-    "y": 0.5185,
+    "x": 0.5055,
+    "y": 0.5125,
     "degree": 8,
     "pairs": 8,
     "products": 15
    },
    {
     "name": "Lanc\u00f4me",
-    "x": 0.4251,
-    "y": 0.2629,
+    "x": 0.4425,
+    "y": 0.2567,
     "degree": 12,
     "pairs": 25,
     "products": 59
    },
    {
     "name": "Laura Mercier",
-    "x": 0.6427,
-    "y": 0.2819,
+    "x": 0.6739,
+    "y": 0.2923,
     "degree": 10,
     "pairs": 21,
     "products": 42
    },
    {
     "name": "Lilly Lashes",
-    "x": 0.792,
-    "y": 0.8755,
+    "x": 0.7544,
+    "y": 0.8786,
     "degree": 1,
     "pairs": 1,
     "products": 4
    },
    {
     "name": "MAKE UP FOR EVER",
-    "x": 0.4677,
-    "y": 0.2605,
+    "x": 0.4837,
+    "y": 0.2349,
     "degree": 6,
     "pairs": 11,
     "products": 37
    },
    {
     "name": "MAKEUP BY MARIO",
-    "x": 0.5268,
-    "y": 0.2153,
+    "x": 0.5509,
+    "y": 0.2069,
     "degree": 9,
     "pairs": 12,
     "products": 21
    },
    {
     "name": "MILK MAKEUP",
-    "x": 0.5015,
-    "y": 0.3213,
+    "x": 0.5217,
+    "y": 0.318,
     "degree": 7,
     "pairs": 12,
     "products": 37
    },
    {
     "name": "Maison Louis Marie",
-    "x": 0.2226,
-    "y": 0.2422,
+    "x": 0.2317,
+    "y": 0.2297,
     "degree": 1,
     "pairs": 1,
     "products": 8
@@ -1267,70 +1267,70 @@
    {
     "name": "Mario Badescu",
     "x": 0.0421,
-    "y": 0.6319,
+    "y": 0.6556,
     "degree": 1,
     "pairs": 1,
     "products": 31
    },
    {
     "name": "Melt Cosmetics",
-    "x": 0.6771,
-    "y": 0.2796,
+    "x": 0.7062,
+    "y": 0.3096,
     "degree": 5,
     "pairs": 5,
     "products": 25
    },
    {
     "name": "Mizani",
-    "x": 0.5238,
-    "y": 0.9811,
+    "x": 0.5097,
+    "y": 0.9812,
     "degree": 3,
     "pairs": 8,
     "products": 26
    },
    {
     "name": "NARS",
-    "x": 0.5221,
-    "y": 0.2639,
+    "x": 0.5415,
+    "y": 0.2594,
     "degree": 12,
     "pairs": 15,
     "products": 38
    },
    {
     "name": "NUDESTIX",
-    "x": 0.7735,
-    "y": 0.1575,
+    "x": 0.8443,
+    "y": 0.2348,
     "degree": 1,
     "pairs": 1,
     "products": 25
    },
    {
     "name": "Natasha Denona",
-    "x": 0.6599,
-    "y": 0.9608,
+    "x": 0.6379,
+    "y": 0.9465,
     "degree": 1,
     "pairs": 1,
     "products": 10
    },
    {
     "name": "ONE/SIZE by Patrick Starrr",
-    "x": 0.549,
-    "y": 0.3519,
+    "x": 0.5708,
+    "y": 0.3461,
     "degree": 22,
     "pairs": 29,
     "products": 16
    },
    {
     "name": "OUAI",
-    "x": 0.7797,
-    "y": 0.3357,
+    "x": 0.7409,
+    "y": 0.1189,
     "degree": 1,
     "pairs": 1,
     "products": 38
    },
    {
     "name": "Olaplex",
-    "x": 0.1234,
+    "x": 0.0991,
     "y": 0.7878,
     "degree": 1,
     "pairs": 1,
@@ -1338,31 +1338,31 @@
    },
    {
     "name": "Oribe",
-    "x": 0.2622,
-    "y": 0.911,
+    "x": 0.2515,
+    "y": 0.9048,
     "degree": 3,
     "pairs": 3,
     "products": 64
    },
    {
     "name": "PAT McGRATH LABS",
-    "x": 0.5455,
-    "y": 0.2753,
+    "x": 0.5665,
+    "y": 0.2678,
     "degree": 12,
     "pairs": 21,
     "products": 27
    },
    {
     "name": "PATRICK TA",
-    "x": 0.6082,
-    "y": 0.4893,
+    "x": 0.6318,
+    "y": 0.4814,
     "degree": 5,
     "pairs": 5,
     "products": 15
    },
    {
     "name": "Pureology",
-    "x": 0.4939,
+    "x": 0.4797,
     "y": 1.0,
     "degree": 3,
     "pairs": 13,
@@ -1370,176 +1370,176 @@
    },
    {
     "name": "Rare Beauty by Selena Gomez",
-    "x": 0.3284,
-    "y": 0.4387,
+    "x": 0.3395,
+    "y": 0.4236,
     "degree": 3,
     "pairs": 3,
     "products": 23
    },
    {
     "name": "SEPHORA COLLECTION",
-    "x": 0.5914,
-    "y": 0.3129,
+    "x": 0.6076,
+    "y": 0.2699,
     "degree": 17,
     "pairs": 24,
     "products": 163
    },
    {
     "name": "SIMIHAZE BEAUTY",
-    "x": 0.706,
-    "y": 0.9304,
+    "x": 0.6802,
+    "y": 0.9855,
     "degree": 1,
     "pairs": 1,
     "products": 5
    },
    {
     "name": "Saie",
-    "x": 0.0062,
-    "y": 0.3197,
+    "x": 0.0,
+    "y": 0.3866,
     "degree": 2,
     "pairs": 2,
     "products": 10
    },
    {
     "name": "Shiseido",
-    "x": 0.5887,
-    "y": 0.0835,
+    "x": 0.6132,
+    "y": 0.0844,
     "degree": 2,
     "pairs": 2,
     "products": 57
    },
    {
     "name": "Smashbox",
-    "x": 0.6114,
-    "y": 0.2495,
+    "x": 0.6411,
+    "y": 0.2488,
     "degree": 9,
     "pairs": 13,
     "products": 31
    },
    {
     "name": "TAN-LUXE",
-    "x": 1.0,
-    "y": 0.3559,
+    "x": 0.9763,
+    "y": 0.6543,
     "degree": 1,
     "pairs": 1,
     "products": 14
    },
    {
     "name": "TOM FORD",
-    "x": 0.5153,
-    "y": 0.354,
+    "x": 0.5379,
+    "y": 0.3554,
     "degree": 6,
     "pairs": 7,
     "products": 28
    },
    {
     "name": "The Ordinary",
-    "x": 0.9383,
-    "y": 0.6772,
+    "x": 0.9111,
+    "y": 0.7702,
     "degree": 1,
     "pairs": 1,
     "products": 34
    },
    {
     "name": "Too Faced",
-    "x": 0.6089,
-    "y": 0.3385,
+    "x": 0.6293,
+    "y": 0.3364,
     "degree": 14,
     "pairs": 15,
     "products": 43
    },
    {
     "name": "Tower 28 Beauty",
-    "x": 0.2826,
-    "y": 0.529,
+    "x": 0.2906,
+    "y": 0.5127,
     "degree": 2,
     "pairs": 2,
     "products": 8
    },
    {
     "name": "Urban Decay",
-    "x": 0.4298,
-    "y": 0.3046,
+    "x": 0.4471,
+    "y": 0.2919,
     "degree": 10,
     "pairs": 16,
     "products": 38
    },
    {
     "name": "Valentino",
-    "x": 0.3527,
-    "y": 0.2005,
+    "x": 0.3671,
+    "y": 0.1938,
     "degree": 4,
     "pairs": 8,
     "products": 9
    },
    {
     "name": "Velour Lashes",
-    "x": 0.8326,
-    "y": 0.8347,
+    "x": 0.7999,
+    "y": 0.9133,
     "degree": 1,
     "pairs": 1,
     "products": 4
    },
    {
     "name": "Virtue",
-    "x": 0.1992,
-    "y": 0.91,
+    "x": 0.1873,
+    "y": 0.8959,
     "degree": 1,
     "pairs": 1,
     "products": 23
    },
    {
     "name": "Yves Saint Laurent",
-    "x": 0.3735,
-    "y": 0.2782,
+    "x": 0.3881,
+    "y": 0.2704,
     "degree": 6,
     "pairs": 16,
     "products": 26
    },
    {
     "name": "bareMinerals",
-    "x": 0.4288,
-    "y": 0.6809,
+    "x": 0.4432,
+    "y": 0.6727,
     "degree": 1,
     "pairs": 1,
     "products": 17
    },
    {
     "name": "caliray",
-    "x": 0.4979,
-    "y": 0.6954,
+    "x": 0.515,
+    "y": 0.6878,
     "degree": 1,
     "pairs": 1,
     "products": 9
    },
    {
     "name": "rms beauty",
-    "x": 0.0,
-    "y": 0.396,
+    "x": 0.0012,
+    "y": 0.4597,
     "degree": 1,
     "pairs": 1,
     "products": 9
    },
    {
     "name": "shu uemura",
-    "x": 0.4705,
-    "y": 0.9531,
+    "x": 0.4561,
+    "y": 0.951,
     "degree": 3,
     "pairs": 8,
     "products": 39
    },
    {
     "name": "stila",
-    "x": 0.5488,
-    "y": 0.318,
+    "x": 0.5695,
+    "y": 0.3086,
     "degree": 12,
     "pairs": 19,
     "products": 9
    },
    {
     "name": "tarte",
-    "x": 0.5695,
-    "y": 0.3364,
+    "x": 0.5919,
+    "y": 0.3298,
     "degree": 12,
     "pairs": 22,
     "products": 70

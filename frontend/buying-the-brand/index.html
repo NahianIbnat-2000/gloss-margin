@@ -15,7 +15,7 @@
    LAYOUT: finding and strips first, deal facts table, reading, then the Valuation Studio with result large beside inputs. */
 :root{color-scheme:light dark;
 --bg:light-dark(#FFF8EF,#151112);--ink:light-dark(#171717,#FFF8EF);--mute:light-dark(#5b5552,#c9bfbb);
---pink:#A8183F;--berry:#7E1734;--tint:#F5B8CB;--chrome:#C7CBD1;--green:light-dark(#28543C,#5fa07c);--gw:light-dark(#171717,#FFF8EF);
+--pink:light-dark(#A8183F,#E0607E);--on-pink:light-dark(#FFF8EF,#151112);--berry:#7E1734;--tint:#F5B8CB;--chrome:#C7CBD1;--green:light-dark(#28543C,#5fa07c);--gw:light-dark(#171717,#FFF8EF);
 --line:light-dark(#e8ddd2,#3a3133);--card:light-dark(#fffdf9,#1f1919)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -55,7 +55,7 @@ input[type=range]{width:100%;height:44px;accent-color:var(--pink)}
 input[type=number]{font:16px Inter,sans-serif;padding:10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);width:100%}
 .presets{display:flex;flex-wrap:wrap;gap:8px}
 .presets button,.tog{font:600 14px Inter,sans-serif;min-height:44px;padding:0 16px;border-radius:22px;border:1.5px solid var(--pink);background:transparent;color:var(--ink);cursor:pointer}
-.presets button[aria-pressed=true]{background:var(--pink);color:#FFF8EF}
+.presets button[aria-pressed=true]{background:var(--pink);color:var(--on-pink)}
 button:focus-visible,input:focus-visible{outline:3px solid var(--tint);outline-offset:2px}
 .result{position:sticky;top:16px}
 .big{font:800 clamp(44px,7vw,76px)/1 "Bodoni Moda",Georgia,serif;color:var(--pink);font-variant-numeric:tabular-nums}
@@ -66,6 +66,14 @@ button:focus-visible,input:focus-visible{outline:3px solid var(--tint);outline-o
 .heat{display:grid;grid-template-columns:4.2em repeat(5,minmax(0,1fr));gap:3px;font-size:12px;font-variant-numeric:tabular-nums;margin-top:8px}
 .heat div{padding:7px 2px;text-align:center;border-radius:4px}.heat .h{color:var(--mute);background:none}
 .scroll{overflow-x:auto}
+.ctl2{display:flex;flex-wrap:wrap;gap:12px 20px;margin:12px 0}.ctl2 label{display:flex;flex-direction:column;gap:4px;font-size:14px;flex:1 1 260px}
+.ctl2 select,.inl select{font:15px Inter,sans-serif;min-height:42px;padding:0 10px;border-radius:10px;border:1.5px solid var(--line);background:var(--card);color:var(--ink)}
+.inl{display:flex;gap:8px;align-items:center;font-size:14px;flex-wrap:wrap}
+.dl2 button{font:600 14px Inter,sans-serif;min-height:40px;padding:0 16px;border-radius:20px;border:1.5px solid var(--pink);background:var(--card);color:var(--pink);cursor:pointer;margin:4px 8px 4px 0}
+.hypo{border:2px dashed var(--pink);border-radius:14px;padding:16px 18px;background:var(--card)}
+.tiles2{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;margin:12px 0}.tiles2 div{border:1px solid var(--line);border-radius:12px;padding:10px 14px}
+.tiles2 b{display:block;font:800 26px/1.1 "Bodoni Moda",Georgia,serif;font-variant-numeric:tabular-nums}.tiles2 span{font-size:13px;color:var(--mute)}
+:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
 footer{font-size:13px;color:var(--mute)}
 @media(max-width:860px){.sgrid{grid-template-columns:minmax(0,1fr)}.result{position:static}.cols{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){.seg span{display:none}.bar{height:44px}table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;color:var(--mute)}.stack td:empty{display:none}}
@@ -88,7 +96,19 @@ footer{font-size:13px;color:var(--mute)}
 <div class="scroll"><table class="stack">
 <thead><tr><th>Deal</th><th>Announced / closed</th><th>Stake</th><th class="n">Value, USD m</th><th>Paid with</th><th>Brand or founder assets: useful life</th><th>Accounting</th></tr></thead>
 <tbody id="deals"></tbody></table></div>
-<p class="note">rhode earnout: recorded at USD 7.1m at closing against a USD 200m maximum, remeasured to USD 64.7m at 31 March 2026. Naturium announcement date not checked in the filings reviewed.</p>
+<p class="note">rhode earnout: recorded at USD 7.1m at closing against a USD 200m maximum, remeasured to USD 64.7m at 31 March 2026 and USD 98.5m at 30 September 2026 (e.l.f. Form 10-Q). Later changes in the earnout go through e.l.f.'s income statement, not the allocation. Naturium announcement date not checked in the filings reviewed.</p>
+</div></section>
+
+<section class="band" id="ppa" style="padding-top:0"><div class="wrap">
+<h2>Purchase price allocation explorer</h2>
+<p>Pick a deal and a base. The allocation always covers 100% of the business, so shares must be taken of the 100% value. For Kylie, Coty paid USD 600.0m for 51%; dividing the USD 649.0m of founder contracts by that cash price would give 108%, which is why the strips above use the 100% value.</p>
+<div class="ctl2"><label>Deal <select id="pd"></select></label><label>Divide by <select id="pb"><option value="total">100% acquisition-date value (correct base)</option><option value="paid">Cash and stock paid by the acquirer (for comparison only)</option></select></label></div>
+<div class="scroll"><table class="stack" id="pt"></table></div>
+<p class="note" id="pn"></p>
+<h3 style="margin-top:20px">Amortisation schedule, as booked</h3>
+<p>Intangibles with a finite life are expensed in equal amounts over that life (straight line). Goodwill is not amortised under US rules; it is tested for impairment instead. This schedule shows the plan at closing, before any later impairment or change.</p>
+<div class="scroll"><table class="stack" id="pa"></table></div>
+<p class="dl2"><button type="button" id="pcsv">Download schedule (CSV)</button></p>
 </div></section>
 
 <section class="band" style="padding-top:0"><div class="wrap cols">
@@ -119,12 +139,31 @@ footer{font-size:13px;color:var(--mute)}
 <div class="note">Modelled trademark value, USD m</div>
 <div class="cmp" id="cmp"></div>
 <p id="implied"></p>
-<h3 style="margin-top:20px">Value across royalty and discount rates</h3>
+<h3 style="margin-top:20px">Sensitivity</h3>
+<label class="inl">Compare <select id="hx"><option value="roy|disc">Royalty rate and discount rate</option><option value="g1|disc">Year-1 growth and discount rate</option><option value="roy|life">Royalty rate and brand life</option></select></label>
 <div class="heat" id="heat"></div>
-<p class="note">Each cell: modelled value as a share of the booked trademark, other inputs as set. Pink cells exceed the booked value.</p>
+<p class="note" id="heatnote"></p>
 </div>
 </div>
+<h3 style="margin-top:28px">Reverse valuation: what would you have to believe?</h3>
+<p>Holding everything else as set, each row finds the one input that reproduces the booked trademark value.</p>
+<div class="scroll"><table class="stack" id="rev"></table></div>
+<h3 style="margin-top:28px">Year by year</h3>
+<div class="scroll"><table class="stack" id="cf"></table></div>
+<p class="dl2"><button type="button" id="cfcsv">Download cash flows (CSV)</button> <button type="button" id="amcsv">Download book amortisation of this value (CSV)</button></p>
+<p class="note">Book amortisation: if your modelled value were booked as a trademark with a 15-year life, the yearly expense would be the value divided by 15.</p>
 </div></section>
+
+<section class="band" id="founder"><div class="wrap">
+<h2>Founder Dependency Lab</h2>
+<div class="hypo"><span class="hyp">Hypothetical: no real founder or company data</span>
+<p>Some brands lean on one person. This lab asks how much a brand's value changes if, each year, there is some chance the founder steps away and some share of the brand's pull leaves with them. It uses the Valuation Studio inputs above. It does not estimate the risk for any real founder, and no filing reports one.</p>
+<div class="ctl2"><label><span class="row">Chance the founder leaves in any year <output id="o-h"></output></span><input type="range" id="fh" min="0" max="30" step="1" value="5"></label>
+<label><span class="row">Share of brand sales lost if they leave <output id="o-dr"></output></span><input type="range" id="fdr" min="0" max="100" step="5" value="40"></label></div>
+<div class="tiles2" id="fo"></div>
+<div class="scroll"><table class="stack" id="ft"></table></div>
+<p class="note">Expected share of royalty savings kept in year t = S + (1 − S)(1 − loss), where S = (1 − chance)<sup>t</sup> is the probability the founder is still there. Coty's Kylie allocation is one real case where the accounts tie most of the value to founder contracts; this lab does not use its numbers.</p>
+</div></div></section>
 
 <footer class="band"><div class="wrap">
 <p><b>Method.</b> V = Σ<sub>t=1..N</sub> R<sub>t</sub> × royalty × (1 − tax) / (1 + r)<sup>t</sup>, with growth fading linearly from year 1 to the long-run rate by year 5. The optional tax amortisation benefit multiplies V by 1 / (1 − tax × PV of a 15-year straight-line deduction). Starting sales for the e.l.f. presets annualise the first reported period under e.l.f. (Naturium: USD 53.4m over 179 days; rhode: USD 293.5m over 238 days). That run-rate includes holiday seasons and post-deal distribution changes, so it is a rough anchor, not the sales known when the price was agreed. Coty did not disclose Kylie Cosmetics' sales separately in the filings reviewed, so it has no sales-based preset.</p>
@@ -132,6 +171,7 @@ footer{font-size:13px;color:var(--mute)}
 <p>Gloss Margin · Not gossip. Econometrics.</p>
 </div></footer>
 
+<script src="assets/valuation.js"></script>
 <script>
 {
 const DEALS=[
@@ -157,8 +197,7 @@ const P={naturium:{R0:Math.round(53.421*365/179),booked:124.5,label:'Naturium tr
 const S={preset:'rhode',R0:P.rhode.R0,roy:7,disc:12,g1:20,gl:3,life:15,tax:25,tab:false};
 $('presets').innerHTML=Object.keys(P).map(k=>`<button type="button" data-p="${k}" aria-pressed="false">${k==='custom'?'Custom':k==='rhode'?'rhode':'Naturium'}</button>`).join('');
 
-function model(o){let R=o.R0,v=0;for(let t=1;t<=o.life;t++){const g=t<=5?o.g1+(o.gl-o.g1)*(t-1)/4:o.gl;R*=1+g/100;v+=R*o.roy/100*(1-o.tax/100)/Math.pow(1+o.disc/100,t)}
- if(o.tab){let pv=0;for(let t=1;t<=15;t++)pv+=(1/15)/Math.pow(1+o.disc/100,t);v*=1/(1-o.tax/100*pv)}return v}
+const model=o=>GMVal.value(o);
 
 function render(){
  for(const k of ['roy','disc','g1','gl','life','tax']){$(k).value=S[k];$('o-'+k).textContent=k==='life'?S[k]:S[k]+'%'}
@@ -172,11 +211,41 @@ function render(){
  if(bk){const unit=model({...S,roy:1});const imp=bk/unit;$('implied').innerHTML=`With every other input as set, a royalty of <b>${imp.toFixed(1)}%</b> reproduces the booked value. ${P[S.preset].label}.`}
  else $('implied').textContent='Custom brand: no booked value to compare against.';
  $('basisnote').textContent=S.preset==='custom'?'Enter your own starting sales.':`Starting sales default to the annualised first period under e.l.f. (USD ${P[S.preset].R0}m); see Method below for why this is only a rough anchor.`;
- const rs=[S.roy-2,S.roy-1,S.roy,S.roy+1,S.roy+2].map(x=>Math.max(0.5,x)),ds=[S.disc-3,S.disc,S.disc+3].map(x=>Math.max(1,x));
- const ref=bk||v;let h='<div class="h">disc. \\ roy.</div>'+rs.map(r=>`<div class="h">${r}%</div>`).join('');
- for(const d of ds){h+=`<div class="h">${d}%</div>`;for(const r of rs){const x=model({...S,roy:r,disc:d})/ref;const a=Math.min(1,Math.abs(x-1)*1.6);
-  h+=`<div style="background:${x>=1?`rgba(168,24,63,${0.15+a*0.75})`:`rgba(40,84,60,${0.12+a*0.6})`};color:${a>0.5?'#FFF8EF':'inherit'}">${Math.round(x*100)}%</div>`}}
- $('heat').innerHTML=h}
+ heat(v,bk);rev(bk);cf(v);founder();if(window.__ppa)window.__ppa()}
+const AX={roy:{n:'Royalty',st:[-2,-1,0,1,2],u:'%',min:.5},disc:{n:'Discount',st:[-3,-1.5,0,1.5,3],u:'%',min:1},g1:{n:'Year-1 growth',st:[-20,-10,0,10,20],u:'%',min:-10},life:{n:'Life',st:[-10,-5,0,5,10],u:' yrs',min:3}};
+function heat(v,bk){const [a,b]=$('hx').value.split('|'),A=AX[a],B=AX[b],ref=bk||v;
+ const xs=A.st.map(d=>Math.max(A.min,S[a]+d)),ys=B.st.map(d=>Math.max(B.min,S[b]+d));
+ let h=`<div class="h">${B.n} \\ ${A.n}</div>`+xs.map(x=>`<div class="h">${x}${A.u}</div>`).join('');
+ for(const y of ys){h+=`<div class="h">${y}${B.u}</div>`;for(const x of xs){const r=model({...S,[a]:x,[b]:y})/ref,al=Math.min(1,Math.abs(r-1)*1.6),cur=x===S[a]&&y===S[b];
+  h+=`<div style="background:${r>=1?`rgba(168,24,63,${0.15+al*0.75})`:`rgba(40,84,60,${0.12+al*0.6})`};color:${al>0.5?'#FFF8EF':'inherit'};${cur?'outline:2px solid var(--ink);':''}">${Math.round(r*100)}%</div>`}}
+ $('heat').innerHTML=h;$('heatnote').textContent=`Each cell: modelled value as a share of ${bk?'the booked trademark':'your current modelled value'}, other inputs as set. Outlined cell: your current inputs. Pink: above 100%.`}
+function rev(bk){if(!bk){$('rev').innerHTML='<tbody><tr><td>Pick the rhode or Naturium preset to compare with a booked value.</td></tr></tbody>';return}
+ const rows=[['roy','Royalty rate',0.05,60,'%'],['disc','Discount rate',1,60,'%'],['g1','Growth in year 1',-50,300,'%'],['R0','Starting annual sales',1,1e5,' USD m']];
+ $('rev').innerHTML=`<thead><tr><th>Input</th><th class="n">Your setting</th><th class="n">Value that matches the booked USD ${f1(bk)}m</th></tr></thead><tbody>${rows.map(([k,n,lo,hi,u])=>{const x=GMVal.solve(S,k,bk,lo,hi);return `<tr><td>${n}</td><td class="n">${S[k]}${u}</td><td class="n">${x==null?'no value in range':(k==='R0'?Math.round(x):x.toFixed(1))+u}</td></tr>`}).join('')}</tbody>`}
+let CF=[];
+function cf(v){CF=GMVal.schedule(S);const tf=S.tab?GMVal.tabFactor(S):1;
+ $('cf').innerHTML=`<thead><tr><th>Year</th><th class="n">Growth</th><th class="n">Sales</th><th class="n">Royalty saved</th><th class="n">After tax</th><th class="n">Discount factor</th><th class="n">Present value</th><th class="n">Running total</th></tr></thead><tbody>${CF.map(r=>`<tr><td class="n">${r.year}</td><td class="n">${r.growth.toFixed(1)}%</td><td class="n">${f1(r.sales)}</td><td class="n">${f1(r.royalty)}</td><td class="n">${f1(r.after_tax)}</td><td class="n">${r.discount_factor.toFixed(3)}</td><td class="n">${f1(r.pv)}</td><td class="n">${f1(r.cumulative)}</td></tr>`).join('')}${S.tab?`<tr><td colspan="7">Tax amortisation benefit (× ${tf.toFixed(3)})</td><td class="n"><b>${f1(v)}</b></td></tr>`:''}</tbody>`}
+function dl(name,text){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([text],{type:'text/csv'}));a.download=name;document.body.appendChild(a);a.click();a.remove()}
+$('cfcsv').onclick=()=>dl('valuation-studio-cash-flows.csv','# HYPOTHETICAL: user inputs, not company forecasts\n'+GMVal.toCSV(CF));
+$('amcsv').onclick=()=>dl('valuation-studio-amortisation.csv','# HYPOTHETICAL\n'+GMVal.toCSV(GMVal.amortisation(model(S),15)));
+$('hx').onchange=()=>render();
+function founder(){const h=+$('fh').value/100,d=+$('fdr').value/100;$('o-h').textContent=Math.round(h*100)+'%';$('o-dr').textContent=Math.round(d*100)+'%';
+ const sv=GMVal.founderSurvival(h,d),v0=GMVal.value(S),v1=GMVal.value(S,sv),stay=Math.pow(1-h,S.life);
+ $('fo').innerHTML=`<div><b>${f1(v0)}</b><span>value with no founder risk, USD m</span></div><div><b>${f1(v1)}</b><span>expected value with this risk, USD m</span></div><div><b>${Math.round((1-v1/v0)*100)}%</b><span>lower</span></div><div><b>${Math.round(stay*100)}%</b><span>chance the founder is still there after ${S.life} years</span></div>`;
+ const yrs=[1,3,5,10,15,20,25,30].filter(t=>t<=S.life);$('ft').innerHTML=`<thead><tr><th>Year</th><th class="n">Founder still there</th><th class="n">Share of royalty savings kept</th></tr></thead><tbody>${yrs.map(t=>`<tr><td class="n">${t}</td><td class="n">${Math.round(Math.pow(1-h,t)*100)}%</td><td class="n">${Math.round(sv(t)*100)}%</td></tr>`).join('')}</tbody>`}
+$('fh').oninput=founder;$('fdr').oninput=founder;
+/* PPA explorer */
+{const LIFE={kylie:{contract:20},naturium:{tm:15},rhode:{tm:15,cust:12}},PAID={kylie:600.0,naturium:333.038,rhode:897.527};
+ const NOTE={kylie:'Customer relationships (USD 27.0m) have no life stated in the filing reviewed, so they are left out of the schedule.',naturium:'Customer relationships (USD 37.6m) are split across 10- and 3-year lives without amounts per part in the filing reviewed, so they are left out of the schedule.',rhode:''};
+ $('pd').innerHTML=DEALS.map(d=>`<option value="${d.id}">${d.name}</option>`).join('');let AM=[];
+ const draw=()=>{const d=DEALS.find(x=>x.id===$('pd').value),base=$('pb').value==='total'?d.total:PAID[d.id];
+  $('pt').innerHTML=`<thead><tr><th>Item</th><th class="n">USD m</th><th class="n">Share of base</th><th>Useful life</th><th class="n">Yearly expense</th></tr></thead><tbody>${CAT.filter(c=>d.parts[c[0]]>0).map(c=>{const L=(LIFE[d.id]||{})[c[0]];return `<tr><td><i class="${c[2]}" style="display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;outline:1px solid var(--mute)"></i>${c[1]}</td><td class="n">${f1(d.parts[c[0]])}</td><td class="n">${pct(d.parts[c[0]]/base)}</td><td>${L?L+' years':c[0]==='gw'?'not amortised':'<span class="note">not stated</span>'}</td><td class="n">${L?f1(d.parts[c[0]]/L):''}</td></tr>`}).join('')}<tr><td><b>Base</b></td><td class="n"><b>${f1(base)}</b></td><td class="n">100%</td><td></td><td></td></tr></tbody>`;
+  $('pn').textContent=$('pb').value==='total'?`Base: the ${d.stake==='100%'?'total consideration for 100%':'100% value (USD 600.0m paid for 51% plus USD 212.9m non-controlling interest at fair value)'}. ${NOTE[d.id]}`:`For comparison only. ${d.id==='kylie'?'Coty bought 51%, so this base is too small and shares sum to more than 100%.':'For a 100% deal the two bases are the same.'}`;
+  const L=LIFE[d.id],items=Object.keys(L),H=Math.max(...items.map(k=>L[k]));AM=[];
+  for(let t=1;t<=H;t++){const r={year:t};let e=0,c=0;for(const k of items){const a=GMVal.amortisation(d.parts[k],L[k],H)[t-1];r[k+'_expense']=a.expense;e+=a.expense;c+=a.closing}r.total_expense=e;r.closing_book_value=c;AM.push(r)}
+  const show=AM.filter(r=>r.year<=3||r.year%5===0||r.year===H);
+  $('pa').innerHTML=`<thead><tr><th>Year</th><th class="n">Expense</th><th class="n">Book value at year end</th></tr></thead><tbody><tr><td>0 (closing)</td><td></td><td class="n">${f1(items.reduce((a,k)=>a+d.parts[k],0))}</td></tr>${show.map(r=>`<tr><td class="n">${r.year}</td><td class="n">${f1(r.total_expense)}</td><td class="n">${f1(r.closing_book_value)}</td></tr>`).join('')}</tbody>`};
+ $('pd').onchange=draw;$('pb').onchange=draw;$('pcsv').onclick=()=>dl('ppa-amortisation-'+$('pd').value+'.csv','# Straight-line plan at closing, before any impairment\n'+GMVal.toCSV(AM));draw()}
 
 $('presets').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;S.preset=b.dataset.p;S.R0=P[S.preset].R0;render()});
 for(const k of ['roy','disc','g1','gl','life','tax'])$(k).addEventListener('input',e=>{S[k]=+e.target.value;render()});
@@ -185,5 +254,8 @@ $('tab').addEventListener('change',e=>{S.tab=e.target.checked;render()});
 render();
 }
 </script>
+<button id="themeBtn" aria-label="Switch light or dark" style="position:fixed;right:14px;bottom:14px;z-index:50;border:1px solid var(--line,#ccc);background:var(--card,#fff);color:var(--ink,#171717);border-radius:20px;padding:7px 14px;font:500 13px Inter,sans-serif;cursor:pointer">Dark</button>
+<script>(()=>{const r=document.documentElement,b=document.getElementById('themeBtn');let t='light';try{t=localStorage.getItem('gm-theme')||'light'}catch(e){}
+const set=v=>{r.dataset.theme=v;b.textContent=v==='light'?'Dark':'Light';try{localStorage.setItem('gm-theme',v)}catch(e){}};set(t);b.onclick=()=>set(r.dataset.theme==='light'?'dark':'light')})()</script>
 </body>
 </html>

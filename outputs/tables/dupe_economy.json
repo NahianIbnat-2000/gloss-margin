@@ -4,6 +4,11 @@
  "categories": 96,
  "cross_brand_pairs_all": 326346,
  "cross_brand_pairs_with_comparable_unit_price": 234263,
+ "all_pairs_counts": {
+  "jaccard>=0.5": 308,
+  "jaccard>=0.7": 71,
+  "jaccard>=0.9": 22
+ },
  "main": {
   "jaccard>=0.5": {
    "pairs": 189,

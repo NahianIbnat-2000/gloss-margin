@@ -1,0 +1,119 @@
+{
+ "label_source": "AI review by Claude (not human)",
+ "pairs": 282,
+ "queries": 30,
+ "grade_counts": {
+  "0": 80,
+  "1": 133,
+  "2": 69
+ },
+ "main": {
+  "jaccard": {
+   "p_any": 0.773,
+   "p_strict": 0.267,
+   "ndcg": 0.673,
+   "recall": 0.582,
+   "queries": 30
+  },
+  "tfidf_cosine": {
+   "p_any": 0.74,
+   "p_strict": 0.287,
+   "ndcg": 0.668,
+   "recall": 0.548,
+   "queries": 30
+  },
+  "weighted_jaccard": {
+   "p_any": 0.753,
+   "p_strict": 0.267,
+   "ndcg": 0.675,
+   "recall": 0.569,
+   "queries": 30
+  },
+  "rank_cosine": {
+   "p_any": 0.82,
+   "p_strict": 0.4,
+   "ndcg": 0.826,
+   "recall": 0.655,
+   "queries": 30
+  },
+  "composite": {
+   "p_any": 0.733,
+   "p_strict": 0.26,
+   "ndcg": 0.621,
+   "recall": 0.547,
+   "queries": 30
+  }
+ },
+ "p_any_diff_vs_jaccard_95ci": {
+  "tfidf_cosine": [
+   -0.094,
+   0.033
+  ],
+  "weighted_jaccard": [
+   -0.067,
+   0.02
+  ],
+  "rank_cosine": [
+   -0.02,
+   0.12
+  ],
+  "composite": [
+   -0.113,
+   0.033
+  ]
+ },
+ "stability_top5_jaccard_overlap": {
+  "jaccard": 0.699,
+  "tfidf_cosine": 0.757,
+  "weighted_jaccard": 0.768,
+  "rank_cosine": 0.728,
+  "composite": 0.767
+ },
+ "latency_ms_per_query": {
+  "jaccard": 1.18,
+  "tfidf_cosine": 4.8,
+  "weighted_jaccard": 6.39,
+  "rank_cosine": 5.96,
+  "composite": 5.22
+ },
+ "list_length_tertiles": {
+  "cutpoints": [
+   21.666666666666664,
+   38.666666666666664
+  ]
+ },
+ "by_list_length": {
+  "short": {
+   "jaccard": 0.82,
+   "tfidf_cosine": 0.74,
+   "weighted_jaccard": 0.78,
+   "rank_cosine": 0.84,
+   "composite": 0.74
+  },
+  "medium": {
+   "jaccard": 0.68,
+   "tfidf_cosine": 0.64,
+   "weighted_jaccard": 0.66,
+   "rank_cosine": 0.7,
+   "composite": 0.64
+  },
+  "long": {
+   "jaccard": 0.82,
+   "tfidf_cosine": 0.84,
+   "weighted_jaccard": 0.82,
+   "rank_cosine": 0.92,
+   "composite": 0.82
+  }
+ },
+ "ubiquitous_removed": {
+  "ingredients_removed": 9,
+  "metrics": {
+   "jaccard": 0.68,
+   "tfidf_cosine": 0.713,
+   "weighted_jaccard": 0.7,
+   "rank_cosine": 0.747,
+   "composite": 0.713
+  }
+ },
+ "notes": "Grades from the named label source only. Pooled recall counts relevant items found by any method, so it overstates true recall. Under perturbations, candidates outside the pool count as not relevant."
+}
